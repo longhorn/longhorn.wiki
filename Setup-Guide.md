@@ -42,7 +42,7 @@ Open Longhorn UI, go to `Setting`, fill the `Backup Target` field with the URL a
 # Multinode setup
 In order to deploy Longhorn on multiple nodes, you must have an etcd server and a NFS server already deployed.
 
-In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP of NFS server as _nfs_ip_, the directory for storing backups on the NFS server as _backupstore_path_.
+In the following steps, we will refer to the IP of etcd server as `_[etcd_ip]_`, IP of NFS server as `_[nfs_ip]_`, the directory for storing backups on the NFS server as `_[nfs_path]_`.
  
 #### 1. On all hosts, enable Docker engine [swarm mode](https://docs.docker.com/engine/swarm/swarm-mode/). 
 #### 2. On the first host, create an attachable overlay network called `longhorn-net`:
@@ -50,7 +50,7 @@ In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP 
 docker network create --attachable -d overlay longhorn-net
 ```
 #### 3. Check the connectivity to etcd server from the `longhorn-net` network.
-#### 4. Run Longhorn deploy scripts on every host, replace the `[etcd_ip]` accordingly:
+#### 4. Run Longhorn deploy scripts on every host, replace the `_[etcd_ip]_` accordingly:
 ```
 git clone https://github.com/rancher/longhorn
 cd longhorn/deploy
@@ -62,9 +62,13 @@ Longhorn is up at port 8080
 ```
 You can now access Longhorn UI on any host in the cluster: `http://<host_ip>:8080`.
 
-#### 5. Check the connectivity to NFS server from the `longhorn-net` network.
+#### 5. Check the connectivity to NFS server from the `longhorn-net` network, replace `_[nfs_ip]_` and `_[nfs_path]_` accordingly:
+```
+docker run --net longhorn-net --privileged rancher/longhorn-manager /bin/bash -c "mount -t nfs4 [nfs_ip]:[nfs_path] /mnt && umount /mnt"
+```
 
-After confirming connectivity, you can set `Backup Target` to `nfs://<nfs_ip>:<backupstore_path>` in the Longhorn UI.
+
+After confirming connectivity, you can set `Backup Target` to `nfs://<nfs_ip>:<nfs_path>` in the Longhorn UI.
 
 # Test volume creation and use
 
