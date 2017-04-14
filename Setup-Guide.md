@@ -37,7 +37,7 @@ nfs://10.0.0.5:/opt/backupstore
 ```
 Open Longhorn UI, go to `Setting`, fill the `Backup Target` field with the URL above, click `Save`. Now you should able to use the backup feature of Longhorn.
 
-# Multinode setup:
+# Multinode setup
 In order to deploy Longhorn on multiple nodes, you must have an etcd server and a NFS server already deployed.
 
 In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP of NFS server as _nfs_ip_, the directory for storing backups on the NFS server as _backupstore_path_.
