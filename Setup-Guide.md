@@ -23,8 +23,8 @@ Longhorn is up at port 8080
 ```
 Congratulation! Now you have Longhorn running on the host and can access the UI at `http://<host_ip>:8080`.
 
-[Optional]Longhorn's backup feature requires an NFS server or an S3 endpoint. You can setup a simple NFS server on the same host and use that to store backups.
-
+#### Setup example NFS server for backupstore
+Longhorn's backup feature requires an NFS server or an S3 endpoint. You can setup a simple NFS server on the same host and use that to store backups.
 ```
 # Make sure you have nfs-kernel-server package installed.
 sudo apt-get install nfs-kernel-server
