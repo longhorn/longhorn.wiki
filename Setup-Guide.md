@@ -65,3 +65,7 @@ You can now access Longhorn UI on any host in the cluster: `http://<host_ip>:808
 #### 5. Check the connectivity to NFS server from the `longhorn-net` network.
 
 After confirming connectivity, you can set `Backup Target` to `nfs://<nfs_ip>:<backupstore_path>` in the Longhorn UI.
+
+# Test volume creation and use
+
+You can now create a persistent Longhorn volume  from Docker CLI using the Longhorn volume driver and use the volume in Docker containers.
