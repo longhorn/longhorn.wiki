@@ -1,11 +1,13 @@
 # Requirements
 
-1. Docker 17.03, Ubuntu 16.04
-2. `open-iscsi` package is installed on the host. If `open-iscsi` package is installed, the `iscsiadm` executable should be available.
+Longhorn requires one or more hosts running the following software:
+
+1. We have tested with Ubuntu 16.04. Other Linux distros, including CentOS and RancherOS, will be tested in the future.
+2. Make sure `open-iscsi` package is installed on the host. If `open-iscsi` package is installed, the `iscsiadm` executable should be available.
 
 # Single node setup
 
-You can setup all the components required to run Longhorn on a single Linux host. Longhorn will create multiple replicas for the same volume on the same host as well. This is therefore not a production-grade setup.
+You can setup all the components required to run Longhorn on a single Linux host. In this case Longhorn will create multiple replicas for the same volume on the same host. This is therefore not a production-grade setup.
 
 You can setup Longhorn by running a single script:
 ```
@@ -13,9 +15,9 @@ git clone https://github.com/rancher/longhorn
 cd longhorn/deploy
 ./longhorn-setup-single-node-env.sh
 ```
-The script will setup the etcd server, longhorn-manager, and longhorn-ui automatically on the host for you.
+The script will setup all the components required to run Longhorn, including the etcd server, longhorn-manager, and longhorn-ui automatically.
 
-After the script completes, it produces output like this
+After the script completes, it produces output like this:
 ```
 Longhorn is up at port 8080
 ```
