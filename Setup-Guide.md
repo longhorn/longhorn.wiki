@@ -2,7 +2,7 @@
 1. Docker 17.03, Ubuntu 16.04
 2. `iscsiadm` executable on the host.
 
-# Single node environment setup:
+# Single node environment set up:
 Setup Longhorn for an environment contains only one node is simple:
 ```
 git clone https://github.com/rancher/longhorn
@@ -27,14 +27,14 @@ cd longhorn/deploy
 Notice: this NFS server won't save any data after you delete the container. It's for development/testing only.
 As the result of the command, you will see:
 ```
-Use following URL as the Backup Target in the Longhorn:
+Use the following URL as the Backup Target in the Longhorn:
 nfs://10.0.0.5:/opt/backupstore
 ```
 Open Longhorn UI, go to `Setting`, fill the `Backup Target` field with the URL above, click `Save`. Now you should able to use the backup feature of Longhorn.
 
 
 # Multinode Longhorn setup:
-In order to deploy Longhorn for multiple nodes, you must have an etcd server deployment, and a NFS server ready as well.
+In order to deploy Longhorn for multiple nodes, you must have an etcd server deployment and a NFS server ready as well.
 
 In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP of NFS server as _nfs_ip_, the directory you're going to use for backups in NFS server as _backupstore_path_.
  
@@ -44,7 +44,7 @@ In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP 
 docker network create --attachable -d overlay longhorn-net
 ```
 #### 3. Check the connectivity to etcd server in the network.
-#### 4. Download Longhorn deploy scripts on every nodes:
+#### 4. Run Longhorn deploy scripts on every nodes, replace the `[etcd_ip]` accordingly:
 ```
 git clone https://github.com/rancher/longhorn
 cd longhorn/deploy
