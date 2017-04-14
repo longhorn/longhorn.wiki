@@ -9,29 +9,29 @@ git clone https://github.com/rancher/longhorn
 cd longhorn/deploy
 ./longhorn-setup-single-node-env.sh
 ```
-The script will setup the etcd server, longhorn-manager and longhorn-ui automatically on the host for you.
+The script will setup the etcd server, longhorn-manager, and longhorn-ui automatically on the host for you.
 
-After it successes, it will have output like this
+After the script completes, it produces output like this
 ```
 Longhorn is up at port 8080
 ```
 Congratulation! Now you have one Longhorn node running.
-Now use `http://<host_ip>:8080` to access the Longhorn UI.
+You can use `http://<host_ip>:8080` to access the Longhorn UI.
 
-[Optional]If you want to try Longhorn's backup feature, we provide a simple way to get an example NFS server quickly as well.
-Notice you must have `nfs-kernel-server` package installed on the host for it to work.
+[Optional]Longhorn's backup feature requires an NFS server or S3 endpoint. You can setup a simple NFS server on the same host and use that to test Longhorn's backup feature.
+
+Make sure you have `nfs-kernel-server` package installed on the host.
 ```
 cd longhorn/deploy
 ./deploy-example-nfs.sh
 ```
-Notice: this NFS server won't save any data after you delete the container. It's for development/testing only.
-As the result of the command, you will see:
+This NFS server won't save any data after you delete the container. It's for development/testing only.
+After this script completes, you will see:
 ```
 Use the following URL as the Backup Target in the Longhorn:
 nfs://10.0.0.5:/opt/backupstore
 ```
 Open Longhorn UI, go to `Setting`, fill the `Backup Target` field with the URL above, click `Save`. Now you should able to use the backup feature of Longhorn.
-
 
 # Multinode Longhorn setup:
 In order to deploy Longhorn for multiple nodes, you must have an etcd server deployment and a NFS server ready as well.
