@@ -70,9 +70,9 @@ After confirming connectivity, you can set `Backup Target` to `nfs://<nfs_ip>:<b
 
 You can now create a persistent Longhorn volume from Docker CLI using the Longhorn volume driver and use the volume in Docker containers.
 
-Docker volume driver name will be: `longhorn`.
+Docker volume driver is `longhorn`.
 
-Here is how you can use the volume on the Longhorn node:
+You can run the following on any of the Longhorn hosts:
 ```
 docker volume create -d longhorn vol1
 docker run -it --volume-driver longhorn -v vol1:/vol1 ubuntu bash
