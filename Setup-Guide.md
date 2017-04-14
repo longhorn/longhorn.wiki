@@ -1,9 +1,13 @@
-# Requirement:
-1. Docker 17.03, Ubuntu 16.04
-2. `iscsiadm` executable on the host.
+# Requirements
 
-# Single node environment set up:
-Setup Longhorn for an environment contains only one node is simple:
+1. Docker 17.03, Ubuntu 16.04
+2. `open-iscsi` package is installed on the host. If `open-iscsi` package is installed, the `iscsiadm` executable should be available.
+
+# Single node setup
+
+You can setup all the components required to run Longhorn on a single Linux host. Longhorn will create multiple replicas for the same volume on the same host as well. This is therefore not a production-grade setup.
+
+You can setup Longhorn by running a single script:
 ```
 git clone https://github.com/rancher/longhorn
 cd longhorn/deploy
@@ -15,46 +19,47 @@ After the script completes, it produces output like this
 ```
 Longhorn is up at port 8080
 ```
-Congratulation! Now you have one Longhorn node running.
-You can use `http://<host_ip>:8080` to access the Longhorn UI.
+Congratulation! Now you have Longhorn running on the host and can access the UI at `http://<host_ip>:8080`.
 
-[Optional]Longhorn's backup feature requires an NFS server or S3 endpoint. You can setup a simple NFS server on the same host and use that to test Longhorn's backup feature.
+[Optional]Longhorn's backup feature requires an NFS server or an S3 endpoint. You can setup a simple NFS server on the same host and use that to store backups.
 
-Make sure you have `nfs-kernel-server` package installed on the host.
 ```
-cd longhorn/deploy
+# Make sure you have nfs-kernel-server package installed.
+sudo apt-get install nfs-kernel-server
 ./deploy-example-nfs.sh
 ```
-This NFS server won't save any data after you delete the container. It's for development/testing only.
+This NFS server won't save any data after you delete the container. It's for development and testing only.
+
 After this script completes, you will see:
 ```
-Use the following URL as the Backup Target in the Longhorn:
+Use the following URL as the Backup Target in the Longhorn UI:
 nfs://10.0.0.5:/opt/backupstore
 ```
 Open Longhorn UI, go to `Setting`, fill the `Backup Target` field with the URL above, click `Save`. Now you should able to use the backup feature of Longhorn.
 
-# Multinode Longhorn setup:
-In order to deploy Longhorn for multiple nodes, you must have an etcd server deployment and a NFS server ready as well.
+# Multinode setup:
+In order to deploy Longhorn on multiple nodes, you must have an etcd server and a NFS server already deployed.
 
-In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP of NFS server as _nfs_ip_, the directory you're going to use for backups in NFS server as _backupstore_path_.
+In the following steps, we will refer to the IP of etcd server as _etcd_ip_, IP of NFS server as _nfs_ip_, the directory for storing backups on the NFS server as _backupstore_path_.
  
-#### 1. Enable Docker Engine [swarm mode](https://docs.docker.com/engine/swarm/swarm-mode/). 
-#### 2. On the first node, create an attachable overlay network called `longhorn-net`:
+#### 1. On all hosts, enable Docker engine [swarm mode](https://docs.docker.com/engine/swarm/swarm-mode/). 
+#### 2. On the first host, create an attachable overlay network called `longhorn-net`:
 ```
 docker network create --attachable -d overlay longhorn-net
 ```
-#### 3. Check the connectivity to etcd server in the network.
-#### 4. Run Longhorn deploy scripts on every nodes, replace the `[etcd_ip]` accordingly:
+#### 3. Check the connectivity to etcd server from the `longhorn-net` network.
+#### 4. Run Longhorn deploy scripts on every host, replace the `[etcd_ip]` accordingly:
 ```
 git clone https://github.com/rancher/longhorn
 cd longhorn/deploy
 ./longhorn-deploy-node.sh -e [etcd_ip] -n longhorn-net
 ```
-After it successes, it will have output like this
+The script will produce output like this
 ```
 Longhorn is up at port 8080
 ```
-Congratulation! Now you have one Longhorn node running.
-Now check it by using `http://<host_ip>:8080` to access the Longhorn UI.
-#### 5. Check the connectivity to NFS server in the network.
-After confirm the connectivity, you can use `nfs://<nfs_ip>:<backupstore_path>` as `Backup Target` in the Longhorn setting, to enable the backup feature.
+You can now access Longhorn UI on any host in the cluster: `http://<host_ip>:8080`.
+
+#### 5. Check the connectivity to NFS server from the `longhorn-net` network.
+
+After confirming connectivity, you can set `Backup Target` to `nfs://<nfs_ip>:<backupstore_path>` in the Longhorn UI.
