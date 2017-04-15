@@ -11,6 +11,8 @@ docker network create --attachable -d overlay longhorn-net
 ```
 docker run --net longhorn-net rancher/longhorn-manager curl http://[etcd_ip]:2379/v2/stats/leader
 ```
+Make sure we see an output like `{"leader":"1baabbaa70b63cdf","followers":...}` and do not get stuck or a 404 error.
+
 #### 4. Run Longhorn deploy scripts on every host, replace the _[etcd_ip]_ accordingly:
 ```
 git clone https://github.com/rancher/longhorn
