@@ -29,7 +29,7 @@ You can now access Longhorn UI on any host in the cluster: `http://<host_ip>:808
 ```
 docker run --net longhorn-net --privileged rancher/longhorn-manager /bin/bash -c "mount -t nfs4 [nfs_ip]:[nfs_path] /mnt && umount /mnt"
 ```
-
+Make sure you do not see error here. If the command returns quietly, everything is fine.
 
 After confirming connectivity, you can set `Backup Target` to `nfs://[nfs_ip]:[nfs_path]` in the Longhorn UI.
 
