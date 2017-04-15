@@ -1,5 +1,4 @@
-
-In order to deploy Longhorn on multiple nodes, you must have an etcd server and a NFS server already deployed.
+In order to deploy Longhorn on multiple hosts, you must access to an etcd server and a NFS server.
 
 In the following steps, we will refer to the IP of etcd server as _[etcd_ip]_, IP of NFS server as _[nfs_ip]_, the directory for storing backups on the NFS server as _[nfs_path]_.
  
