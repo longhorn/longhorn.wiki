@@ -9,7 +9,7 @@ docker network create --attachable -d overlay longhorn-net
 ```
 #### 3. Test the connectivity to etcd server inside the `longhorn-net` network, replace the _[etcd_ip]_ accordingly.
 ```
-docker run --net longhorn-net rancher/longhorn-manager curl http://[etcd_ip]:2379/v2/stats/leader
+docker run --rm --net longhorn-net rancher/longhorn-manager curl http://[etcd_ip]:2379/v2/stats/leader
 ```
 Make sure we see an output like `{"leader":"1baabbaa70b63cdf","followers":...}` and do not get stuck or a 404 error.
 
@@ -27,7 +27,7 @@ You can now access Longhorn UI on any host in the cluster: `http://<host_ip>:808
 
 #### 5. Check the connectivity to NFS server from the `longhorn-net` network, replace _[nfs_ip]_ and _[nfs_path]_ accordingly:
 ```
-docker run --net longhorn-net --privileged rancher/longhorn-manager /bin/bash -c "mount -t nfs4 [nfs_ip]:[nfs_path] /mnt && umount /mnt"
+docker run --rm --net longhorn-net --privileged rancher/longhorn-manager /bin/bash -c "mount -t nfs4 [nfs_ip]:[nfs_path] /mnt && umount /mnt"
 ```
 Make sure you do not see error here. If the command returns quietly, everything is fine.
 
