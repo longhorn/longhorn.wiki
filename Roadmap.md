@@ -7,7 +7,6 @@ This is the roadmap we have for the next couple Longhorn releases. It's a draft 
 * Progress report for backup and rebuild operation
 * Multi-disks scheduling
 * Disk capacity and IOPS scheduling
-* Manager upgrade support
 
 ## v0.4
 * Backup to S3
@@ -16,6 +15,7 @@ This is the roadmap we have for the next couple Longhorn releases. It's a draft 
 * iSCSI endpoint support
 * RancherOS support
 * Volume stats
+* Manager upgrade support
 
 # Past Releases
 ## v0.2
