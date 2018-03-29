@@ -4,6 +4,7 @@ This is the roadmap we have for the next couple Longhorn releases. It's a draft 
 ## v0.3
 * Longhorn Engine live upgrade
 * Attach support for Flexvolume driver
+* Container Storage Interface(CSI) support
 * Progress report for backup, restore and rebuild operation
 * Multi-disks scheduling
 * Disk capacity and IOPS scheduling
