@@ -7,6 +7,7 @@ This is the roadmap we have for the next Longhorn releases. It's a draft and sub
 * Multi-disks scheduling
 * Capacity based scheduling
 * Backup to S3
+* iSCSI endpoint support
 
 ## v0.4
 * Backup encryption
