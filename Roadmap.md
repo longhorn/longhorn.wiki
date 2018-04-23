@@ -12,7 +12,6 @@ This is the roadmap we have for the next Longhorn releases. It's a draft and sub
 ## v0.4
 * Backup encryption
 * Base image support
-* iSCSI endpoint support
 * IOPS scheduling
 
 ## v0.5
