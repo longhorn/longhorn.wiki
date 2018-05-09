@@ -13,7 +13,7 @@ This is the roadmap we have for the next Longhorn releases. It's a draft and sub
 * Backup encryption
 * Base image support
 * IOPS scheduling
-* Basic authentication support
+* Authentication support
 
 ## v0.5
 * RancherOS support
