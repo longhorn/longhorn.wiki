@@ -10,16 +10,16 @@ This is the roadmap we have for the next Longhorn releases. It's a draft and sub
 * iSCSI endpoint support
 
 ## v0.4
-* Backup encryption
 * Base image support
-* IOPS scheduling
-* Authentication support
-
-## v0.5
-* RancherOS support
-* Volume stats
 * Progress report for backup, restore and rebuild operation
 * Manager upgrade support
+* RancherOS support
+
+## v0.5
+* Backup encryption
+* Authentication support
+* Volume stats
+* IOPS scheduling
 
 # Past Releases
 ## v0.2
