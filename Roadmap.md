@@ -14,7 +14,6 @@ This is the roadmap we have for the next Longhorn releases. It's a draft and sub
 * Progress report for backup, restore and rebuild operation
 * Manager upgrade support
 * RancherOS support
-* Support RancherVM live migration
 
 ## v0.5
 * Backup encryption
