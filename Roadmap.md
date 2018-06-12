@@ -1,6 +1,9 @@
-This is the roadmap we have for the next Longhorn releases. It's a draft and subject to change.
+This is the roadmap we have for the next Longhorn releases. It's subject to change.
 
-# Upcoming releases
+# Release plan
+[[Longhorn v0.3]]
+
+# Upcoming releases overview
 ## v0.3
 * Longhorn Engine live upgrade
 * Container Storage Interface(CSI) support
@@ -8,15 +11,13 @@ This is the roadmap we have for the next Longhorn releases. It's a draft and sub
 * Capacity based scheduling
 * Backup to S3
 * iSCSI endpoint support
-
-## v0.4
 * Base image support
-* Progress report for backup, restore and rebuild operation
 * Manager upgrade support
 * RancherOS support
 * Support RancherVM live migration
 
-## v0.5
+## v0.4
+* Progress report for backup, restore and rebuild operation
 * Backup encryption
 * Authentication support
 * Volume stats
