@@ -11,7 +11,7 @@
 ## Overview
 Longhorn v0.3 will be a major feature release. It will be an alpha quality release. Don't use it in production.
 
-Starting from v0.3, we will support automatic upgrade from the previous Longhorn release.
+Starting from v0.3, we will support upgrade from the previous Longhorn release.
 
 Starting from v0.3, we will also start to make minor releases for the stable fixes.
 
