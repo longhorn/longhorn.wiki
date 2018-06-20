@@ -18,6 +18,7 @@ This is the roadmap we have for the next Longhorn releases. It's subject to chan
 
 ## v0.4
 * Progress report for backup, restore and rebuild operation
+* Snapshot reserve space support
 * Backup encryption
 * Authentication support
 * Volume stats
