@@ -18,8 +18,8 @@ Starting from v0.3, we will also start to make minor releases for the stable fix
 ## Features in plan
 Below are the features we're planning for the release, subject to change:
 * **Upgrade support**
-  * [**Engine upgrade**](../issues/44) - Engine can be upgraded without volume downtime. Note: Doesn't support upgrading from v0.2 to v0.3.
-  * [**Manager upgrade**](../issues/86) - Manager can be upgraded from previous release, with API downtime. No downtime for the Longhorn volumes (except for v0.2).
+  * [**Engine upgrade**](../issues/44) - Engine can be upgraded from v0.3 to v0.3+ without volume downtime. Upgrading from v0.2 to v0.3 would incur volume downtime.
+  * [**Manager upgrade**](../issues/86) - Manager can be upgraded from previous release, with API downtime. No downtime for the Longhorn volumes (except from v0.2 to v0.3).
 * [**Container Storage Interface(CSI)**](../issues/50) - Support CSI as the Kubernetes storage driver for Kubernetes v1.10+. It will eventually replaced our Flexvolume driver in the future.
 * [**S3 backup target**](../issues/52) - Support S3 as the backup target.
 * [**iSCSI endpoint**](../issues/59) - Support iSCSI as an alternative volume frontend.
