@@ -27,5 +27,4 @@ Below are the features we're planning for the release, subject to change:
 * [**Rancher OS**](../issues/10) - Support using RancherOS as the node OS.
 * [**RancherVM live migration**](../issues/87) - Support RancherVM live migration with Longhorn volume as the root image.
 * [**Multiple disk with capacity based scheduling**](../issues/47) - User can update the node config and set desired disk (mounted to a node directory) to store Longhorn volume data. Longhorn can choose where to place the volume data depends on how much space the disk had left.
-* **Progress Report** - [Rebuild](../issues/46), [Backup](../issues/45), [Restore](../issues/48) will report progress in percentage to the UI.
 * [**Websocket support**](../issues/93) - UI will get the up to date information without refreshing.
