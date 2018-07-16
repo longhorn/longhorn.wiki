@@ -1,0 +1,18 @@
+# Schedule
+
+* Target date: Oct 2018
+
+# Milestones
+
+* [v0.4 Milestone](https://github.com/rancher/longhorn/milestone/1)
+
+# Release Goals
+
+## Overview
+Longhorn v0.4 will be a major feature release. It will be an alpha quality release. Don't use it in production.
+
+## Features in plan
+Below are the features we're planning for the release, subject to change:
+* **[Authentication Support](../issues/64)** - User can use a simple user name/password to login.
+* **[SSL Support](../issues/114)** - Support SSL for the UI.
+* **Progress Report** - [Rebuild](../issues/46), [Backup](../issues/45), [Restore](../issues/48) will report progress in percentage to the UI.
