@@ -9,7 +9,7 @@
 # Release Goals
 
 ## Overview
-Longhorn v0.4 will be a release focus more on stabilization, with a few new features. It will be an alpha quality release. Don't use it in production.
+Longhorn v0.4 will be a release focus more on stabilization and usability, with a few new features. It will be an alpha quality release. Don't use it in production.
 
 ## Features in plan
 Below are the features we're planning for the release, subject to change:
