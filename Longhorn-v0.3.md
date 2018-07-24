@@ -24,7 +24,6 @@ Below are the features we're planning for the release, subject to change:
 * [**S3 backup target**](../issues/52) - Support S3 as the backup target.
 * [**iSCSI endpoint**](../issues/59) - Support iSCSI as an alternative volume frontend.
 * [**Base image**](../issues/78) - Support using [RancherVM base image](https://github.com/rancher/vm/blob/master/docs/images.md#build-vm-container-images) to be used as the base for the volume, so the user will able to start a VM using Longhorn volume as root image.
-* [**Rancher OS**](../issues/10) - Support using RancherOS as the node OS.
 * [**RancherVM live migration**](../issues/87) - Support RancherVM live migration with Longhorn volume as the root image.
 * [**Multiple disk with capacity based scheduling**](../issues/47) - User can update the node config and set desired disk (mounted to a node directory) to store Longhorn volume data. Longhorn can choose where to place the volume data depends on how much space the disk had left.
 * [**Websocket support**](../issues/93) - UI will get the up to date information without refreshing.
