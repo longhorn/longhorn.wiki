@@ -1,7 +1,7 @@
 # Schedule
 
 * Feature freeze: Jul 31, 2018
-* Target release date: Aug 7, 2018
+* Target release date: Aug 22, 2018
 
 # Milestones
 
