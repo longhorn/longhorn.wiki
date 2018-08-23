@@ -2,6 +2,7 @@ This is the roadmap we have for the next Longhorn releases. It's subject to chan
 
 # Release plan
 [[Longhorn v0.3]]
+
 [[Longhorn v0.4]]
 
 # Upcoming releases overview
