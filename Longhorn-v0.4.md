@@ -1,6 +1,6 @@
 # Schedule
 
-* Target date: Oct 2018
+* Target date: No target date.
 
 # Milestones
 
