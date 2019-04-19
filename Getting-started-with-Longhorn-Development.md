@@ -80,7 +80,7 @@ You should add the gopath bin directory to your path. Add the following to your 
   `go get github.com/rancher/dapper`
 
 
-## Install pip and then python 2.7
+## Install pip and python 2.7
 
   `sudo apt install python-pip`
 
