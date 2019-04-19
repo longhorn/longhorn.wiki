@@ -116,7 +116,13 @@ Now you can push your image
 
 After you get a new docker image for this commit, you also need to update your deployment by modifying corresponding `image` value of those `.yaml` file in `/deploy` dir. 
 
-You can use `update_image.sh` to update them. Environment variable `REPO` needs to be set as your DockerHub username before using the script. And be careful that the script is valid only when the initial `image` value is unchanged and in Linux OS.
+You can use `update_image.sh` to update them. Before using the script, environment variable `REPO` needs to be set as your DockerHub username, and the initial `image` value should be unchanged. Be careful that the script is valid only in Linux OS.
+e.g.
+```
+git co -- ./deploy
+./deploy/update_image.sh
+```
+
 
 Then you can re-create or update your longhorn components with these new yaml files. Done
 
@@ -138,12 +144,12 @@ If you just want to check specific test case, you can run `dapper` command.
 
 e.g. `dapper ./scripts/integration-test -- -s -x -k test_cli`
 
-### backupstore
+### other key dependencies of longhorn-engine, e.g. backupstore
 The integration tests are in directory `/integration` of repo `longhorn-test`.
 
-Before running integration test for `backupstore`, you may need to modify the repo url of `backupstore` in `vendor.conf` and update `/vendor`.
+Before running integration test, you may need to push the commit to your personal repo, set the associated repo url and commit in `vendor.conf` then update `/vendor` by running `trash`.
 
-e.g. `github.com/rancher/backupstore    285193fc29528a1ee08272e52800eefd72e782e2  
+e.g. `github.com/rancher/backupstore    <COMMIT_ID>  
   https://github.com/<YOUR_GITHUB_NAME>/backupstore.git`
 
 
