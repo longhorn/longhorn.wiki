@@ -65,7 +65,7 @@ You should add the gopath bin directory to your path. Add the following to your 
   `sudo apt install -y open-iscsi`
 
 
-## Trash
+## Install Trash
   Trash is a dependency management tool written by Rancher for use with rancher. You'll need this to update your dependencies. See more info here:
   [Trash - Go ./vendor manager](https://github.com/rancher/trash)
 
@@ -74,7 +74,7 @@ You should add the gopath bin directory to your path. Add the following to your 
   Warning: Please run trash in **case sensitive file system**, otherwise you may encounter "Permission denied" issues. By default, the filesystem of **Mac OS is case insensitive**.
 
 
-## Dapper
+## Install Dapper
 [Dapper - Docker Build Wrapper](https://github.com/rancher/dapper)
 
   `go get github.com/rancher/dapper`
