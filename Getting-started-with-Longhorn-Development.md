@@ -66,7 +66,7 @@ You should add the gopath bin directory to your path. Add the following to your 
 
 
 ## Trash
-  Trash is a dependency management tool written by Rancher for use with rancher. You'll only need this to update your dependencies. See more info here:
+  Trash is a dependency management tool written by Rancher for use with rancher. You'll need this to update your dependencies. See more info here:
   [Trash - Go ./vendor manager](https://github.com/rancher/trash)
 
   `go get -u github.com/rancher/trash`
@@ -122,6 +122,7 @@ Then you can re-create or update your longhorn components with these new yaml fi
 
 ## Test
 For unit tests,  They will be run when you `make` a new docker image.
+
 For integration tests, they are consist of [pytest](https://docs.pytest.org/en/latest/). 
 
 ### longhorn-manger & longhorn-tests
