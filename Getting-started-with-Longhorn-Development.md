@@ -1,13 +1,24 @@
 # Setting up for Longhorn development
-This page will go over setting up your environment for development work on the current version of longhorn. Since longhorn involves in system programming, it should be tested in Linux environment. If you want to use IDE GoLand in your MacOS, you may need to set up a remote linux server.
+This page will go over setting up your environment for Longhorn development. Since Longhorn(especially engine) uses some Linux system functionalities, it should be tested in a Linux environment. 
 
+Longhorn is mostly built with Go. We recommended using vim + vim-go (https://github.com/fatih/vim-go) in a Linux environment for development. An alternative is using IDE (e.g. GoLand) with your macOS, with a Linux environment set up for building and testing.
 
 # Installations
-## Config GoLand + remote server
+## Install Go
 
-If you don't need IDE GoLand, you can skip this part.
+Follow the instructions on https://golang.org/doc/install
 
-### Sync your code with remote server
+## IDE
+
+### vim + vim-go
+
+Follow the instructions on https://github.com/fatih/vim-go
+
+### GoLand on macOS + a Linux environment
+
+We recommended using GoLand's code synchronization function to a Linux environment for the final build and test.
+
+#### Sync your code with remote server
 1. Click Tools -> Deployment ->  Configuration -> “+” button
 
     1. Choose SFTP
@@ -27,11 +38,11 @@ If you don't need IDE GoLand, you can skip this part.
 
 Warning: Since the local repo and the remote repo are different local repos from git perspective, please keep git commit operations in the same local repo.
 
-### Run go fmt on explict save
+#### Run `go fmt` on explicit save
   Click GoLand -> Preference -> Tools -> File Wathcers -> "+" button -> choose "go fmt"
 
 
-## Install docker
+## Install Docker on Linux
 
   `curl -L https://releases.rancher.com/install-docker/18.09.sh | sh`
 
@@ -44,34 +55,19 @@ Warning: Since the local repo and the remote repo are different local repos from
   `sudo usermod -aG docker $USER`
 
 
-## Install Go
-Install the latest version of go
 
-  `sudo add-apt-repository ppa:longsleep/golang-backports`
-
-  `sudo apt-get update`
-
-  `sudo apt-get install golang-go`
-
-You should add the gopath bin directory to your path. Add the following to your `.profile` or `.bashrc` or other shell file
-
-  `export GOPATH=$HOME/go`
-
-  `export PATH=$PATH:$GOPATH/bin`
-
-
-## Install open-iscsi package
+## Install `open-iscsi` package on Linux
 
   `sudo apt install -y open-iscsi`
 
 
 ## Install Trash
-  Trash is a dependency management tool written by Rancher for use with rancher. You'll need this to update your dependencies. See more info here:
+  Trash is a dependency management tool written by Rancher. You'll need this to update your dependencies. See more info here:
   [Trash - Go ./vendor manager](https://github.com/rancher/trash)
 
   `go get -u github.com/rancher/trash`
 
-  Warning: Please run trash in **case sensitive file system**, otherwise you may encounter "Permission denied" issues. By default, the filesystem of **Mac OS is case insensitive**.
+  Warning: Please run trash in **a case sensitive file system**(e.g. Linux), otherwise you may encounter "Permission denied" issues. In another word, don't run with trash with macOS since the default macOS filesystem is **case insensitive**.
 
 
 ## Install Dapper
@@ -80,33 +76,31 @@ You should add the gopath bin directory to your path. Add the following to your 
   `go get github.com/rancher/dapper`
 
 
-## Install pip and python 2.7
-
-  `sudo apt install python-pip`
-
-  `sudo apt install python2.7`
-
-
-
 # Development
 ## Components
-For backend, Longhorn is consists of [longhorn-manager](https://github.com/rancher/longhorn-manager), [longhorn-engine](https://github.com/rancher/longhorn-engine) and [backupstore](https://github.com/rancher/backupstore), along with [longhorn-tests](https://github.com/rancher/longhorn-tests) as integration tests, and [longhorn charts](https://github.com/rancher/charts/tree/master/proposed/longhorn) for rancher deploying Longhorn.
+For backend, Longhorn is consists of [manager](https://github.com/rancher/longhorn-manager), [engine](https://github.com/rancher/longhorn-engine) and [ui](https://github.com/rancher/longhorn-ui), along with [Longhorn tests](https://github.com/rancher/longhorn-tests) as integration tests, and [longhorn charts](https://github.com/rancher/charts/tree/master/proposed/longhorn) for Rancher to deploy Longhorn.
+
+## Build
+Run `make` in the project's root directory. It will produce a Docker image with the latest build if succeed.
 
 ## How to update dependencies (libs in `/vendor`)
-You will see `vendor.conf` in the project root directory. This file contains all libs with specific version the project needs. You can type `trash` command to update dependencies.
+You will see `vendor.conf` in the project's root directory. This file contains the dependency of the project. You need to rerun `trash` command to update dependencies after you changed `vendor.conf`.
+1. Make sure when submitting PR, separate the change of `vendor.conf` and `vendor` directory into a separate commit.
 
 ## How to deploy modified Longhorn
 ### Package your modified project
-Because all things are containerized, you should package your project as docker image by running `make`.
+Because all things are containerized, you should package your project as a docker image by running `make`.
+
+`make` accepts an environment variable `REPO=` for overriding the default repository. For example, you can run `make REPO=yasker` to product images like `yasker/longhorn-manager:1234567` instead of `rancher/longhorn-manager:1234567`.
 
 ### Upload the image
 Kubernetes always fetches images from DockerHub to create containers. Hence you need to push your images to DockerHub repo. 
 
-If you haven't get one, please register [here](https://hub.docker.com/) and create private repos for the project. 
+If you haven't get one, please register [here](https://hub.docker.com/). 
 
 Then you need to login on your dev machine.
 
-`docker login --username= --password=`
+`docker login`
 
 Now you can push your image
 
@@ -116,7 +110,10 @@ Now you can push your image
 
 After you get a new docker image for this commit, you also need to update your deployment by modifying corresponding `image` value of those `.yaml` file in `/deploy` dir. 
 
-You can use `update_image.sh` to update them. Before using the script, environment variable `REPO` needs to be set as your DockerHub username, and the initial `image` value should be unchanged. Be careful that the script is valid only in Linux OS.
+You can use `update_image.sh` to update them. Before using the script, environment variable `REPO` needs to be set as your DockerHub username, and the initial `image` value should be unchanged. 
+
+The script only works with Linux.
+
 e.g.
 ```
 git co -- ./deploy
@@ -124,34 +121,39 @@ git co -- ./deploy
 ```
 
 
-Then you can re-create or update your longhorn components with these new yaml files. Done
+Then you can re-create or update your longhorn components with these new yaml files.
 
 ## Test
 For unit tests,  They will be run when you `make` a new docker image.
 
-For integration tests, they are consist of [pytest](https://docs.pytest.org/en/latest/). 
+For integration tests, we're using [pytest](https://docs.pytest.org/en/latest/). 
 
-### longhorn-manger & longhorn-tests
+### Longhorn manager & Longhorn tests
 `longhorn-manger` unit tests are in directory `/controller`, `/scheduler` and so on. If you modified these module, you may need to add/modify the unit tests too.
 
 Besides, `longhorn-manger` integration tests are in `longhorn-tests`. After modifying `longhorn-manager`, it's better to check whether adding/modifying integration tests is needed and run this test. 
-You need to manually create new image and deploy them. The procedures are similar to `Development`. By the way, you can add pytest flags in `test.yaml`.
+You need to manually create a new image and deploy them. The procedures are similar to `Development`. By the way, you can modify `pytest` flags in `test.yaml` to run separate tests or enable more verbose output.
 
-### longhorn-engine
-The integration tests are in directory `/integration`. This integration tests will also be run when you `make` new image.
+### Longhorn engine
+The integration tests are in the directory `/integration`. This integration tests will also be run when you `make` new image.
 
-If you just want to check specific test case, you can run `dapper` command. 
+If you just want to check a specific test case, you can use `dapper` command. 
 
 e.g. `dapper ./scripts/integration-test -- -s -x -k test_cli`
 
-### other key dependencies of longhorn-engine, e.g. backupstore
-The integration tests are in directory `/integration` of repo `longhorn-test`.
+### Other key dependencies of longhorn-engine, e.g. backupstore
 
-Before running integration test, you may need to push the commit to your personal repo, set the associated repo url and commit in `vendor.conf` then update `/vendor` by running `trash`.
+Before running integration test, you may need to push the commit to your personal repo, set the associated repo URL and commit in `vendor.conf` then update `/vendor` by running `trash`.
 
 e.g. `github.com/rancher/backupstore    <COMMIT_ID>  
   https://github.com/<YOUR_GITHUB_NAME>/backupstore.git`
 
 
 ## Charts
-After you modified yaml files in `/deploy`, e.g. added a new flag, you may also need to update the corresponding fields in [longhorn charts](https://github.com/rancher/charts/tree/master/proposed/longhorn).
+After you modified yaml files in `/deploy`, e.g. added a new flag, you may also need to update the corresponding fields in [Longhorn Chart](https://github.com/rancher/charts/tree/master/proposed/longhorn).
+
+We don't allow modification of the existing charts.
+
+When you're creating a new chart, it should at least consist of two commits:
+1. Copy the existing `latest` chart to a new directory.
+2. Update the content of `latest` chart and bump up the version number.
