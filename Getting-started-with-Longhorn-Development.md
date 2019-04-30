@@ -1,3 +1,41 @@
+# Tools of the trade
+
+Familiar with those tools is the pre-requirement for developing with Longhorn.
+
+## Git
+
+### Concepts
+`commit`, `branch`, `remote`, `HEAD`, `HEAD^`
+
+### Commands
+`checkout (-b)`, `rebase (-i)`, `remote add`, `push`, `add`, `rm`, `commit (--amend)`, `log`, `show`, `diff`, `status`
+
+### Github
+
+`Fork`, `PR`
+
+## Kubernetes
+
+### Concepts
+
+`pod`, `namespace`, `deployment`, `statefulset`, `daemonset`, `pv`, `pvc`, `crd`, `node`, `yaml`
+
+### kubectl commands
+
+`get`, `describe`, `log`, `exec`, `create`, `delete`, `apply`
+
+### Common aliases
+
+```
+alias k="kubectl"
+alias kdesc="kubectl describe"
+alias kl="kubectl -n longhorn-system"
+alias kldesc="kubectl -n longhorn-system describe"
+```
+
+### Tools
+https://github.com/johanhaleby/kubetail
+
 # Setting up for Longhorn development
 This page will go over setting up your environment for Longhorn development. Since Longhorn(especially engine) uses some Linux system functionalities, it should be tested in a Linux environment. 
 
