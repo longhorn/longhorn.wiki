@@ -8,7 +8,7 @@ Familiar with those tools is the pre-requirement for developing with Longhorn.
 `commit`, `branch`, `remote`, `HEAD`, `HEAD^`
 
 ### Commands
-`checkout (-b)`, `rebase (-i)`, `remote add`, `push`, `add`, `rm`, `commit (--amend)`, `log`, `show`, `diff`, `status`
+`checkout (-b)`, `rebase (-i)`, `remote add`, `push`, `pull --rebase`, `add`, `rm`, `commit (--amend)`, `log`, `show`, `diff`, `status`
 
 ### Github
 
