@@ -64,7 +64,9 @@ We recommended using GoLand's code synchronization function to a Linux environme
     2. In Connection 
         1. Host: IP address of the remote server
         2. User Name: user name of the remote host
-        3. Authentication: choose Key pair, find your private key path (usually `~/.ssh/id_rsa`)
+        3. Authentication: choose Key pair, find your private key path (usually `~/.ssh/id_rsa`).
+
+           If you meet error `Keypair '/home/xxx/.ssh/id_rsa' is corrupt or has unknown format. Only SSH2 keys in OpenSSH format (DSA, RSA or ECDSA) or PuTTY private key *.ppk keys are supported......`, you can run `ssh-keygen -m PEM -C "<Your_Email>"` to re-generate key for GoLand. See https://intellij-support.jetbrains.com/hc/en-us/community/posts/360001301679-invalid-priatekey-error
         4. Root path: click Autodetect
 
     3. In Mappings
@@ -154,7 +156,7 @@ The script only works with Linux.
 
 e.g.
 ```
-git co -- ./deploy
+git checkout -- ./deploy
 ./deploy/update_image.sh
 ```
 
