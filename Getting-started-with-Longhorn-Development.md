@@ -197,3 +197,9 @@ We don't allow modification of the existing charts.
 When you're creating a new chart, it should at least consist of two commits:
 1. Copy the existing `latest` chart to a new directory.
 2. Update the content of `latest` chart and bump up the version number.
+
+# Project management
+
+We're using ZenHub for Longhorn's project management. You can download the browser extension [here](https://www.zenhub.com/extension).
+
+After installing it, you can navigate to [here](https://github.com/longhorn/longhorn#zenhub) to take a look at Longhorn's issue dashboard.
