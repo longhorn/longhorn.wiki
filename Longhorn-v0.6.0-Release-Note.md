@@ -15,6 +15,8 @@ Highlights:
 1. [Support Pod Security Policy](https://github.com/longhorn/longhorn/issues/603).
 1. UI now shows the progress for [backup](https://github.com/longhorn/longhorn/issues/45), [restore](https://github.com/longhorn/longhorn/issues/49) and [snapshot deleting](https://github.com/longhorn/longhorn/issues/665).
 
+See all the issues got resolved in v0.6.0 [here](https://github.com/longhorn/longhorn/milestone/8).
+
 Note:
 1. The base image feature was removed in v0.6.0. If you're using the feature, do not upgrade to v0.6.0.
 2. Make sure to follow the [offline upgrade](https://github.com/longhorn/longhorn/blob/master/docs/upgrade.md#offline-upgrade) process for upgrade.
