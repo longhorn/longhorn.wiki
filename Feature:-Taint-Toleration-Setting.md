@@ -28,4 +28,5 @@ Users can modify the existing tolerations or add more tolerations.
 
 # History
 [Original feature request](https://github.com/longhorn/longhorn/issues/584)
+
 Available since v0.6.0
