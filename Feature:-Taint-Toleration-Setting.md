@@ -6,7 +6,7 @@ For more Kubernetes taint and toleration info, see:
 
 # Setup
 ## During Longhorn deployment
-See: [Customize default settings](https://github.com/longhorn/longhorn/wiki/Feature:-Customized-Default-Setting#usage)
+Follow the instructions to set init taint tolerations: [Customize default settings](https://github.com/longhorn/longhorn/wiki/Feature:-Customized-Default-Setting#usage)
 
 ## After Longhorn deployment
 The taint toleration setting can be found at Longhorn UI:
