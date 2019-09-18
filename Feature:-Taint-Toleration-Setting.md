@@ -7,12 +7,14 @@ For more Kubernetes taint and toleration info, see below:
 # Setup
 ## During deploying Longhorn
 The taint toleration setting can be added when users deploy Longhorn via Rancher UI:
+
 <Your cluster> -> System -> Apps -> Launch -> longhorn -> LONGHORN DEFAULT SETTINGS -> Kubernetes Taint Toleration
 
 Users can set init tolerations here.
 
 ## After Longhorn deployment
 The taint toleration setting can be found at Longhorn UI:
+
 Setting -> General -> Kubernetes Taint Toleration
 
 Users can modify the existing tolerations or add more tolerations.
