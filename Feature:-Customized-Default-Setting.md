@@ -56,19 +56,19 @@ For example:
 In `longhorn/chart/values.yaml`:
 ```
 defaultSettings:
-  backup-target: s3://backupbucket@us-east-1/backupstore
-  backup-target-credential-secret: minio-secret 
-  create-default-disk-labeled-nodes: true
-  default-data-path: /var/lib/rancher/longhorn-example/
-  replica-soft-anti-affinity: false
-  storage-over-provisioning-percentage: 600
-  storage-minimal-available-percentage: 15
-  upgrade-checker: false
-  default-replica-count: 2
-  guaranteed-engine-cpu:
-  default-longhorn-static-storage-class: longhorn-static-example
-  backupstore-poll-interval: 500
-  taint-toleration: key1=value1:NoSchedule; key2:NoExecute
+  backupTarget: s3://backupbucket@us-east-1/backupstore
+  backupTargetCredentialSecret: minio-secret 
+  createDefaultDiskLabeledNodes: true
+  defaultDataPath: /var/lib/rancher/longhorn-example/
+  replicaSoftAntiAffinity: false
+  storageOverProvisioningPercentage: 600
+  storageMinimalAvailablePercentage: 15
+  upgradeChecker: false
+  defaultReplicaCount: 2
+  guaranteedEngineCPU:
+  defaultLonghornStaticStorageClass: longhorn-static-example
+  backupstorePollInterval: 500
+  taintToleration: key1=value1:NoSchedule; key2:NoExecute
 ```
 
 Then use helm command:
