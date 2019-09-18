@@ -1,3 +1,7 @@
+## Customized Default Setting
+
+To setup setting before installing Longhorn, see [Customized Default Setting](https://github.com/longhorn/longhorn/wiki/Feature:-Customized-Default-Setting) for details.
+
 ## General
 #### Backup Target
 * Example: `s3://backupbucket@us-east-1/backupstore`
