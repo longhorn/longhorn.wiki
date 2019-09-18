@@ -1,7 +1,7 @@
 # Overview
 If users want to create nodes with large storage spaces for Longhorn only (to store replica data) and reject other general workloads, they can taint those nodes and add tolerations for Longhorn components. Then Longhorn can be deployed on those nodes.
 
-For more Kubernetes taint and toleration info, see below:
+For more Kubernetes taint and toleration info, see:
 [Kubernetes Taint & Tolerations](https://kubernetes.io/docs/concepts/configuration/taint-and-toleration/)
 
 # Setup
