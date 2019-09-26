@@ -61,4 +61,10 @@ kubectl delete crd instancemanagers.longhorn.rancher.io
 Check the image version of longhorn system workloads. If it’s incorrect, back to step 1 and redo the whole workaround steps. 
 - The incorrect image version means Helm somehow messes up the current release. Then we need to delete those workloads and the related release history to let Helm reinstall the whole app.
 
-### 5. Verify Longhorn works as normal.
+### 5. Delete the DaemonSet created by old longhorn manager
+Delete the engine image DaemonSet whose related engine image is using `longhornio/longhorn-engine:v0.6.0`:
+```
+kubectl -n longhorn-system delete ds "engine-image-$(kubectl -n longhorn-system get engineimage --output=jsonpath="{.items[?(@.spec.image==\"longhornio/longhorn-engine:v0.6.0\")].metadata.name}")"
+```
+
+### 6. Verify Longhorn works as normal.
