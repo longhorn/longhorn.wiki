@@ -9,7 +9,10 @@ Now we will introduce this workaround to help users recover from a rollback fail
 # Workaround 
 ## In which condition users can use this workaround
 1. The longhorn system app is getting stuck in upgrade/rollback.
-2. The error message `Failed to install app longhorn-system. Error: UPGRADE FAILED: timed out waiting for the condition` or `Failed to install app longhorn-system. Error: UPGRADE FAILED: transport is closing` occurs on the app detail page.
+2. The error message 
+`Failed to install app longhorn-system. Error: UPGRADE FAILED: timed out waiting for the condition` 
+or 
+`Failed to install app longhorn-system. Error: UPGRADE FAILED: transport is closing` occurs on the app detail page.
 
 ## Steps
 ### 1. Delete all workloads 
