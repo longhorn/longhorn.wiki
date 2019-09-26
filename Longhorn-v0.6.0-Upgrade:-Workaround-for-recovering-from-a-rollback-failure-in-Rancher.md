@@ -1,5 +1,5 @@
 ## Background
-Due to a Longhorn bug, some users failed to upgrade the Longhorn `v0.6.0`: https://github.com/longhorn/longhorn/issues/754
+Due to a Longhorn bug, some users failed to upgrade Longhorn to version `v0.6.0`: https://github.com/longhorn/longhorn/issues/754
 
 Then they tried to roll back to `v0.5.0` via Rancher UI. But unfortunately another Rancher/Helm bug was trigged and users got stuck in that rollback failure state:
 https://github.com/longhorn/longhorn/issues/755
@@ -47,7 +47,7 @@ kubectl -n longhorn-system delete cm <longhorn-system.vxxx>
 
 ### 3. Upgrade to the newest version
 Use the Rancher App page to upgrade Longhorn to `v0.6.1`. 
-- Since there is no release history now, Helm will apply `install` rather than `upgrade` to avoid the panic caused by force upgrade function.
+- Since there is no release history now, Helm will apply `install` rather than `upgrade` to avoid [the panic caused by force upgrade function](https://github.com/helm/helm/pull/4630).
 
 ### 4. Check the image version
 Check the image version of longhorn system workloads. If it’s incorrect, back to step 1 and redo the whole workaround steps. 
