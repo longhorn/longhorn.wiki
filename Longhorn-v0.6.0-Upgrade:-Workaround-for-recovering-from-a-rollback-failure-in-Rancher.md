@@ -35,7 +35,7 @@ kubectl -n longhorn-system delete job longhorn-post-upgrade
 ### 2. Delete release histories of Helm
 Delete all ConfigMaps named `longhorn-system.v<version number>` in namespace `longhorn-system`. e.g. `longhorn-system.v2`. 
 - Those are release histories of Longhorn, recorded by the Helm.
-- Do not remove other config maps.
+- Do not remove the config maps without the `longhorn-system.v` prefix.
 
 These ConfigMaps can be deleted via Rancher UI or `kubectl` commands. 
 
