@@ -1,3 +1,5 @@
+# Validation in progress. Not available yet.
+
 ## Background
 Due to a Longhorn bug, some users failed to upgrade Longhorn to version `v0.6.0`: https://github.com/longhorn/longhorn/issues/754
 
