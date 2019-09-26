@@ -42,7 +42,7 @@ These ConfigMaps can be deleted via Rancher UI or `kubectl` commands.
 If you prefer `kubectl` commands rather than Rancher UI, you can use the following commands to find out then delete all related ConfigMaps.
 ```
 kubectl -n longhorn-system get cm
-kubectl -n longhorn-system delete cm <the ConfigMap standing for release histories>
+kubectl -n longhorn-system delete cm <longhorn-system.vxxx>
 ```
 
 ### 3. Upgrade to the newest version
