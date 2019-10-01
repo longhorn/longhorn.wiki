@@ -56,7 +56,7 @@ kubectl -n longhorn-system delete cm longhorn-default-setting
 - You can check [this doc](https://github.com/longhorn/longhorn/wiki/Longhorn-v0.6.0-Upgrade:-caveats-about-rolling-back-to-v0.5.0) for the details.
 
 ### 4. Upgrade to the newest version
-Use the Rancher App page to upgrade Longhorn to `v0.6.1`. 
+Use the Rancher App page to upgrade Longhorn to the latest version. 
 - Since there is no release history now, Helm will apply `install` rather than `upgrade` to avoid [the panic caused by force upgrade function](https://github.com/helm/helm/pull/4630).
 
 ### 5. Check the image version
