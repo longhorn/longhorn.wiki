@@ -7,10 +7,10 @@
 ## Instruction
 ### The instruction is applied only if:
 1. Longhorn is rolled back/upgraded from v0.6.x to v0.5.0 or earlier.
-* Don't matter if v0.6.x upgrade succeeded or not.
+* Don't matter if the previous v0.6.x upgrade succeeded or not.
 
 ### Step:
-The user need to clean up the resources (introduced by failed v0.6.x upgrade process):
+The user need to clean up the resources (introduced by v0.6.x upgrade process):
 ```
 kubectl patch -p '{"metadata":{"finalizers": null}}' crd instancemanagers.longhorn.rancher.io
 kubectl delete crd instancemanagers.longhorn.rancher.io
