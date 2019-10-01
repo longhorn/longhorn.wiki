@@ -6,7 +6,7 @@
 
 ## Instruction
 ### The instruction is applied only if:
-1. Longhorn is rolled back/upgraded from v0.6.x to v0.5.0 or earlier.
+1. Longhorn is rolled back/downgraded from v0.6.x to v0.5.0 or earlier.
 * Don't matter if the previous v0.6.x upgrade succeeded or not.
 
 ### Step:
