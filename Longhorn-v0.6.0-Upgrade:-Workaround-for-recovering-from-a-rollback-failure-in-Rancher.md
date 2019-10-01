@@ -48,11 +48,9 @@ kubectl -n longhorn-system delete cm <longhorn-system.vxxx>
 ```
 
 ### 3. Upgrade to the newest version
+- **Warning**: We highly recommend users to directly upgrade to `v0.6.1` rather than continuing downgrading to `v0.5.0`. If you do prefer to downgrade to `v0.5.0`, you need to follow this [doc](https://github.com/longhorn/longhorn/wiki/Longhorn-v0.6.0-Upgrade:-Longhorn-is-rolled-back-to-v0.5.0-then-re-upgraded-to-v0.6.x)
 Use the Rancher App page to upgrade Longhorn to `v0.6.1`. 
 - Since there is no release history now, Helm will apply `install` rather than `upgrade` to avoid [the panic caused by force upgrade function](https://github.com/helm/helm/pull/4630).
-- We highly recommend users to directly upgrade to `v0.6.1` rather than continuing downgrading to `v0.5.0` in this case. The downgrade from `v0.6.0` to `v0.5.0` cannot clean up the leftovers/new resources introduced by the failed `v0.6.0` upgrade. And those leftovers will block Helm re-upgrading the Longhorn app from `v0.5.0` to `v0.6.1` later. 
-- **Warning**: If you do prefer to downgrade to `v0.5.0`, you need to follow this [doc](https://github.com/longhorn/longhorn/wiki/Longhorn-v0.6.0-Upgrade:-Longhorn-is-rolled-back-to-v0.5.0-then-re-upgraded-to-v0.6.x)
-```
 
 ### 4. Check the image version
 Check the image version of longhorn system workloads. If it’s incorrect, back to step 1 and redo the whole workaround steps. 
