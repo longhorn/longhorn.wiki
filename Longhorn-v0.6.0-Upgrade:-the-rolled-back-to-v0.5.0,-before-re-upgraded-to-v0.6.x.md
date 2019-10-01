@@ -11,7 +11,7 @@
 2. Longhorn will be re-upgraded to v0.6.x later
 
 ### Step:
-The user need to clean up the new resource introduced by failed v0.6.x upgrade before re-upgrade:
+The user need to clean up the resources (introduced by failed v0.6.x upgrade process) before re-upgrade:
 ```
 kubectl patch -p '{"metadata":{"finalizers": null}}' crd instancemanagers.longhorn.rancher.io
 kubectl delete crd instancemanagers.longhorn.rancher.io
