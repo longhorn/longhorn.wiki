@@ -47,11 +47,16 @@ kubectl -n longhorn-system get cm
 kubectl -n longhorn-system delete cm <longhorn-system.vxxx>
 ```
 
-### 3. Upgrade to the newest version
-- **Warning**: We highly recommend users to directly upgrade to `v0.6.1` rather than continuing downgrading to `v0.5.0`. If you do prefer to downgrade to `v0.5.0`, you need to follow this [doc](https://github.com/longhorn/longhorn/wiki/Longhorn-v0.6.0-Upgrade:-Longhorn-is-rolled-back-to-v0.5.0-then-re-upgraded-to-v0.6.x)
+### 3. Clean up the resources introduced by the failed v0.6.0 upgrade
+```
+kubectl patch -p '{"metadata":{"finalizers": null}}' crd instancemanagers.longhorn.rancher.io
+kubectl delete crd instancemanagers.longhorn.rancher.io
+kubectl -n longhorn-system delete cm longhorn-default-setting
+```
+- You can check [this doc](https://github.com/longhorn/longhorn/wiki/Longhorn-v0.6.0-Upgrade:-caveats-about-rolling-back-to-v0.5.0) for the details.
 
+### 4. Upgrade to the newest version
 Use the Rancher App page to upgrade Longhorn to `v0.6.1`. 
-
 - Since there is no release history now, Helm will apply `install` rather than `upgrade` to avoid [the panic caused by force upgrade function](https://github.com/helm/helm/pull/4630).
 
 ### 4. Check the image version
