@@ -1,3 +1,7 @@
+## Note
+
+Please make a backup of the volumes if possible before proceeding.
+
 ## Background
 Due to a Longhorn bug, some users failed to upgrade Longhorn to version `v0.6.0`: https://github.com/longhorn/longhorn/issues/754
 
