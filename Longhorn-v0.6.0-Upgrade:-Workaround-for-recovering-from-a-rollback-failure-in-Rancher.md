@@ -6,10 +6,10 @@ Due to a Longhorn bug, some users failed to upgrade Longhorn to version `v0.6.0`
 Then they tried to roll back to `v0.5.0` via Rancher UI. But unfortunately another Rancher/Helm bug was trigged and users got stuck in that rollback failure state:
 https://github.com/longhorn/longhorn/issues/755
 
-Here we document the workaround to help users recover from a rollback failure of Longhorn app.
+Here we document the workaround to help users recover from a rollback failure of the Longhorn app.
 
 ## Workaround applies only if:
-1. The Longhorn app is getting stuck in upgrade/rollback.
+1. The Longhorn app is getting stuck in upgrade/rollback from v0.6.0 to v0.5.0.
 2. The error message: 
 ```
 Failed to install app longhorn-system. Error: UPGRADE FAILED: timed out waiting for the condition
