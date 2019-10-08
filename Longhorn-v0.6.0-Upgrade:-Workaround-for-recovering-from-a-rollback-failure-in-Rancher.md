@@ -1,5 +1,3 @@
-# Validation in progress. Not available yet.
-
 ## Background
 Due to a Longhorn bug, some users failed to upgrade Longhorn to version `v0.6.0`: https://github.com/longhorn/longhorn/issues/754
 
@@ -55,7 +53,7 @@ kubectl -n longhorn-system delete cm longhorn-default-setting
 ```
 - You can check [this doc](https://github.com/longhorn/longhorn/wiki/Longhorn-v0.6.0-Upgrade:-caveats-about-rolling-back-to-v0.5.0) for the details.
 
-### 4. Upgrade to the newest version v0.6.2
+### 4. Upgrade to the version **v0.6.2**
 Use the Rancher App page to upgrade Longhorn to the latest version. The error message in the Rancher UI will disappear.
 - Since there is no release history now, Helm will apply `install` rather than `upgrade` to avoid [the panic caused by force upgrade function](https://github.com/helm/helm/pull/4630).
 
