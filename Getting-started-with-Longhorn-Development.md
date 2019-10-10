@@ -1,43 +1,5 @@
-# Tools of the trade
-
-Familiar with those tools is the pre-requirement for developing with Longhorn.
-
-## Git
-
-### Concepts
-`commit`, `branch`, `remote`, `HEAD`, `HEAD^`
-
-### Commands
-`checkout (-b)`, `rebase (-i)`, `remote add`, `push`, `pull --rebase`, `add`, `rm`, `commit (--amend)`, `log`, `show`, `diff`, `status`
-
-### Github
-
-`Fork`, `PR`
-
-## Kubernetes
-
-### Concepts
-
-`pod`, `namespace`, `deployment`, `statefulset`, `daemonset`, `pv`, `pvc`, `crd`, `node`, `yaml`
-
-### kubectl commands
-
-`get`, `describe`, `log`, `exec`, `create`, `delete`, `apply`
-
-### Common aliases
-
-```
-alias k="kubectl"
-alias kdesc="kubectl describe"
-alias kl="kubectl -n longhorn-system"
-alias kldesc="kubectl -n longhorn-system describe"
-```
-
-### Tools
-https://github.com/johanhaleby/kubetail
-
 # Setting up for Longhorn development
-This page will go over setting up your environment for Longhorn development. Since Longhorn(especially engine) uses some Linux system functionalities, it should be tested in a Linux environment. 
+This page will go over setting up your environment for Longhorn development. Since Longhorn(especially engine) uses some Linux system functionalities, it needs to be developed and tested in a Linux environment. 
 
 Longhorn is mostly built with Go. We recommended using vim + vim-go (https://github.com/fatih/vim-go) in a Linux environment for development. An alternative is using IDE (e.g. GoLand) with your macOS, with a Linux environment set up for building and testing.
 
@@ -94,7 +56,8 @@ Warning: Since the local repo and the remote repo are different local repos from
 
   `sudo usermod -aG docker $USER`
 
-
+## Install K3S on Linux
+You can develop Longhorn in a single-node installation using [K3S](https://github.com/rancher/k3s). You can use the `--no-traefik` option to make your dev machine's port 80 available to Longhorn UI instead of Traefik.
 
 ## Install `open-iscsi` package on Linux
 
@@ -128,12 +91,24 @@ You will see `vendor.conf` in the project's root directory. This file contains t
 1. Make sure when submitting PR, separate the change of `vendor.conf` and `vendor` directory into a separate commit.
 
 ## How to deploy modified Longhorn
-### Package your modified project
+### Use script to help the deployment
+
+You can use [lm-update.sh](https://github.com/longhorn/longhorn/blob/master/dev/scripts/lm-update.sh) to perform a quick update on Longhorn manager deployment. Run
+```
+make
+lm-update.sh <docker-username>
+```
+Would update the existing Longhorn deployment to use the latest changes.
+
+Noted that `lm-update.sh` only works with an existing Longhorn deployment since it will skip unnecessary steps to deploy other Kubernetes components.
+
+If you prefer not to use `lm-update.sh`, following the steps below to update the deployment:
+#### Package your modified project
 Because all things are containerized, you should package your project as a docker image by running `make`.
 
-`make` accepts an environment variable `REPO=` for overriding the default repository. For example, you can run `make REPO=yasker` to product images like `yasker/longhorn-manager:1234567` instead of `rancher/longhorn-manager:1234567`.
+*  `make` also accepts an environment variable `REPO=` for overriding the default repository. For example, you can run `make REPO=yasker` to product images like `yasker/longhorn-manager:1234567` instead of `rancher/longhorn-manager:1234567`.
 
-### Upload the image
+#### Upload the image
 Kubernetes always fetches images from DockerHub to create containers. Hence you need to push your images to DockerHub repo. 
 
 If you haven't get one, please register [here](https://hub.docker.com/). 
@@ -146,7 +121,7 @@ Now you can push your image
 
 `docker push <USER_NAME>/<REPO_NAME>:<VERSION>`
 
-### Deploy/Update your Longhorn
+#### Deploy/Update your Longhorn
 
 After you get a new docker image for this commit, you also need to update your deployment by modifying corresponding `image` value of those `.yaml` file in `/deploy` dir. 
 
@@ -203,3 +178,41 @@ When you're creating a new chart, it should at least consist of two commits:
 We're using ZenHub for Longhorn's project management. You can download the browser extension [here](https://www.zenhub.com/extension).
 
 After installing it, you can navigate to [here](https://github.com/longhorn/longhorn#zenhub) to take a look at Longhorn's issue dashboard.
+
+# Tools of the trade
+
+Familiar with those tools is the pre-requirement for developing with Longhorn.
+
+## Git
+
+### Concepts
+`commit`, `branch`, `remote`, `HEAD`, `HEAD^`
+
+### Commands
+`checkout (-b)`, `rebase (-i)`, `remote add`, `push`, `pull --rebase`, `add`, `rm`, `commit (--amend)`, `log`, `show`, `diff`, `status`
+
+### Github
+
+`Fork`, `PR`
+
+## Kubernetes
+
+### Concepts
+
+`pod`, `namespace`, `deployment`, `statefulset`, `daemonset`, `pv`, `pvc`, `crd`, `node`, `yaml`
+
+### kubectl commands
+
+`get`, `describe`, `log`, `exec`, `create`, `delete`, `apply`
+
+### Common aliases
+
+```
+alias k="kubectl"
+alias kdesc="kubectl describe"
+alias kl="kubectl -n longhorn-system"
+alias kldesc="kubectl -n longhorn-system describe"
+```
+
+### Tools
+https://github.com/johanhaleby/kubetail
