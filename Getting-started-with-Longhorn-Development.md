@@ -6,7 +6,7 @@ Longhorn is mostly built with Go. We recommended using vim + vim-go (https://git
 # Installations
 ## Install Go
 
-Follow the instructions on https://golang.org/doc/install
+Follow the instructions on https://golang.org/doc/install . Recommend version v1.13.3+.
 
 ## IDE
 
@@ -64,15 +64,6 @@ You can develop Longhorn in a single-node installation using [K3S](https://githu
   `sudo apt install -y open-iscsi`
 
 
-## Install Trash
-  Trash is a dependency management tool written by Rancher. You'll need this to update your dependencies. See more info here:
-  [Trash - Go ./vendor manager](https://github.com/rancher/trash)
-
-  `go get -u github.com/rancher/trash`
-
-  Warning: Please run trash in **a case sensitive file system**(e.g. Linux), otherwise you may encounter "Permission denied" issues. In another word, don't run with trash with macOS since the default macOS filesystem is **case insensitive**.
-
-
 ## Install Dapper
 [Dapper - Docker Build Wrapper](https://github.com/rancher/dapper)
 
@@ -86,9 +77,13 @@ For backend, Longhorn is consists of [manager](https://github.com/rancher/longho
 ## Build
 Run `make` in the project's root directory. It will produce a Docker image with the latest build if succeed.
 
-## How to update dependencies (libs in `/vendor`)
-You will see `vendor.conf` in the project's root directory. This file contains the dependency of the project. You need to rerun `trash` command to update dependencies after you changed `vendor.conf`.
-1. Make sure when submitting PR, separate the change of `vendor.conf` and `vendor` directory into a separate commit.
+## How to update dependencies
+Though Longhorn uses `go mod` to manage the dependency, we still keep `/vendor` for the convenience of the building without depending on the Internet.
+
+* If you've modified the dependency of the code, use `go get <github.com/xxx>@<version/commit>` on the root directory to update the `go.mod` to the specified version if needed.
+* Before submitting the PR, run `go mod tidy` and `go mod vendor` to update the dependency.
+* Use `replace` section in the `go.mod` to test your own changes before checking it in.
+* Make sure when submitting PR, separate the change of `go.mod`, `go.sum` and `vendor` directory into a separate commit.
 
 ## How to deploy modified Longhorn
 ### Use script to help the deployment
