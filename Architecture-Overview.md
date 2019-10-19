@@ -40,7 +40,7 @@ Longhorn engine doesn't depend on Kubernetes.
 * Real-time bandwidth/IOPS
 
 ### Engine related components
-#### [Instance Manager](https://github.com/longhorn/longhorn-instance-manager)
+#### Instance Manager
 Before v0.6.0, each Longhorn engine or replica starts as a Kubernetes pod. Instance Manager was introduced in v0.6.0 release to solve the per node Pod limitation issue.
 
 Now Instance Managers are running on every node to provide the means to launch engine and replica processes. Instead of starting engine and replica as Pod, Instance Manager will start the engine and replica as processes respectively.
