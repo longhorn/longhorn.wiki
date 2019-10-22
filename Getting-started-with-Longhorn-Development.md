@@ -151,13 +151,14 @@ If you just want to check a specific test case, you can use `dapper` command.
 
 e.g. `dapper ./scripts/integration-test -- -s -x -k test_cli`
 
-### Other key dependencies of longhorn-engine, e.g. backupstore
+### backupstore
+You can run `make` to build and run the unit tests for the repo. Before testing the repo, you need to install NFS kernel server:
+```
+sudo apt install nfs-kernel-server
+```
 
-Before running integration test, you may need to push the commit to your personal repo, set the associated repo URL and commit in `vendor.conf` then update `/vendor` by running `trash`.
-
-e.g. `github.com/rancher/backupstore    <COMMIT_ID>  
-  https://github.com/<YOUR_GITHUB_NAME>/backupstore.git`
-
+### Other key dependencies of longhorn-engine
+Before running the integration test, you may need to push the commit to your personal repo, set the associated repo URL and commit ID in `go.mod` then update `/vendor`. See [here](https://github.com/longhorn/longhorn/wiki/Getting-started-with-Longhorn-Development/_edit#how-to-update-dependencies) for the details.
 
 ## Charts
 After you modified yaml files in `/deploy`, e.g. added a new flag, you may also need to update the corresponding fields in [Longhorn Chart](https://github.com/rancher/charts/tree/master/proposed/longhorn).
