@@ -151,13 +151,13 @@ If you just want to check a specific test case, you can use `dapper` command.
 
 e.g. `dapper ./scripts/integration-test -- -s -x -k test_cli`
 
-### backupstore
-You can run `make` to build and run the unit tests for the repo. Before testing the repo, you need to install NFS kernel server:
+### Backupstore
+It's a key dependency of the Longhorn engine. And the integration test of the Longhorn engine will cover some use cases of this repo. But you can run `make` to build and run the unit tests for the repo. Before testing the repo, you need to install NFS kernel server:
 ```
 sudo apt install nfs-kernel-server
 ```
 
-### Other key dependencies of longhorn-engine
+### Other dependencies of longhorn-engine
 Before running the integration test, you may need to push the commit to your personal repo, set the associated repo URL and commit ID in `go.mod` then update `/vendor`. See [here](https://github.com/longhorn/longhorn/wiki/Getting-started-with-Longhorn-Development/_edit#how-to-update-dependencies) for the details.
 
 ## Charts
