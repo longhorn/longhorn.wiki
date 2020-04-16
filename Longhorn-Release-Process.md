@@ -1,0 +1,13 @@
+1. Make sure the latest builds are all green.
+2. Tag following repositories with the same tag on master, e.g. v0.8.1-rc1
+    * https://github.com/longhorn/longhorn-manager
+    * https://github.com/longhorn/longhorn-engine
+    * https://github.com/longhorn/longhorn-ui
+    * https://github.com/longhorn/longhorn-tests
+3. Drone will build and push the related tagged image to the Docker Hub.
+4. Synchronize Longhorn deployment [YAML](https://github.com/longhorn/longhorn/blob/master/deploy/longhorn.yaml) with Longhorn Manager
+5. Modify the image tags in the deployment YAML manually.
+6. Modify the chart tags in the deployment YAML manually.
+7. Commit the change. Create a release using GitHub on https://github.com/longhorn/longhorn .
+    * For RC releases, create the release in the versioned branch, e.g. v0.8.1
+    * For formal releases, create the release in the versioned branch first, then use `merge` to merge to the master.
