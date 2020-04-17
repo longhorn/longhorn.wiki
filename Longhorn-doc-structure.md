@@ -2,60 +2,73 @@ The Longhorn Documentation
 
 * What is Longhorn?
 * Architecture
-* Longhorn Concepts
+* Concepts (rename from `Longhorn Concepts`)
 * Terminology
-* Configuration Reference
-* Examples
 * Contributing
 
-Install
+Deploy Longhorn
 
-* Installation Requirements
-* Install as a Rancher Catalog App
-* Install With Kubectl
-* Install with Helm
+* Installation (previously Installation Requirements)
+  * Install as a Rancher Catalog App
+  * Install With Kubectl
+  * Install with Helm
 * Accessing the UI
+    * Create NGINX Ingress Controller with Basic Authentication
 * Uninstall Longhorn
+* Best Practise Configuration (previously Configuration Reference)
+* Upgrade
+  * Upgrading Longhorn Manager
+    * From v0.7.0+
+    * From v0.6.2 to v0.7.0
+    * (remove From v0.3.0)
+    * (remove From v0.2.0 and Older)
+  * Upgrading Longhorn Engine
 
-Upgrade
-
-* Upgrading Longhorn Engine
-* Upgrading Longhorn Manager
-  * From v0.7.0+
-  * From v0.6.2 to v0.7.0
-  * From v0.3.0
-  * From v0.2.0 and Older
-
-Working with Volumes and Nodes
+Volumes and Nodes
 
 * Create Longhorn Volumes
-* Multiple Disk Support
+* Workload Identification for a Volume
 * Storage Tags
 * Volume Expansion
-* Taints and Tolerations
-* Workload Identification for a Volume
-* Node Failure Handling with Longhorn
-* Troubleshooting
+* Multiple Disk Support
 
-Backup and Restore
+Snapshots and Backups
 
-* Setting a Backup Target
-* Create a Snapshot
-* Set up BackupStores and BackupTargets
-* Create a Backup
-* Recurring Snapshots
-* Restore a Volume From a Snapshot
-* Restoring Volumes for Kubernetes StatefulSets
-* Use command restore-to-file
+* Snapshot (including create, delete, revert snapshot)
+* Backup and Restore
+    * Setting a Backup Target (merge with Set up BackupStores as BackupTargets)
+    * Create a Backup
+    * Restore from a backup
+* Recurring Snapshots and Backups
+* Disaster Recovery Volumes (renamed)
+
+High Availability
+
 * Recover volume after unexpected detachment
-* Setup Disaster Recovery Volumes
+* Node Failure Handling with Longhorn
+
+User guide
+* Dynamic provisioning volume using Storage Class
+* Create volume and create PV/PVC manually
+* Restoring Volumes for Kubernetes StatefulSets
+* Maintenance (new)
+* Examples
 
 Advanced Resources
 
+* Settings reference (add explanations to every setting)
+* Volume
+    * Recover from a single replica (new)
+* Backup
+    * Use command restore-to-file
+* Deploy
+    * Customizing Default Settings
+    * Air Gap Installation
+    * Taints and Tolerations
+* OS/Distro specific configuration
+    * Longhorn CSI on K3s (renamed)
+    * Longhorn CSI on RKE and CoreOS (renamed)
+    * (I remember to have a GKE one somewhere should be here too.)
+* Use Longhorn volume as an iSCSI Target (renamed)
 * Migrating from the Flexvolume Driver to CSI
-* Customizing Default Settings
-* Connecting to an iSCSI Target
-* Additional Configuration for Longhorn CSI on K3s
-* Additional Configuration for Longhorn CSI on RKE and CoreOS
-* Create NGINX Ingress Controller with Basic Authentication
-
+* Troubleshooting
