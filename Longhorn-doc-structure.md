@@ -46,6 +46,8 @@ High Availability
 
 * Recover volume after unexpected detachment
 * Node Failure Handling with Longhorn
+* Recover from a Longhorn replica without system installed(new)
+* Recover from a Longhorn backup without system installed (renamed from restore-from-file)
 
 User guide
 * Dynamic provisioning volume using Storage Class
@@ -57,10 +59,6 @@ User guide
 Advanced Resources
 
 * Settings reference (add explanations to every setting)
-* Volume
-    * Recover from a single replica (new)
-* Backup
-    * Use command restore-to-file
 * Deploy
     * Customizing Default Settings
     * Air Gap Installation
