@@ -20,13 +20,11 @@ Install
 Upgrade
 
 * Upgrading Longhorn Engine
-
-Upgrading Longhorn Manager
-
-* From v0.7.0+
-* From v0.6.2 to v0.7.0
-* From v0.3.0
-* From v0.2.0 and Older
+* Upgrading Longhorn Manager
+  * From v0.7.0+
+  * From v0.6.2 to v0.7.0
+  * From v0.3.0
+  * From v0.2.0 and Older
 
 Working with Volumes and Nodes
 
