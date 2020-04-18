@@ -14,7 +14,7 @@ Deploy Longhorn
   * Install with Helm
 * Accessing the UI
     * Create NGINX Ingress Controller with Basic Authentication
-* Uninstall Longhorn
+* Uninstall Longhorn (catherine note: The Hugo theme doesn't allow childless docs to come before docs with children, so I've placed it at the end of the section)
 * Best Practise Configuration (previously Configuration Reference)
 * Upgrade
   * Upgrading Longhorn Manager
