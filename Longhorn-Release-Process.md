@@ -1,5 +1,5 @@
 1. Make sure the latest builds are all green.
-2. Tag following repositories with the same tag on master, e.g. v0.8.1-rc1
+2. Make a new commit for the version, then tag following repositories with the same tag on master, e.g. v0.8.1-rc1
     * https://github.com/longhorn/longhorn-manager
     * https://github.com/longhorn/longhorn-engine
     * https://github.com/longhorn/longhorn-ui
