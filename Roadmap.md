@@ -19,7 +19,6 @@ Updated at: 04/23/2020
 1. CSI snapshotter support
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
-1. Migration tool from other storage vendors to Longhorn
 
 ## Future
 1. QoS (depends on SPDK)1
