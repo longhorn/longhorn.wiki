@@ -1,7 +1,7 @@
 Updated at: 04/22/2020
 
 ## HA
-1. Improve Kubernetes node failure (context: https://longhorn.io/docs/0.8.0/users-guide/node-failure/)
+1. Improve Kubernetes node failure (context: https://longhorn.io/docs/0.8.0/users-guide/node-failure/) (maybe done before GA)
 
 ## Performance
 1. Improvement via removing revision counter
@@ -16,6 +16,7 @@ Updated at: 04/22/2020
 
 ## Kubernetes
 1. CSI snapshotter support
+1. Automatically remove node when the node removed from Kubernetes (may be done before GA)
 
 ## Usability
 1. Alert and notification
