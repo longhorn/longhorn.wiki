@@ -5,14 +5,14 @@ Updated at: 04/22/2020
 1. Improve Kubernetes node failure (context: https://longhorn.io/docs/0.8.0/users-guide/node-failure/)
 1. Automatically remove node when the node removed from Kubernetes
 
-## Longhorn v1.1 (3 months)
+## Longhorn v1.1
 1. Rebuild based on existing replica after the node temporarily disconnected.
 1. Pause replica rebuild for server maintenance
 1. Replica eviction for the nodes to be removed.
 1. Improvement via removing revision counter
 1. Application backup and restore
 
-## Longhorn v1.2 (3 months)
+## Longhorn v1.2
 1. Performance enhanced frontend using SPDK.
 1. Performance metrics, including Prometheus support. 
 1. CSI snapshotter support
