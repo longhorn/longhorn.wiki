@@ -22,7 +22,9 @@ Updated at: 04/23/2020
 1. Migration tool from other storage vendors to Longhorn
 
 ## Future
-1. QoS (depends on SPDK)
+1. QoS (depends on SPDK)1
+1. Backup encryption.
+1. Volume encryption.
 1. Alert and notification
 1. Data locality
 1. Sharding across different disks.
