@@ -4,6 +4,7 @@ Updated at: 04/22/2020
 ## Longhorn v1.0
 1. Improve Kubernetes node failure (context: https://longhorn.io/docs/0.8.0/users-guide/node-failure/)
 1. Automatically remove node when the node removed from Kubernetes
+1. Trusted CA support for S3
 
 ## Longhorn v1.1
 1. Rebuild based on existing replica after the node temporarily disconnected.
