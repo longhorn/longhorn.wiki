@@ -21,7 +21,7 @@ Updated at: 04/23/2020
 1. Longhorn CLI
 
 ## Future
-1. QoS (depends on SPDK)1
+1. QoS (depends on SPDK)
 1. Backup encryption.
 1. Volume encryption.
 1. Alert and notification
