@@ -1,0 +1,11 @@
+**Highlights:**
+1. **[Default node/disk configuration](https://github.com/longhorn/longhorn/issues/1053)**. This enhancement allows the user to customize the default disks and node configurations in Longhorn for newly added nodes using Kubernetes label and annotation, instead of using Longhorn API or UI. See [here](https://staging.longhorn.io/docs/0.8.0/users-guide/default-disk-and-node-config/) for details. 
+2. **[Air Gap installation support](https://github.com/longhorn/longhorn/issues/812)**. We've added Registry Secret support and now Longhorn supports installation in Air Gap using the Helm Chart. See [here](https://staging.longhorn.io/docs/0.8.0/advanced-resources/deploy/airgap/) for details.
+3. **[Volume Expansion Rollback](https://github.com/longhorn/longhorn/issues/978)**. With this feature, Volume Expansion is no longer an experimental feature.
+
+The minimal Kubernetes version supported is v1.14.0.
+
+Update notes:
+1. **Live upgrade supported from v0.8.0 to v0.8.1**. You can follow the instruction [here](https://longhorn.io/docs/0.8.1/deploy/upgrade/) to upgrade from v0.8.0. To perform the non-disruptive upgrade for Longhorn engine from v0.8.0 to v0.8.1, follow the instruction [here](https://longhorn.io/docs/0.8.1/deploy/upgrade/upgrade-engine/#live-upgrade) after you upgraded the Longhorn manager.
+1. **Longhorn v0.8.1 supports upgrading from v0.8.0 only**. Please upgrade to v0.8.0 first before upgrading to v0.8.1.
+1. **Driver name migration**. During the upgrade from v0.6.2 to v0.7.0, we've changed our Kubernetes driver name from `io.rancher.longhorn` to `driver.longhorn.io`. In v0.7.0, we've deployed a compatible CSI plugin to accommodate the old `io.rancher.longhorn` driver provisioned volume. We're going to remove that compatible CSI plugin in the next release. So we highly recommended the users that still using PVs provisioned by `io.rancher.longhorn` to covert the PVs to the new driver name. You can find more information [here](https://longhorn.io/docs/0.8.1/deploy/upgrade/longhorn-manager/#migrate-pvs-and-pvcs-for-the-volumes-launched-in-v062-or-older).
