@@ -2,6 +2,7 @@
 1. **[Default node/disk configuration](https://github.com/longhorn/longhorn/issues/1053)**. This enhancement allows the user to customize the default disks and node configurations in Longhorn for newly added nodes using Kubernetes label and annotation, instead of using Longhorn API or UI. See [here](https://staging.longhorn.io/docs/0.8.0/users-guide/default-disk-and-node-config/) for details. 
 2. **[Air Gap installation support](https://github.com/longhorn/longhorn/issues/812)**. We've added Registry Secret support and now Longhorn supports installation in Air Gap using the Helm Chart. See [here](https://staging.longhorn.io/docs/0.8.0/advanced-resources/deploy/airgap/) for details.
 3. **[Volume Expansion Rollback](https://github.com/longhorn/longhorn/issues/978)**. With this feature, Volume Expansion is no longer an experimental feature.
+4. **[New Longhorn website](https://longhorn.io)**. Please visit https://longhorn.io/docs for latest documentations.
 
 The minimal Kubernetes version supported is v1.14.0.
 
