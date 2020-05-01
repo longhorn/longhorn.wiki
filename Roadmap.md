@@ -7,7 +7,7 @@ Updated at: 04/23/2020
 
 ## Longhorn v1.1
 1. Automatically remove node when the node removed from Kubernetes.
-    1. Users can choose to keep the disk and move it to another node, e.g. AWS ASG.
+    1. Users can choose to keep the disk and move it to another node, e.g. for AWS ASG.
 1. Rebuild based on existing replica after the node temporarily disconnected.
 1. Pause replica rebuild for server maintenance
 1. Replica eviction for the nodes to be removed.
