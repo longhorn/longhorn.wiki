@@ -11,3 +11,4 @@
 7. Commit the change. Create a release using GitHub on https://github.com/longhorn/longhorn .
     * For RC releases, create the release in the versioned branch, e.g. v0.8.1
     * For formal releases, create the release in the versioned branch first, then use `merge` to merge to the master.
+8. Merge `longhorn/website` `staging` branch to `master`
