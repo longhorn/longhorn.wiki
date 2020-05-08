@@ -18,6 +18,7 @@ Updated at: 05/04/2020
 
 ## Longhorn v1.2
 1. Performance enhanced frontend using SPDK.
+1. Data locality
 1. Performance metrics, including Prometheus support. 
 1. CSI snapshotter support
 1. Expose CRD as API or adopt OpenAPI.
@@ -28,7 +29,6 @@ Updated at: 05/04/2020
 1. Backup encryption.
 1. Volume encryption.
 1. Alert and notification
-1. Data locality
 1. Sharding across different disks.
 1. ARM support.
 1. Dedicated Longhorn cluster (instead of hyper-converged) support
