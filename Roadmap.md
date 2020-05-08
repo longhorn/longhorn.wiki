@@ -15,9 +15,9 @@ Updated at: 05/04/2020
 1. Replica eviction for the nodes to be removed.
 1. Improvement performance via removing revision counter
 1. Data locality
+1. Application backup and restore
 
 ## Longhorn v1.2
-1. Application backup and restore
 1. Performance enhanced frontend using SPDK.
 1. Performance metrics, including Prometheus support. 
 1. CSI snapshotter support
