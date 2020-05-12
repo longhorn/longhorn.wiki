@@ -14,7 +14,6 @@ Updated at: 05/04/2020
 1. Rebuild based on existing replica after the node temporarily disconnected.
 1. Replica eviction for the nodes to be removed.
 1. Improvement performance via removing revision counter
-1. Data locality
 1. Application backup and restore
 
 ## Longhorn v1.2
@@ -23,6 +22,7 @@ Updated at: 05/04/2020
 1. CSI snapshotter support
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
+1. Data locality
 
 ## Future
 1. QoS (depends on SPDK)
