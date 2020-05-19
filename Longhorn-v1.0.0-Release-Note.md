@@ -3,7 +3,6 @@ Highlights:
 Kubernetes has an issue that it will not automatically detach the volume from the pod if the node is down. We are planning to enable Longhorn to detach the volume from a Deployment pod if it's stuck on a down node by removing the VolumeAttachment automatically. In addition, we're planning to implement something similar to node fencing in Longhorn v1.1.0 to address a similar issue with StatefulSet.
 2. [Support custom CA for Backupstore](https://github.com/longhorn/longhorn/issues/704). This feature will allow the user to bring in their own CA certificate to Longhorn. This is useful for setting up a Backupstore in an air gap installation. 
 3. [Automatically disable Longhorn node scheduling when cordoned](https://github.com/longhorn/longhorn/issues/1287). Currently Longhorn will continue to schedule more replicas to a cordoned node. This behavior may not be consistent with what users would expect. This feature will give users an option to define the desired Longhorn behavior, including disable node scheduling automatically when a node is cordoned.
-4. [Ability to limit concurrent replica rebuilding](https://github.com/longhorn/longhorn/issues/307). This feature will allow users to stop unnecessary replica rebuilding processes when performing maintenance work on the node or cluster.
 
 Release Note:
 1. The default replica anti-affinity setting has been changed from [soft to hard](https://github.com/longhorn/longhorn/issues/1282). It will only apply to the newly installed system.
