@@ -6,3 +6,4 @@ Kubernetes has an issue that it will not automatically detach the volume from th
 
 Release Note:
 1. The default replica anti-affinity setting has been changed from [soft to hard](https://github.com/longhorn/longhorn/issues/1282). It will only apply to the newly installed system.
+2. The driver name `io.rancher.longhorn` used by pre-v0.7.0 release is no longer supported. You can follow the steps [here](https://longhorn.io/docs/0.8.1/deploy/upgrade/longhorn-manager/#migrate-pvs-and-pvcs-for-the-volumes-launched-in-v062-or-older) to convert your old PVs.
