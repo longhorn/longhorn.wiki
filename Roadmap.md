@@ -4,7 +4,6 @@ Updated at: 05/12/2020
 ## Longhorn v1.0
 1. Improve Kubernetes node failure handling for deployment pods on the down node (context: https://longhorn.io/docs/0.8.0/users-guide/node-failure/)
 1. Add customized trusted CA support for S3
-1. Pause replica rebuild for server maintenance
 
 ## Longhorn v1.1
 1. More improvements on Kubernetes node failure handling.
@@ -12,6 +11,7 @@ Updated at: 05/12/2020
     1. Users can choose to keep the disk and move it to another node, e.g. for AWS ASG.
     1. Require making Disk the first level CRD object.
 1. Rebuild based on existing replica after the node temporarily disconnected.
+1. Pause replica rebuild for server maintenance
 1. Replica eviction for the nodes to be removed.
 1. Improvement performance via removing revision counter
 1. Application backup and restore
