@@ -1,4 +1,4 @@
-## Prerelease check:
+## Pre-release check:
 1. Make sure the latest builds are all green.
 1. Make sure all the settings have been updated in the Helm Chart and doc.
     1. Including the description, default value
