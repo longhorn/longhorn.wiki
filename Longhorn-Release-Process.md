@@ -1,15 +1,20 @@
+## Prerelease check:
 1. Make sure the latest builds are all green.
-2. Make a new commit for the version, then tag following repositories with the same tag on master, e.g. v0.8.1-rc1
+1. Make sure all the settings have been updated in the Helm Chart and doc.
+    1. Including the description, default value
+
+## Release process:
+1. Make a new commit for the version, then tag following repositories with the same tag on master, e.g. v0.8.1-rc1
     * https://github.com/longhorn/longhorn-manager
     * https://github.com/longhorn/longhorn-engine
     * https://github.com/longhorn/longhorn-ui
     * https://github.com/longhorn/longhorn-tests
-3. Drone will build and push the related tagged image to the Docker Hub.
-4. Synchronize Longhorn deployment [YAML](https://github.com/longhorn/longhorn/blob/master/deploy/longhorn.yaml) with Longhorn Manager
-5. Modify the image tags in the deployment YAML manually.
-6. Modify the chart tags in the deployment YAML manually.
+1. Drone will build and push the related tagged image to the Docker Hub.
+1. Synchronize Longhorn deployment [YAML](https://github.com/longhorn/longhorn/blob/master/deploy/longhorn.yaml) with Longhorn Manager
+1. Modify the image tags in the deployment YAML manually.
+1. Modify the chart tags in the deployment YAML manually.
     1. Check if instance manager was updated. If so, need to update Chart's value manually.
-7. Commit the change. Create a release using GitHub on https://github.com/longhorn/longhorn .
+1. Commit the change. Create a release using GitHub on https://github.com/longhorn/longhorn .
     * For RC releases, create the release in the versioned branch, e.g. v0.8.1
     * For formal releases, create the release in the versioned branch first, then use `merge` to merge to the master.
-8. Merge `longhorn/website` `staging` branch to `master`
+1. Merge `longhorn/website` `staging` branch to `master`
