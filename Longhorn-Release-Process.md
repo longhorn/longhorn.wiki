@@ -1,4 +1,5 @@
 ## Pre-release check:
+1. Validate any failed nightly testing cases, make sure they're not reproducible on the second run.
 1. Make sure the latest builds are all green.
 1. Make sure all the settings have been updated in the Helm Chart and doc.
     1. Including the description, default value
