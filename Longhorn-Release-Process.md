@@ -3,6 +3,7 @@
 1. Make sure the latest builds are all green.
 1. Make sure all the settings have been updated in the Helm Chart and doc.
     1. Including the description, default value
+1. Make sure `longhorn/longhorn:chart` is identical to other Helm repos, e.g. `rancher/charts`.
 
 ## Release process:
 1. Make a new commit for the version, then tag following repositories with the same tag on master, e.g. v0.8.1-rc1
