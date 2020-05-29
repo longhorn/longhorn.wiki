@@ -1,9 +1,4 @@
-Updated at: 05/20/2020
-
-
-## Longhorn v1.0
-1. Improve Kubernetes node failure handling for deployment pods on the down node (context: https://longhorn.io/docs/0.8.0/users-guide/node-failure/)
-1. Add customized trusted CA support for S3
+Updated at: 05/29/2020
 
 ## Longhorn v1.1
 1. More improvements on Kubernetes node failure handling.
