@@ -5,6 +5,7 @@
     1. Including the description, default value
 1. Make sure `longhorn/longhorn:chart` is identical to other Helm repos, e.g. `rancher/charts`.
 1. If the live upgrade is not supported, make sure the `Upgrade Engine` button is enabled only when the volume is detached.
+1. If there are upgrade specific instructions, make sure they're documented in the RC's release note for QA to test.
 
 ## Release process:
 1. Make a new commit for the version, then tag following repositories with the same tag on master, e.g. v0.8.1-rc1
