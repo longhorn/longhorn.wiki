@@ -13,9 +13,9 @@ Updated at: 06/11/2020
 1. Performance metrics, including Prometheus support.
 1. Alert and notification
 1. CSI snapshotter support
+1. Performance enhanced frontend using SPDK.
 
 ## Longhorn v1.2
-1. Performance enhanced frontend using SPDK.
 1. Improvement performance via removing revision counter
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
