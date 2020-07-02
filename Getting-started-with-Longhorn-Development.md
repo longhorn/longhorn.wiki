@@ -134,7 +134,7 @@ git checkout -- ./deploy
 Then you can re-create or update your longhorn components with these new yaml files.
 
 ### Use script to change imagePullPolicy back to `Always`
-We set the imagePullPolicy to IfNotPresent so that the users can easily install Longhorn in air-gap installation without setting up a registry. However, this is annoying to developers who use the tag `master` and expect to always have the newest images pulled. Therefore, you can use [this bash script](https://github.com/longhorn/longhorn/blob/master/dev/scripts/update-image-pull-policy.sh) to quickly change all the imagePullPolicies back to `Always` for Longhorn `manager` daemonset, `UI` deployment, `Driver Deployment`deployment, `Engine Image` daemonset.
+We set the `imagePullPolicy` to `IfNotPresent` so that the users can easily install Longhorn in air-gap installation without setting up a registry. As a result, K8s will not pull new images if there are existing images on the local node in the cluster. However, this is annoying to developers who use the tag `master` and expect to always have the newest images pulled. Therefore, you can use [this bash script](https://github.com/longhorn/longhorn/blob/master/dev/scripts/update-image-pull-policy.sh) to quickly change all the imagePullPolicies back to `Always` for Longhorn `manager` daemonset, `UI` deployment, `Driver Deployment`deployment, `Engine Image` daemonset.
 
 ## Test
 For unit tests,  They will be run when you `make` a new docker image.
