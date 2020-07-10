@@ -5,7 +5,6 @@
     1. [Change the default image pull policy from `Always` to `IfNotPresent`](https://github.com/longhorn/longhorn/issues/1491)
     1. [Aggregate the necessary Docker images](https://github.com/longhorn/longhorn/issues/1419)
 1. [Support PriorityClass for Longhorn deployment](https://github.com/longhorn/longhorn/issues/1487)
-1. [Support rebuilding during restore](https://github.com/longhorn/longhorn/issues/1279)
 1. [Make Longhorn Helm Chart directly available through Helm repo](https://github.com/longhorn/longhorn/issues/1043)
 
 ## Upgrade:
