@@ -15,9 +15,16 @@
     * https://github.com/longhorn/longhorn-tests
 1. Drone will build and push the related tagged image to the Docker Hub.
 1. Synchronize Longhorn deployment [YAML](https://github.com/longhorn/longhorn/blob/master/deploy/longhorn.yaml) with Longhorn Manager
-1. Modify the image tags in the deployment YAML manually.
-1. Modify the chart tags in the deployment YAML manually.
+1. Modify the image tags in the deployment YAML.
+1. Modify the chart tags in the deployment YAML.
     1. Check if instance manager was updated. If so, need to update Chart's value manually.
+1. Modify the tags in `release-images.txt` and `images.txt`.
+    1. Check if instance manager was updated. If so, need to update the value manually.
+1. Retag all the images and push to Docker Hub using following commands:
+   ```
+   ./scripts/save-images.sh -l ./deploy/release-images.txt
+   ./scripts/load-images.sh -l ./deploy/release-images.txt
+   ```
 1. Commit the change. Create a release using GitHub on https://github.com/longhorn/longhorn .
     * For RC releases, create the release in the versioned branch, e.g. v1.0.0
     * For formal releases, create the release in the versioned branch first, then use `merge` to merge to the master.
