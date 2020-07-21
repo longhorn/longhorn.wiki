@@ -9,4 +9,4 @@
 1. [Support PriorityClass for Longhorn deployment](https://github.com/longhorn/longhorn/issues/1487). Check [here](https://longhorn.io/docs/1.0.1/advanced-resources/deploy/priority-class/) for details.
 
 ## Upgrade:
-Live upgrade from v1.0.0 to v1.0.1 is supported.
+Live upgrade from v1.0.0 to v1.0.1 is supported. See [here](https://longhorn.io/docs/1.0.1/deploy/upgrade/) for upgrade instruction.
