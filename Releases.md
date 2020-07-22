@@ -2,7 +2,6 @@
 * [Longhorn v1.0.1](https://github.com/longhorn/longhorn/releases/tag/v1.0.1): 07/20/2020
 
 #  Upcoming Releases
-* [Longhorn v1.0.2](https://github.com/longhorn/longhorn/milestone/19)
 * [Longhorn v1.1.0](https://github.com/longhorn/longhorn/milestone/17)
 
 #  Past Releases
