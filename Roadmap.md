@@ -13,6 +13,7 @@ Updated at: 07/21/2020
 1. Performance metrics, including Prometheus support.
 1. Alert and notification
 1. CSI snapshotter support
+1. Support `Data Locality` option to always keep a replica local to the engine
 1. Improvement performance via removing revision counter
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
