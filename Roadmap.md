@@ -17,6 +17,7 @@ Updated at: 07/21/2020
 1. Improvement performance via removing revision counter
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
+1. Experimental release for SPDK frontend
 
 ## Longhorn v1.2
 1. Performance enhanced frontend using SPDK.
