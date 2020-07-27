@@ -1,4 +1,4 @@
-Updated at: 07/21/2020
+Updated at: 07/27/2020
 
 ## Longhorn v1.1
 1. More improvements on Kubernetes node failure handling.
@@ -17,10 +17,9 @@ Updated at: 07/21/2020
 1. Improvement performance via removing revision counter
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
-1. Experimental release for SPDK frontend
 
 ## Longhorn v1.2
-1. Performance enhanced frontend using SPDK.
+1. Performance enhanced frontend using SPDK (experimental)
 1. Application backup and restore
 1. ARM support.
 
