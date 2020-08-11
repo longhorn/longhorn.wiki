@@ -20,3 +20,6 @@ To modify the `status` subresource manually, here we use a Longhorn volume as an
 
     For example, the command of above example is:
     > curl -XPATCH -H "Accept: application/json" -H "Content-Type: application/merge-patch+json" -H "Authorization: Bearer kubeconfig-xxxx" --data '{"status":{"state":"attaching"}}' https://rancher-master/k8s/clusters/c-sff4g/apis/longhorn.io/v1beta1/namespaces/longhorn-system/volumes/pvc-1fa0fff5-5b05-4ac5-9c8c-76ce481fb8ca/status
+    You might also need `-k` to skip the SSL validation.
+
+Kubernetes issue: https://github.com/kubernetes/kubectl/issues/564
