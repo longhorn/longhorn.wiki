@@ -1,4 +1,4 @@
-Updated at: 07/27/2020
+Updated at: 08/17/2020
 
 ## Longhorn v1.1
 1. More improvements on Kubernetes node failure handling.
