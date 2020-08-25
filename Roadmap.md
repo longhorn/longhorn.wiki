@@ -15,13 +15,13 @@ Updated at: 08/17/2020
 1. CSI snapshotter support
 1. Support `Data Locality` option to always keep a replica local to the engine
 1. Improvement performance via removing revision counter
+1. ARM support (experimental).
 
 ## Longhorn v1.2
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
 1. Performance enhanced frontend using SPDK (experimental)
 1. Application backup and restore
-1. ARM support.
 
 ## Future
 1. QoS (depends on SPDK)
