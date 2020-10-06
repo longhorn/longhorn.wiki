@@ -9,7 +9,7 @@ Updated at: 08/17/2020
 1. Rebuild based on existing replica after the node temporarily disconnected.
 1. Pause replica rebuild for server maintenance
 1. Replica eviction for the nodes/disks.
-1. RWX support, via NFS or CIFS
+1. Native RWX support, via NFS
 1. Performance metrics, including Prometheus support.
 1. Alert and notification
 1. CSI snapshotter support
