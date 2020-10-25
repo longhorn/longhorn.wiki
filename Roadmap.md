@@ -4,8 +4,6 @@ Updated at: 08/17/2020
 1. More improvements on Kubernetes node failure handling.
     1. Implement automatic recovery for the StatefulSets.
 1. Automatically remove node when the node removed from Kubernetes.
-    1. Users can choose to keep the disk and move it to another node, e.g. for AWS ASG.
-    1. Require making Disk the first level CRD object.
 1. Rebuild based on existing replica after the node temporarily disconnected.
 1. Pause replica rebuild for server maintenance
 1. Replica eviction for the nodes/disks.
@@ -18,6 +16,7 @@ Updated at: 08/17/2020
 1. ARM support (experimental).
 
 ## Longhorn v1.2
+1. Support moving the disk to another node automatically, e.g. for AWS ASG.
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
 1. Performance enhanced frontend using SPDK (experimental)
