@@ -21,6 +21,7 @@ Updated at: 08/17/2020
 1. Longhorn CLI
 1. Performance enhanced frontend using SPDK (experimental)
 1. Application backup and restore
+1. HA RWX
 
 ## Future
 1. QoS (depends on SPDK)
