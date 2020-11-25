@@ -1,4 +1,4 @@
-Updated at: 11/10/2020
+Updated at: 11/24/2020
 
 ## Longhorn v1.1
 1. More improvements to Kubernetes node failure handling.
@@ -21,7 +21,6 @@ Updated at: 11/10/2020
 1. Longhorn CLI
 1. Performance enhanced frontend using SPDK (experimental)
 1. Application backup and restore
-1. HA RWX
 
 ## Future
 1. QoS (depends on SPDK)
