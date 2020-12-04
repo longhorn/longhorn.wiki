@@ -15,7 +15,7 @@
     1. Replica eviction for the nodes/disks.
 1. Support `Data Locality` option to always keep a replica local to the engine
 1. Improvement performance via removing revision counter (experimental)
-1. Allow volume creation with degraded availablity.
+1. Allow volume creation with degraded availability.
 
 # Release note
 1. The minimal required Kubernetes version for Longhorn v1.1.0 is **v1.16**. See [here](https://github.com/longhorn/longhorn/issues/1883) for details.
