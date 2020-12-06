@@ -18,14 +18,16 @@
 1. Modify the image tags in the deployment YAML.
 1. Modify the chart tags in the deployment YAML.
     1. Check if instance manager was updated. If so, need to update Chart's value manually.
+    1. Check if share manager was updated. If so, need to update Chart's value manually.
 1. Modify the tags in `release-images.txt` and `images.txt`.
     1. Check if instance manager was updated. If so, need to update the value manually.
+    1. Check if share manager was updated. If so, need to update the value manually.
 1. Retag all the images and push to Docker Hub using following commands:
    ```
    ./scripts/save-images.sh -l ./deploy/release-images.txt
    ./scripts/load-images.sh -l ./deploy/release-images.txt
    ```
-1. Commit the change. Create a release using GitHub on https://github.com/longhorn/longhorn .
+1. Commit change. Create a release using GitHub on https://github.com/longhorn/longhorn .
     * For RC releases, create the release in the versioned branch, e.g. v1.0.0
     * For formal releases, create the release in the versioned branch first, then use `merge` to merge to the master.
 1. Copy the charts directory to `longhorn/charts` to create the new chart for https://charts.longhorn.io/.
