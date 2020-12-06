@@ -30,5 +30,6 @@
 1. Commit change. Create a release using GitHub on https://github.com/longhorn/longhorn .
     * For RC releases, create the release in the versioned branch, e.g. v1.0.0
     * For formal releases, create the release in the versioned branch first, then use `merge` to merge to the master.
-1. Copy the charts directory to `longhorn/charts` to create the new chart for https://charts.longhorn.io/.
-1. Merge `longhorn/website` `staging` branch to `master`
+1. For formal releases:
+    * Copy the charts directory to `longhorn/charts` to create the new chart for https://charts.longhorn.io/.
+    * Merge `longhorn/website` `<version>` branch to `master`
