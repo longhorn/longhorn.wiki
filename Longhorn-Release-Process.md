@@ -22,7 +22,7 @@
 1. Modify the tags in `release-images.txt` and `images.txt`.
     1. Check if instance manager was updated. If so, need to update the value manually.
     1. Check if share manager was updated. If so, need to update the value manually.
-1. Retag all the images and push to Docker Hub using following commands:
+1. If there is any images not belong to `longhoronio` Docker Hub account, retag all the images and push to Docker Hub using following commands:
    ```
    ./scripts/save-images.sh -l ./deploy/release-images.txt
    ./scripts/load-images.sh -l ./deploy/release-images.txt
