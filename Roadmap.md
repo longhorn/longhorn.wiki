@@ -27,4 +27,3 @@ Updated at: 11/24/2020
 1. Backup encryption.
 1. Volume encryption.
 1. Sharding across different disks.
-1. Dedicated Longhorn cluster (instead of hyper-converged) support
