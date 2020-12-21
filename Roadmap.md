@@ -1,6 +1,9 @@
 Updated at: 12/21/2020
 
 ## Longhorn v1.2
+1. Backup/restore Longhorn system
+1. Application-consistent backup and restore.
+1. Enhanced CPU resource reservation and diagnostic of engine/replica disconnection.
 1. Expose CRD as API or adopt OpenAPI.
 1. Longhorn CLI
 1. Performance enhanced frontend using SPDK (experimental)
