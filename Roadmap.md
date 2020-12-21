@@ -1,5 +1,18 @@
-Updated at: 11/24/2020
+Updated at: 12/21/2020
 
+## Longhorn v1.2
+1. Expose CRD as API or adopt OpenAPI.
+1. Longhorn CLI
+1. Performance enhanced frontend using SPDK (experimental)
+1. Application backup and restore
+
+## Future
+1. QoS (depends on SPDK)
+1. Backup encryption.
+1. Volume encryption.
+1. Sharding across different disks.
+
+# Previous releases
 ## Longhorn v1.1
 1. More improvements to Kubernetes node failure handling.
     1. Implement automatic recovery for the StatefulSets.
@@ -15,15 +28,3 @@ Updated at: 11/24/2020
 1. Support `Data Locality` option to always keep a replica local to the engine
 1. Improvement performance via removing revision counter
 1. ARM support (experimental).
-
-## Longhorn v1.2
-1. Expose CRD as API or adopt OpenAPI.
-1. Longhorn CLI
-1. Performance enhanced frontend using SPDK (experimental)
-1. Application backup and restore
-
-## Future
-1. QoS (depends on SPDK)
-1. Backup encryption.
-1. Volume encryption.
-1. Sharding across different disks.
