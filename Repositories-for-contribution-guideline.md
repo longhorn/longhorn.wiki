@@ -8,6 +8,6 @@ Since we will synchronize different repositories during the release process, the
 1. For any YAML file change, contribute to the Longhorn manager repo.
     1. Including install/uninstall/preinstall/example etc.
     1. Except for the example backupstore YAML files, which is synchronized from Longhorn test repo.
-1. For Helm charts, contribute to [longhorn/longhorn](https://github.com/longhorn/longhorn) branch for the upcoming release.
+1. For Helm charts, contribute to the [longhorn/longhorn](https://github.com/longhorn/longhorn) upcoming release branch.
     1. Master branch is the stable branch for `longhorn/longhorn`
     1. `longhorn/charts` will be synchronized from `longhorn/longhorn` once a new release was published.
