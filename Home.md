@@ -1,6 +1,6 @@
 Welcome to the Longhorn wiki!
 
-The latest release is Longhorn v1.1.0.
+The latest release is Longhorn v1.1.1.
 
 See the previous and upcoming releases [here](https://github.com/longhorn/longhorn/wiki/Releases).
 
