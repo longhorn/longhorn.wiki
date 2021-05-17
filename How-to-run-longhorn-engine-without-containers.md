@@ -1,10 +1,10 @@
 
 
-It is possible to run longhorn-engine without docker or kubernetes.  This may be useful for developers trying to isolate issues.
+It is possible to run `longhorn-engine` without docker or kubernetes.  This may be useful for developers trying to isolate issues.
 
 ## Building without docker
 
-It is possible to use longhorn-engine without using the Makefile which invokes docker, by just running this in the source directory:
+It is possible to use `longhorn-engine` without using the Makefile which invokes docker, by just running this in the source directory:
 
 ````
 go build
@@ -14,11 +14,11 @@ This will make a file called `longhorn-engine` in the root directory.
 
 ## Prerequisites
 
-One of the things that the docker image made by the Makefile has is a custom version of tgtd which supporting longhorn block storage.  The docker image builds a debian package for the custom tgt and installs in the image.  We need to build this tgt and use it instead of any tgt that is on the system that we want to run the controller on.
+One of the things that the docker image made by the Makefile has is a custom version of `tgt` which supports longhorn block storage.  The docker image builds a debian package for the custom `tgt` and installs in the image.  We need to build this `tgt` and use it instead of any `tgt` that is on the system that we want to run the controller on.
 
 ### liblonghorn
 
-First we need to build libonghorn and install it so that the custom tgt can use it.
+First we need to build `liblonghorn` and install it so that the custom `tgt` can use it.
 
 ````
 git clone https://github.com/rancher/liblonghorn
@@ -29,7 +29,7 @@ sudo make install
 
 ### tgt
 
-Then we need to build tgt.
+Then we need to build `tgt`.
 
 ````
 git clone https://github.com/rancher/tgt
@@ -57,6 +57,7 @@ mkdir replica2
 ````
 
 ### Controller
+The controller process expects /host/proc to exist.  Also, it will execute `tgtd` if it isn't running;  I put the path to `tgtd` from the `tgt` that we build earlier in my `$PATH` so that `longhorn-engine` will execute that version.
 
 ````
 sudo -s
