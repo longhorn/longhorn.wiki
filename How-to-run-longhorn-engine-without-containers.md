@@ -1,3 +1,5 @@
+
+
 It is possible to run longhorn-engine without docker or kubernetes.  This may be useful for developers trying to isolate issues.
 
 ## Building without docker
@@ -39,8 +41,10 @@ I didn't install tgt; it is also possible to build the debian package and instal
 
 ## Running longhorn-engine
 
-In my example, I'm running longhorn-engine for a 2GiB volume with two replicas.  I'm running the replicas and controller on the same system. To run the first replica:
+In my example, I'm running longhorn-engine for a 2GiB volume with two replicas.  I'm running the replicas and controller on the same system.  I ran this commands in screen; they all run in the foreground.   
 
+### Replicas
+To run the first replica:
 ````
 mkdir replica1
 ./longhorn-engine replica --listen 127.0.0.1:4001 --size 2g ~/src/longhorn-engine/replica1/
@@ -50,5 +54,23 @@ The second replica:
 ````
 mkdir replica2
 ./longhorn-engine replica --listen 127.0.0.1:5001 --size 2g ~/src/longhorn-engine/replica2/
+````
+
+### Controller
+
+````
+sudo -s
+ln -s / /host
+export PATH=$HOME/src/tgt/usr
+./longhorn-engine controller --frontend tgt-blockdev --replica tcp://127.0.0.1:4001 --replica tcp://127.0.0.1:5001 local-vol
+````
+
+### Usage
+If everything worked, we can now format and use the volume.
+
+````
+sudo -s 
+mkfs.ext4 /dev/longhorn/local-vol
+mount /dev/longhorn/local-vol /mnt
 ````
 
