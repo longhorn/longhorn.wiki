@@ -1,0 +1,54 @@
+It is possible to run longhorn-engine without docker or kubernetes.  This may be useful for developers trying to isolate issues.
+
+## Building without docker
+
+It is possible to use longhorn-engine without using the Makefile which invokes docker, by just running this in the source directory:
+
+````
+go build
+````
+
+This will make a file called `longhorn-engine` in the root directory.
+
+## Prerequisites
+
+One of the things that the docker image made by the Makefile has is a custom version of tgtd which supporting longhorn block storage.  The docker image builds a debian package for the custom tgt and installs in the image.  We need to build this tgt and use it instead of any tgt that is on the system that we want to run the controller on.
+
+### liblonghorn
+
+First we need to build libonghorn and install it so that the custom tgt can use it.
+
+````
+git clone https://github.com/rancher/liblonghorn
+cd liblonghorn
+make
+sudo make install
+````
+
+### tgt
+
+Then we need to build tgt.
+
+````
+git clone https://github.com/rancher/tgt
+cd tgt
+make
+````
+
+I didn't install tgt; it is also possible to build the debian package and install that. 
+
+## Running longhorn-engine
+
+In my example, I'm running longhorn-engine for a 2GiB volume with two replicas.  I'm running the replicas and controller on the same system. To run the first replica:
+
+````
+mkdir replica1
+./longhorn-engine replica --listen 127.0.0.1:4001 --size 2g ~/src/longhorn-engine/replica1/
+````
+
+The second replica:
+````
+mkdir replica2
+./longhorn-engine replica --listen 127.0.0.1:5001 --size 2g ~/src/longhorn-engine/replica2/
+````
+
