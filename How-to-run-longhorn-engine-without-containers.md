@@ -37,11 +37,11 @@ cd tgt
 make
 ````
 
-I didn't install tgt; it is also possible to build the debian package and install that. 
+I didn't install `tgt`; later, I just add it to my `$PATH` when running `longhorn-engine`.  It is also possible to build the debian package and install that. 
 
 ## Running longhorn-engine
 
-In my example, I'm running longhorn-engine for a 2GiB volume with two replicas.  I'm running the replicas and controller on the same system.  I ran this commands in screen; they all run in the foreground.   
+In my example, I'm running longhorn-engine for a 2GiB volume with two replicas.  I'm running the replicas and controller on the same system.  I ran these commands in screen; they all run in the foreground.   
 
 ### Replicas
 To run the first replica:
