@@ -1,6 +1,13 @@
-Updated at: 12/21/2020
+Updated at: 05/20/2021
 
 ## Longhorn v1.2
+1. Encryption.
+    1. At rest, in transit, and backup.
+1. Backing image support
+    1. Including upload and create a backing image from a volume.
+1. Volume clone
+
+## Longhorn v1.3
 1. Backup/restore Longhorn system
 1. Application-consistent backup and restore.
 1. Enhanced CPU resource reservation and diagnostic of engine/replica disconnection.
