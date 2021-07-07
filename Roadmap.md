@@ -9,6 +9,7 @@ Updated at: 05/20/2021
 
 ## Longhorn v1.3
 1. Backup/restore Longhorn system
+1. CSI Snapshot support for Longhorn snapshot
 1. Application-consistent backup and restore.
 1. Enhanced CPU resource reservation and diagnostic of engine/replica disconnection.
 1. Expose CRD as API or adopt OpenAPI.
