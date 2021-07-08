@@ -1,6 +1,6 @@
 Welcome to the Longhorn wiki!
 
-The latest release is Longhorn v1.1.1.
+The latest release is Longhorn [![Releases](https://img.shields.io/github/release/longhorn/longhorn/all.svg)](https://github.com/longhorn/longhorn/releases).
 
 See the previous and upcoming releases [here](https://github.com/longhorn/longhorn/wiki/Releases).
 
