@@ -19,8 +19,6 @@ Updated at: 05/20/2021
 
 ## Future
 1. QoS (depends on SPDK)
-1. Backup encryption.
-1. Volume encryption.
 1. Sharding across different disks.
 
 # Previous releases
