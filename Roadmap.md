@@ -1,15 +1,15 @@
 Updated at: 09/07/2021
 
 ## Longhorn v1.3
-1. Backup/restore Longhorn system
 1. CSI Snapshot support for Longhorn snapshot
 1. Application-consistent backup and restore.
-1. Expose CRD as API or adopt OpenAPI.
-1. Longhorn CLI
+1. Kubernetes native API support.
+1. Backup/restore Longhorn system
 1. Performance enhanced frontend using SPDK (experimental)
 1. Application backup and restore
 
 ## Future
+1. Longhorn CLI
 1. QoS (depends on SPDK)
 1. Sharding across different disks.
 
