@@ -1,11 +1,4 @@
-Updated at: 08/31/2021
-
-## Longhorn v1.2
-1. Encryption.
-    1. At rest, in transit, and backup.
-1. Backing image support
-    1. Including upload and create a backing image from a volume.
-1. Volume clone
+Updated at: 09/07/2021
 
 ## Longhorn v1.3
 1. Backup/restore Longhorn system
@@ -36,3 +29,10 @@ Updated at: 08/31/2021
 1. Support `Data Locality` option to always keep a replica local to the engine
 1. Improvement performance via removing revision counter
 1. ARM support (experimental).
+
+## Longhorn v1.2
+1. Encryption.
+    1. At rest, in transit, and backup.
+1. Backing image support
+    1. Including upload and create a backing image from a volume.
+1. Volume clone
