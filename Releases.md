@@ -1,4 +1,8 @@
 # Latest Release
+* [Longhorn v1.2.2](https://github.com/longhorn/longhorn/releases/tag/v1.2.2): 10/07/2021
+
+# Latest Stable Release
+* [Longhorn v1.1.2](https://github.com/longhorn/longhorn/releases/tag/v1.1.1): 07/07/2021
 
 #  Upcoming Releases
 * [Longhorn v1.3.0](https://github.com/longhorn/longhorn/milestone/24)
