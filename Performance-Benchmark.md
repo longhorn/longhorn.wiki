@@ -12,6 +12,6 @@
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
 
 # Results
-The baseline of the data disk was also measured using local-path-provisioner. 
+The baseline of the data disk was also measured using [rancher/local-path-provisioner](https://github.com/rancher/local-path-provisioner). 
 The benchmarking results are in [Performance Investigation: kbench tab](https://docs.google.com/spreadsheets/d/1beL545UOoHduXBbH7il60gChpcCLXAzbsZ-lYBceTcU/edit#gid=137258630).
 
