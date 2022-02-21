@@ -11,3 +11,7 @@
 - Use [kbench](https://github.com/yasker/kbench) a the benchmarking tool.
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
 
+# Results
+The baseline of the data disk was also measured using local-path-provisioner. 
+The benchmarking results are in [Performance Investigation: kbench tab](https://docs.google.com/spreadsheets/d/1beL545UOoHduXBbH7il60gChpcCLXAzbsZ-lYBceTcU/edit#gid=137258630).
+
