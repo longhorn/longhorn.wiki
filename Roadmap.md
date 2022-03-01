@@ -4,6 +4,7 @@ Updated at: 09/07/2021
 1. CSI Snapshot support for Longhorn snapshot
 1. Application-consistent backup and restore.
 1. Kubernetes native API support.
+1. Storage area network.
 1. Backup/restore Longhorn system
 1. Performance enhanced frontend using SPDK (experimental)
 1. Application backup and restore
