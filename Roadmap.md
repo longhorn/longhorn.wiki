@@ -2,17 +2,22 @@ Updated at: 09/07/2021
 
 ## Longhorn v1.3
 1. CSI Snapshot support for Longhorn snapshot
-1. Application-consistent backup and restore.
-1. Kubernetes native API support.
-1. Storage area network.
-1. Backup/restore Longhorn system
-1. Performance enhanced frontend using SPDK (experimental)
+1. Application consistent backup and restore (volume group)
+1. Kubernetes native API support w/ Admission and Conversion Webhooks
+1. Storage area network
+1. Performance enhanced frontend using SPDK (POC)
 1. Application backup and restore
+1. Backing image download
+1. Secured communication (mTLS) among control/data plane components
+1. Upgrade path enhancement
+1. Resource-efficient snapshot purge
 
 ## Future
-1. Longhorn CLI
+1. Performance enhanced frontend using SPDK (experimental)
+1. Sharding across different disks
+1. HA NFS - RWX
+1. Graduate ARM64 support
 1. QoS (depends on SPDK)
-1. Sharding across different disks.
 
 # Previous releases
 ## Longhorn v1.1
