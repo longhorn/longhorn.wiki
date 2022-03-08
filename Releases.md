@@ -2,6 +2,7 @@
 * [Longhorn v1.2.3](https://github.com/longhorn/longhorn/releases/tag/v1.2.3): 12/17/2021
 
 # Latest Stable Release
+* [Longhorn v1.2.3](https://github.com/longhorn/longhorn/releases/tag/v1.2.3): 12/17/2021
 * [Longhorn v1.1.3](https://github.com/longhorn/longhorn/releases/tag/v1.1.3): 12/17/2021
 
 #  Upcoming Releases
