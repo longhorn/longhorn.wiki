@@ -10,6 +10,7 @@ Updated at: 09/07/2021
 1. Secured communication (mTLS) among control/data plane components
 1. Upgrade path enhancement
 1. Resource-efficient snapshot purge
+1. Public Cloud managed Kubernetes Cluster support
 
 ## Future
 1. Performance enhanced frontend using SPDK (experimental)
