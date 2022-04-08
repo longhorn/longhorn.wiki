@@ -25,7 +25,9 @@ Updated at: 09/07/2021
 1. QoS (depends on SPDK)
 
 # Previous releases
+
 ## Longhorn v1.1
+
 1. More improvements to Kubernetes node failure handling.
     1. Implement automatic recovery for the StatefulSets.
 1. Automatically remove node when the node removed from Kubernetes.
@@ -42,6 +44,7 @@ Updated at: 09/07/2021
 1. ARM support (experimental).
 
 ## Longhorn v1.2
+
 1. Encryption.
     1. At rest, in transit, and backup.
 1. Backing image support
