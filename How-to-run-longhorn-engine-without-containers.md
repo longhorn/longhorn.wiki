@@ -62,7 +62,7 @@ The controller process expects /host/proc to exist.  Also, it will execute `tgtd
 ````
 sudo -s
 ln -s / /host
-export PATH=$HOME/src/tgt/usr
+export PATH=$PATH:$HOME/src/tgt/usr
 ./longhorn-engine controller --frontend tgt-blockdev --replica tcp://127.0.0.1:4001 --replica tcp://127.0.0.1:5001 local-vol
 ````
 
