@@ -11,6 +11,7 @@ Updated at: 09/07/2021
 1. Upgrade path enhancement
 1. Resource-efficient snapshot purge
 1. Public Cloud managed Kubernetes Cluster support
+1. s390x support (experimental)
 
 ## Longhorn v1.4
 
