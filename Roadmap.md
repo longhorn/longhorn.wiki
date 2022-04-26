@@ -19,6 +19,7 @@ Updated at: 09/07/2021
 1. Application consistent backup and restore (volume group)
 1. Longhorn system backup & restore
 1. Speed up snapshot rebuilding
+1. Reclaim/Trim volume space
 
 ## Future
 
