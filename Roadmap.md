@@ -15,16 +15,21 @@ Updated at: 09/07/2021
 
 ## Longhorn v1.4
 
-1. Performance enhanced frontend using SPDK (experimental)
-1. HA NFS - RWX
-1. Application consistent backup and restore (volume group)
+1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
 1. Speed up snapshot rebuilding
-1. Reclaim/Trim volume space
+1. HA NFS - RWX
+1. HA S3 support
+1. Volume group
+    1. Application consistent backup and restore
+    1. Soft/Hard anti-affinity option for the volume group.
+1. Performance enhanced frontend using SPDK (preview)
+
+## Longhorn v1.5
+1. Sharding across different disks across nodes.
 
 ## Future
 
-1. Sharding across different disks
 1. Graduate ARM64 support
 1. QoS (depends on SPDK)
 
