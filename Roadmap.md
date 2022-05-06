@@ -17,6 +17,7 @@ Updated at: 09/07/2021
 1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
 1. Speed up snapshot rebuilding
+1. Online volume expansion
 1. HA NFS - RWX
 1. HA S3 support
 1. Volume group
