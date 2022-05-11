@@ -16,6 +16,8 @@ Updated at: 09/07/2021
 
 1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
+    1. Support rollback due to e.g. upgrade failure
+    1. Support reinstall Longhorn system without deleting data on disk.
 1. Speed up snapshot rebuilding
 1. Online volume expansion
 1. HA NFS - RWX
