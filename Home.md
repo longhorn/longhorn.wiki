@@ -1,9 +1,19 @@
-Welcome to the Longhorn wiki!
+# Welcome to the Longhorn wiki!
 
-The latest release is Longhorn [![Releases](https://img.shields.io/github/release/longhorn/longhorn/all.svg)](https://github.com/longhorn/longhorn/releases).
+* The latest release is Longhorn [![Releases](https://img.shields.io/github/release/longhorn/longhorn/all.svg)](https://github.com/longhorn/longhorn/releases).
+* See the previous and upcoming releases [here](https://github.com/longhorn/longhorn/wiki/Releases).
+* The wiki is used for development documentation.
+* Check https://longhorn.io/docs/ instead for the Longhorn user documentation.
 
-See the previous and upcoming releases [here](https://github.com/longhorn/longhorn/wiki/Releases).
-
-The wiki is used for development documentations.
-
-Check https://longhorn.io/docs/ instead for the Longhorn user documentations.
+# What's Longhorn?
+* Enterprise-grade distributed block storage software for Kubernetes
+* Volume thin-provisioning
+* Volume snapshots
+* Built-in volume backup and restore
+* Volume expansion
+* Cross-availability-zone replica scheduling
+* Storage Tag for node and disk selection
+* Cross-cluster disaster recovery volume with defined RTO and RPO
+* Live upgrade of Longhorn software without impacting running volumes
+* Built-in Intuitive UI
+* One-click installation
