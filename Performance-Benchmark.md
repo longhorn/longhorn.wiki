@@ -8,7 +8,7 @@
 - Network throughput between nodes (tested by iperf over 60 seconds): 15.0 Gbits/sec
 
 # Longhorn Setup
-- Version: v1.2.3/v1.3.0
+- Version: v1.2.4, v1.3.0
 
 
 # Benchmarking Tools
