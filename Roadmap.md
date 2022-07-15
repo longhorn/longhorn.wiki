@@ -25,14 +25,15 @@ Updated at: 09/07/2021
     1. Application consistent backup and restore
     1. Soft/Hard anti-affinity option for the volume group.
 1. Performance enhanced frontend using SPDK (preview)
+1. Graduate ARM64 support
 
 ## Longhorn v1.5
+
 1. Sharding across different disks across nodes.
 1. HA S3 support
 
 ## Future
 
-1. Graduate ARM64 support
 1. QoS (depends on SPDK)
 
 # Previous releases
