@@ -21,7 +21,6 @@ Updated at: 09/07/2021
 1. Speed up snapshot rebuilding
 1. Online volume expansion
 1. HA NFS - RWX
-1. HA S3 support
 1. Volume group
     1. Application consistent backup and restore
     1. Soft/Hard anti-affinity option for the volume group.
@@ -29,6 +28,7 @@ Updated at: 09/07/2021
 
 ## Longhorn v1.5
 1. Sharding across different disks across nodes.
+1. HA S3 support
 
 ## Future
 
