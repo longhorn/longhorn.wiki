@@ -1,17 +1,3 @@
-Updated at: 09/07/2021
-
-## Longhorn v1.3
-
-1. CSI Snapshot support for Longhorn snapshot
-1. Kubernetes native API support w/ Admission and Conversion Webhooks
-1. Storage network
-1. Backing image download
-1. Secured communication (mTLS) among control/data plane components
-1. Upgrade path enhancement
-1. Resource-efficient snapshot purge
-1. Public Cloud managed Kubernetes Cluster support
-1. s390x support (experimental)
-
 ## Longhorn v1.4
 
 1. Reclaim/Trim volume space
@@ -26,6 +12,18 @@ Updated at: 09/07/2021
     1. Soft/Hard anti-affinity option for the volume group.
 1. Performance enhanced frontend using SPDK (preview)
 1. Graduate ARM64 support
+
+## Longhorn v1.3
+
+1. CSI Snapshot support for Longhorn snapshot
+1. Kubernetes native API support w/ Admission and Conversion Webhooks
+1. Storage network
+1. Backing image download
+1. Secured communication (mTLS) among control/data plane components
+1. Upgrade path enhancement
+1. Resource-efficient snapshot purge
+1. Public Cloud managed Kubernetes Cluster support
+1. s390x support (experimental)
 
 ## Longhorn v1.5
 
