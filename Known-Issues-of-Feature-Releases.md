@@ -5,3 +5,7 @@ This page is used for tracking outstanding regression issues found in the offici
 # [v1.3.0](https://github.com/longhorn/longhorn/releases/tag/v1.3.0)
 - [[BUG] No new instance manager deployed on the node after v1.3.0 update if there are disks evicted](https://github.com/longhorn/longhorn/issues/4134)
 - [[BUG] longhorn-manager cannot start while upgrading if the configmap contains volume-sensitive settings](https://github.com/longhorn/longhorn/issues/4160)
+- [[BUG] After updating longhorn to version 1.3.0, only 1 node had problems and I can't even delete it](https://github.com/longhorn/longhorn/issues/4213)
+    - Fix replica's inconsistent storage IP and IP.
+    - If the kubernete node is gone, Longhorn doesn’t need to error out in the validating webhook.
+- [Add preserveUnknownFields: false to crd specs](https://github.com/longhorn/longhorn/pull/4237)
