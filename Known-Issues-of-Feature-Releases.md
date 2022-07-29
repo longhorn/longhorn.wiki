@@ -9,3 +9,4 @@ This page is used for tracking outstanding regression issues found in the offici
     - Fix replica's inconsistent storage IP and IP.
     - If the kubernete node is gone, Longhorn doesn’t need to error out in the validating webhook.
 - [Add preserveUnknownFields: false to crd specs](https://github.com/longhorn/longhorn/pull/4237)
+- [[BUG] Longhorn volume stuck in deleting state](https://github.com/longhorn/longhorn/issues/4278)
