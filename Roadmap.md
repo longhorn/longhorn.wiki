@@ -6,12 +6,12 @@
     1. Support reinstall Longhorn system without deleting data on disk.
 1. Speed up snapshot rebuilding
 1. Online volume expansion
-1. HA NFS - RWX
+1. GA RWX support
 1. Volume group
     1. Application consistent backup and restore
     1. Soft/Hard anti-affinity option for the volume group.
 1. Performance enhanced frontend using SPDK (preview)
-1. Graduate ARM64 support
+1. GA ARM64 support
 
 ## Longhorn v1.3
 
