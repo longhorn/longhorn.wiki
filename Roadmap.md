@@ -13,18 +13,6 @@
 1. Performance enhanced frontend using SPDK (preview)
 1. GA ARM64 support
 
-## Longhorn v1.3
-
-1. CSI Snapshot support for Longhorn snapshot
-1. Kubernetes native API support w/ Admission and Conversion Webhooks
-1. Storage network
-1. Backing image download
-1. Secured communication (mTLS) among control/data plane components
-1. Upgrade path enhancement
-1. Resource-efficient snapshot purge
-1. Public Cloud managed Kubernetes Cluster support
-1. s390x support (experimental)
-
 ## Longhorn v1.5
 
 1. Sharding across different disks across nodes.
@@ -60,3 +48,15 @@
 1. Backing image support
     1. Including upload and create a backing image from a volume.
 1. Volume clone
+
+## Longhorn v1.3
+
+1. CSI Snapshot support for Longhorn snapshot
+1. Kubernetes native API support w/ Admission and Conversion Webhooks
+1. Storage network
+1. Backing image download
+1. Secured communication (mTLS) among control/data plane components
+1. Upgrade path enhancement
+1. Resource-efficient snapshot purge
+1. Public Cloud managed Kubernetes Cluster support
+1. s390x support (experimental)
