@@ -5,7 +5,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.3.1](https://github.com/longhorn/longhorn/releases/tag/v1.3.1)
 
-N/A
+- [[BUG] Error/warning during uninstallation of Longhorn v1.3.1](https://github.com/longhorn/longhorn/issues/4405)
 
 # [v1.3.0](https://github.com/longhorn/longhorn/releases/tag/v1.3.0)
 - [[BUG] No new instance manager deployed on the node after v1.3.0 update if there are disks evicted](https://github.com/longhorn/longhorn/issues/4134)
