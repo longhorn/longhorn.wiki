@@ -24,6 +24,26 @@
 
 # Previous releases
 
+## Longhorn v1.3
+
+1. CSI Snapshot support for Longhorn snapshot
+1. Kubernetes native API support w/ Admission and Conversion Webhooks
+1. Storage network
+1. Backing image download
+1. Secured communication (mTLS) among control/data plane components
+1. Upgrade path enhancement
+1. Resource-efficient snapshot purge
+1. Public Cloud managed Kubernetes Cluster support
+1. s390x support (experimental)
+
+## Longhorn v1.2
+
+1. Encryption.
+    1. At rest, in transit, and backup.
+1. Backing image support
+    1. Including upload and create a backing image from a volume.
+1. Volume clone
+
 ## Longhorn v1.1
 
 1. More improvements to Kubernetes node failure handling.
@@ -40,23 +60,3 @@
 1. Support `Data Locality` option to always keep a replica local to the engine
 1. Improvement performance via removing revision counter
 1. ARM support (experimental).
-
-## Longhorn v1.2
-
-1. Encryption.
-    1. At rest, in transit, and backup.
-1. Backing image support
-    1. Including upload and create a backing image from a volume.
-1. Volume clone
-
-## Longhorn v1.3
-
-1. CSI Snapshot support for Longhorn snapshot
-1. Kubernetes native API support w/ Admission and Conversion Webhooks
-1. Storage network
-1. Backing image download
-1. Secured communication (mTLS) among control/data plane components
-1. Upgrade path enhancement
-1. Resource-efficient snapshot purge
-1. Public Cloud managed Kubernetes Cluster support
-1. s390x support (experimental)
