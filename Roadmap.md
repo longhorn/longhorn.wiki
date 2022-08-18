@@ -26,6 +26,7 @@
 
 1. Sharding across different disks across nodes - GA
 1. SPDK data plane - GA
+1. Backup & Restore compression strategy  
 
 ## Future
 
