@@ -16,10 +16,11 @@
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
 
 # Result
-## RWO
+
 The baseline of the data disk was also measured using [rancher/local-path-provisioner](https://github.com/rancher/local-path-provisioner). 
 The benchmarking results are in [Performance Investigation: kbench tab]
 
+## RWO
 ![](https://user-images.githubusercontent.com/12527233/176822271-25dd402c-43c7-4dbd-858a-e788c8c82456.png)
 
 ## RWX
