@@ -27,6 +27,7 @@
 1. Sharding across different disks across nodes - GA
 1. SPDK data plane - GA
 1. Backup & Restore compression strategy  
+1. Alternative backup target support: Azure blob storage + CIFS
 
 ## Future
 
