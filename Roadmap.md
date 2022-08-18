@@ -6,17 +6,26 @@
     1. Support reinstall Longhorn system without deleting data on disk.
 1. Speed up snapshot rebuilding
 1. Online volume expansion
-1. GA RWX support
-1. Volume group
-    1. Application consistent backup and restore
-    1. Soft/Hard anti-affinity option for the volume group.
-1. Performance enhanced frontend using SPDK (preview)
-1. GA ARM64 support
+1. RWX support - GA
+1. ARM64 support - GA
+1. K8s 1.25 support (PSP replacement) 
+1. Snapshot ahead-of checksum
+1. Bit Rot protection to avoid data degradation
 
 ## Longhorn v1.5
 
-1. Sharding across different disks across nodes.
+1. Sharding across different disks across nodes - Experimental
 1. HA S3 support
+1. Cluster Autoscaler - GA
+1. Volume Group
+    1. Application consistent backup and restore
+    1. Soft/Hard anti-affinity option for the volume group.
+1. SPDK data plane - Experimental
+
+## Longhorn v1.6
+
+1. Sharding across different disks across nodes - GA
+1. SPDK data plane - GA
 
 ## Future
 
