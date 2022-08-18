@@ -27,6 +27,6 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 ![](https://user-images.githubusercontent.com/12527233/173339690-ad3bc9f1-7599-4540-9035-8b1537a76ae3.png)
 
 # Reference
-https://github.com/longhorn/longhorn/issues/4002
-https://github.com/longhorn/longhorn/issues/3665
+* https://github.com/longhorn/longhorn/issues/4002
+* https://github.com/longhorn/longhorn/issues/3665
 
