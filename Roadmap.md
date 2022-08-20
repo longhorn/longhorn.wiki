@@ -9,8 +9,8 @@
 1. RWX support - GA
 1. ARM64 support - GA
 1. K8s 1.25 support (PSP replacement) 
-1. Snapshot ahead-of checksum
-1. Bit Rot protection to avoid data degradation
+1. Snapshot ahead-of checksum (Data integrity improvement story)
+1. Bit Rot protection to avoid data degradation - (Data integrity improvement story)
 
 ## Longhorn v1.5
 
@@ -21,6 +21,7 @@
     1. Application consistent backup and restore
     1. Soft/Hard anti-affinity option for the volume group.
 1. SPDK data plane - Experimental
+1. Chunk-based checksum (Data integrity improvement story)
 
 ## Longhorn v1.6
 
