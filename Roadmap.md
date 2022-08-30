@@ -29,6 +29,7 @@
    - Chunk-based checksum
    - Bit Rot protection to avoid data degradation based on chunk-based checksum 
 1. Disk-based replica auto rebalance
+1. Local volume for distributed database
 
 ## Longhorn v1.6
 
