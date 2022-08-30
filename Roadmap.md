@@ -24,7 +24,7 @@
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group.
-1. SPDK data plane - Experimental
+1. SPDK data plane + NVMeOF frontend - Experimental
 1. Data integrity improvement
    - Chunk-based checksum
 1. Disk-based replica auto rebalance
@@ -32,13 +32,13 @@
 ## Longhorn v1.6
 
 1. Sharding across different disks across nodes - GA
-1. SPDK data plane - GA
+1. SPDK data plane + NVMeOF frontend with all feature parities - Experimental
 1. Backup & Restore compression strategy  
 1. Alternative backup target support: Azure blob storage + CIFS
 
 ## Longhorn v2.0
 
-1. SPDK data plane + NVMeOF - GA
+1. SPDK data plane + NVMeOF frontend - GA
 
 ## Future
 
