@@ -4,15 +4,15 @@
 1. Longhorn system backup & restore
     1. Support rollback due to e.g. upgrade failure
     1. Support reinstall Longhorn system without deleting data on disk.
-1. Speed up snapshot rebuilding
+1. Replica rebuilding speedup
 1. Online volume expansion
-1. RWX support - GA
-1. ARM64 support - GA
 1. K8s 1.25 support (PSP replacement) 
 1. Data integrity improvement
    - Data integrity improvement based on volume head + snapshots
    - Snapshot ahead-of checksum
    - Bit Rot protection to avoid data degradation
+1. RWX support - GA
+1. ARM64 support - GA
 
 ## Longhorn v1.5
 
