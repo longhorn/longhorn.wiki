@@ -30,6 +30,10 @@
 1. Backup & Restore compression strategy  
 1. Alternative backup target support: Azure blob storage + CIFS
 
+## Longhorn v2.0
+
+1. SPDK data plane + NVMeOF - GA
+
 ## Future
 
 1. QoS (depends on SPDK)
