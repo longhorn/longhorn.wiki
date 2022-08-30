@@ -10,7 +10,7 @@
 1. Data integrity improvement
    - Data integrity improvement based on volume head + snapshots
    - Snapshot ahead-of checksum
-   - Bit Rot protection to avoid data degradation
+   - Bit Rot protection to avoid data degradation based on snapshot-based checksum 
 1. Backing image backup & restore
 1. Support bundle enhancement
 1. RWX support - GA
@@ -27,6 +27,7 @@
 1. SPDK data plane + NVMeOF frontend - Experimental
 1. Data integrity improvement
    - Chunk-based checksum
+   - Bit Rot protection to avoid data degradation based on chunk-based checksum 
 1. Disk-based replica auto rebalance
 
 ## Longhorn v1.6
