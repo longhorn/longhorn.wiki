@@ -26,6 +26,7 @@
     1. Soft/Hard anti-affinity option for the volume group.
 1. SPDK data plane - Experimental
 1. Chunk-based checksum (Data integrity improvement story)
+1. Disk-based replica auto rebalance
 
 ## Longhorn v1.6
 
