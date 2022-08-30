@@ -19,7 +19,7 @@
 ## Longhorn v1.5
 
 1. Sharding across different disks across nodes - Experimental
-1. HA S3 support
+1. HA S3 support - Experimental
 1. Cluster Autoscaler - GA
 1. Volume Group
    - Application consistent backup and restore
