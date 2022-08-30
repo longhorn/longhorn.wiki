@@ -22,10 +22,11 @@
 1. HA S3 support
 1. Cluster Autoscaler - GA
 1. Volume Group
-    1. Application consistent backup and restore
-    1. Soft/Hard anti-affinity option for the volume group.
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group.
 1. SPDK data plane - Experimental
-1. Chunk-based checksum (Data integrity improvement story)
+1. Data integrity improvement
+   - Chunk-based checksum
 1. Disk-based replica auto rebalance
 
 ## Longhorn v1.6
