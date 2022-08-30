@@ -4,7 +4,7 @@
 1. Longhorn system backup & restore
     - Support rollback due to e.g. upgrade failure
     - Support reinstall Longhorn system without deleting data on disk.
-1. Replica rebuilding speedup
+1. Replica snapshot rebuilding speedup with pre-generated checksum
 1. Online volume expansion
 1. K8s 1.25 support (PSP replacement) 
 1. Data integrity improvement
