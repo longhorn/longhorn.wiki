@@ -11,6 +11,7 @@
 1. K8s 1.25 support (PSP replacement) 
 1. Snapshot ahead-of checksum (Data integrity improvement story)
 1. Bit Rot protection to avoid data degradation - (Data integrity improvement story)
+1. Data integrity improvement over volume head + snapshots
 
 ## Longhorn v1.5
 
