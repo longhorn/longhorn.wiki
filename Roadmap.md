@@ -2,8 +2,8 @@
 
 1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
-    1. Support rollback due to e.g. upgrade failure
-    1. Support reinstall Longhorn system without deleting data on disk.
+    - Support rollback due to e.g. upgrade failure
+    - Support reinstall Longhorn system without deleting data on disk.
 1. Replica rebuilding speedup
 1. Online volume expansion
 1. K8s 1.25 support (PSP replacement) 
