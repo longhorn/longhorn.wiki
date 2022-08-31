@@ -44,6 +44,7 @@
 ## Longhorn v2.0
 
 1. SPDK data plane + NVMeOF frontend - GA
+1. New UI
 
 ## Future
 
