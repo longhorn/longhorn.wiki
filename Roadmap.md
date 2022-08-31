@@ -42,12 +42,12 @@
 ## Longhorn v2.0
 
 1. SPDK data plane + NVMeOF frontend - GA
-1. Resource optimization for Edge (IM consumption, feature set enable/disable)
-1. Sharding across nodes - Experimental
 
 ## Future
 
 1. QoS (depends on SPDK)
+1. Sharding across nodes - Experimental
+1. Resource optimization for Edge (IM consumption, feature set enable/disable)
 
 # Previous releases
 
