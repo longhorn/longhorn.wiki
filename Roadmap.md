@@ -50,6 +50,7 @@
 1. QoS (depends on SPDK)
 1. Sharding across nodes - Experimental
 1. Resource optimization for Edge (IM consumption, feature set enable/disable)
+1. IPv6
 
 # Previous releases
 
