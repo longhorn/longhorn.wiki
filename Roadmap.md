@@ -22,7 +22,6 @@
 
 1. Sharding across different disks across nodes - Experimental
 1. S3 support - Experimental
-1. Cluster Autoscaler - GA
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group.
@@ -32,6 +31,7 @@
    - Bit Rot protection to avoid data degradation based on chunk-based checksum 
 1. Disk-based replica auto rebalance
 1. Local volume for distributed database
+1. Cluster Autoscaler - GA
 
 ## Longhorn v1.6
 
