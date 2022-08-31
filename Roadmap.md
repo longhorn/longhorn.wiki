@@ -40,11 +40,11 @@
 1. SPDK data plane + NVMeOF frontend with all feature parities - Experimental
 1. Backup & Restore compression strategy/method  
 1. Alternative backup target support: Azure blob storage + CIFS
+1. New UI
 
 ## Longhorn v2.0
 
 1. SPDK data plane + NVMeOF frontend - GA
-1. New UI
 
 ## Future
 
