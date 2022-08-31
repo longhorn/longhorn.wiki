@@ -36,7 +36,7 @@
 1. HA S3 support - GA
 1. Sharding across different disks across nodes - GA
 1. SPDK data plane + NVMeOF frontend with all feature parities - Experimental
-1. Backup & Restore compression strategy  
+1. Backup & Restore compression strategy/method  
 1. Alternative backup target support: Azure blob storage + CIFS
 
 ## Longhorn v2.0
