@@ -20,12 +20,12 @@
 
 ## Longhorn v1.5
 
+1. SPDK data plane + NVMeOF frontend - Experimental
 1. Sharding across different disks across nodes - Experimental
 1. S3 support - Experimental
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group.
-1. SPDK data plane + NVMeOF frontend - Experimental
 1. Data integrity improvement
    - Chunk-based checksum
    - Bit Rot protection to avoid data degradation based on chunk-based checksum 
