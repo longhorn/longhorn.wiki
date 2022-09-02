@@ -2,11 +2,13 @@ This page is used for tracking outstanding regression issues found in the offici
 - Those issues of each release will be planned to fix in the upcoming patch release. 
 - The workaround of each issue will be provided in the issue comment. 
 
+# [v1.2.5](https://github.com/longhorn/longhorn/releases/tag/v1.2.5)
+
+N/A
 
 # [v1.3.1](https://github.com/longhorn/longhorn/releases/tag/v1.3.1)
 
 - [[BUG] Error/warning during uninstallation of Longhorn v1.3.1 via manifest](https://github.com/longhorn/longhorn/issues/4405)
-- [Add preserveUnknownFields: false to crd specs](https://github.com/longhorn/longhorn/pull/4237) (100.2.1+up1.3.1 Rancher chart)
 
 # [v1.3.0](https://github.com/longhorn/longhorn/releases/tag/v1.3.0)
 - [[BUG] No new instance manager deployed on the node after v1.3.0 update if there are disks evicted](https://github.com/longhorn/longhorn/issues/4134)
