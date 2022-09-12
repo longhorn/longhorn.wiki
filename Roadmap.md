@@ -1,6 +1,6 @@
 # Upcoming releases
 
-## Longhorn v1.4
+## Longhorn v1.4 (Q4 2022)
 
 1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
