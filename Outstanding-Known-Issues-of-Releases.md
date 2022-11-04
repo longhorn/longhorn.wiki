@@ -6,10 +6,6 @@ This page is used for tracking outstanding regression issues found in the offici
 
 N/A
 
-# [v1.2.5](https://github.com/longhorn/longhorn/releases/tag/v1.2.5)
-
-N/A
-
 # [v1.3.1](https://github.com/longhorn/longhorn/releases/tag/v1.3.1)
 
 - [[BUG] Error/warning during uninstallation of Longhorn v1.3.1 via manifest](https://github.com/longhorn/longhorn/issues/4405)
@@ -23,3 +19,11 @@ N/A
 - [Add preserveUnknownFields: false to crd specs](https://github.com/longhorn/longhorn/pull/4237)
 - [[BUG] Longhorn volume stuck in deleting state](https://github.com/longhorn/longhorn/issues/4278)
 - [[BUG] can't upgrade engine if a volume was created in Longhorn v1.0 and the volume.spec.dataLocality is ""](https://github.com/longhorn/longhorn/issues/4412)
+
+# [v1.2.6](https://github.com/longhorn/longhorn/releases/tag/v1.2.6)
+
+N/A
+
+# [v1.2.5](https://github.com/longhorn/longhorn/releases/tag/v1.2.5)
+
+N/A
