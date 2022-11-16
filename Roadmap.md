@@ -15,10 +15,14 @@
    - Data integrity improvement based on volume head + snapshots
    - Snapshot ahead-of checksum
    - Bit Rot protection to avoid data degradation based on snapshot-based checksum 
-1. Backing image backup & restore
 1. Support bundle enhancement
 1. RWX support - GA
 1. ARM64 support - GA
+
+# Longhorn v1.5
+1. Backing image backup & restore
+1. S3 gateway (experimental)
+1. Engine v2 (SPDK, experimental)
 
 # Previous releases
 
