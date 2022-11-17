@@ -1,4 +1,4 @@
-# Upcoming releases
+# Upcoming Releases
 
 ## Longhorn v1.4 (Q4 2022)
 
@@ -19,10 +19,13 @@
 1. RWX support - GA
 1. ARM64 support - GA
 
-# Longhorn v1.5
+# Planned Releases
+
+## Longhorn v1.5
+
 1. Backing image backup & restore
 1. S3 gateway (experimental)
-1. Engine v2 (SPDK, experimental)
+1. Next-Gen Data Engine based on SPDK (experimental)
 
 # Previous releases
 
