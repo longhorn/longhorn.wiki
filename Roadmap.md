@@ -21,7 +21,7 @@
 
 # Planned Releases
 
-## Longhorn v1.5
+## Longhorn v1.5 (Q2 2023)
 
 1. Backing image backup & restore
 1. S3 gateway (experimental)
