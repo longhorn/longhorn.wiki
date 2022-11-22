@@ -16,6 +16,7 @@
    - Snapshot ahead-of checksum
    - Bit Rot protection to avoid data degradation based on snapshot-based checksum 
 1. Support bundle enhancement
+1. Local volume
 1. RWX support - GA
 1. ARM64 support - GA
 
