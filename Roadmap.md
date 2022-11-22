@@ -35,6 +35,7 @@
 1. Disk-based replica auto rebalance
 1. Local volume local replication
 1. Cluster Autoscaler - GA
+1. Instance Manager Consolidation for new Data Plane
 
 ## Longhorn v1.6 (Q4 2023)
 
