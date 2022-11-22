@@ -26,6 +26,24 @@
 1. Backing image backup & restore
 1. S3 gateway (experimental)
 1. Next-Gen Data Engine based on SPDK (experimental)
+1. Volume Group
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group.
+1. Data integrity improvement
+   - Chunk-based checksum
+   - Bit Rot protection to avoid data degradation based on chunk-based checksum
+1. Disk-based replica auto rebalance
+1. Cluster Autoscaler - GA
+
+## Longhorn v1.6 (Q4 2023)
+
+1. HA S3 support - GA
+1. Sharding across disks - GA
+1. SPDK data plane + NVMeOF frontend with all feature parities - Experimental
+1. Backup & Restore compression strategy/method
+1. Azure blob storage + CIFS Backup Target
+
+1. Sharding across disks - Experimental
 
 # Previous releases
 
