@@ -33,6 +33,7 @@
    - Chunk-based checksum
    - Bit Rot protection to avoid data degradation based on chunk-based checksum
 1. Disk-based replica auto rebalance
+1. Local volume local replication
 1. Cluster Autoscaler - GA
 
 ## Longhorn v1.6 (Q4 2023)
