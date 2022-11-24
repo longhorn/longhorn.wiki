@@ -34,7 +34,7 @@
    - Chunk-based checksum
    - Bit Rot protection to avoid data degradation based on chunk-based checksum
 1. Disk-based replica auto rebalance
-1. Local volume local replication
+1. Local volume with passthrough and local replication
 1. Cluster Autoscaler - GA
 1. Instance Manager Consolidation for new Data Plane
 
