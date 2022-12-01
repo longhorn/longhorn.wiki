@@ -25,8 +25,8 @@
 ## Longhorn v1.5 (Q2 2023)
 
 1. Backing image backup & restore
-1. S3 gateway (experimental)
-1. Next-Gen Data Engine based on SPDK (experimental)
+1. S3 gateway - Experimental
+1. Next-Gen Data Engine based on SPDK - Experimental
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group.
