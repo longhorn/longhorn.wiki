@@ -40,7 +40,7 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. HA S3 support - GA
+1. S3 gateway GA
 1. Replica sharding (across disks) - Experimental
 1. SPDK data plane + NVMeOF frontend with all feature parities - Experimental
 1. Backup & Restore compression strategy/method
