@@ -4,7 +4,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.4.0](https://github.com/longhorn/longhorn/releases/tag/v1.4.0)
 
-- [[IMPROVEMENT] Supprt trim operation on volumes with backing images](https://github.com/longhorn/longhorn/issues/5128)
+N/A
 
 # [v1.3.2](https://github.com/longhorn/longhorn/releases/tag/v1.3.2)
 
