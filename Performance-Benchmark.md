@@ -1,6 +1,6 @@
 # Environment
 - Cloud provider: Equinix
-- Machine: m3.small.x86
+- Machine: Japan/m3.small.x86
 - Kubernetes: v1.23.6+rke2r2
 - Nodes: 3 (each node is a master and also a worker)
 - OS: Ubuntu 22.04 / 5.15.0-33-generic
@@ -8,7 +8,7 @@
 - Network throughput between nodes (tested by iperf over 60 seconds): 15.0 Gbits/sec
 
 # Longhorn Setup
-- Version: v1.2.4, v1.3.0
+- Version: v1.2.4, v1.3.0 and v1.4.0
 
 
 # Benchmarking Tools
