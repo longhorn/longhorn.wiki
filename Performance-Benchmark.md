@@ -20,11 +20,13 @@
 The baseline of the data disk was also measured using [rancher/local-path-provisioner](https://github.com/rancher/local-path-provisioner). 
 The benchmarking results are in [Performance Investigation: kbench tab]
 
-## RWO
-![](https://user-images.githubusercontent.com/12527233/176822271-25dd402c-43c7-4dbd-858a-e788c8c82456.png)
+## RWO Volume
+![image](https://user-images.githubusercontent.com/12527233/210320611-c6b444e6-84de-499b-84fd-86ec987acace.png)
 
-## RWX
-![](https://user-images.githubusercontent.com/12527233/173339690-ad3bc9f1-7599-4540-9035-8b1537a76ae3.png)
+
+## RWX Volume
+- share-manager Pod and workload Pod are not located on the same node
+![image](https://user-images.githubusercontent.com/12527233/210320675-a553f17a-69ab-4393-be2d-16340efd473c.png)
 
 # Reference
 * https://github.com/longhorn/longhorn/issues/4002
