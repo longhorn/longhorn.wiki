@@ -25,7 +25,8 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 
 
 ## RWX Volume
-- share-manager Pod and workload Pod are not located on the same node
+**share-manager Pod and workload Pod are not located on the same node**
+
 ![image](https://user-images.githubusercontent.com/12527233/210320675-a553f17a-69ab-4393-be2d-16340efd473c.png)
 
 # Reference
