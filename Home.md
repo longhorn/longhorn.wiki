@@ -9,8 +9,10 @@
 * Enterprise-grade distributed block storage software for Kubernetes
 * Volume thin-provisioning
 * Volume snapshots
+* Volume data replication
 * Built-in volume backup and restore
-* Volume expansion
+* Volume expansion, trim, clone, export, download
+* Volume backed by backing image
 * Cross-availability-zone replica scheduling
 * Storage Tag for node and disk selection
 * Cross-cluster disaster recovery volume with defined RTO and RPO
