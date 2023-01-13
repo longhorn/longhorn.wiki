@@ -1,10 +1,10 @@
 This page is used for tracking outstanding regression issues found in the official feature releases (major/minor). 
 - Those issues of each release will be planned to fix in the upcoming patch release. 
-- The workaround for each issue will be provided in the issue comment. 
+- The workaround for each issue will be provided in the issue comment if possible.
 
 # [v1.4.0](https://github.com/longhorn/longhorn/releases/tag/v1.4.0)
 
-N/A
+- [[BUG] System Backup is stuck at Uploading if there are PVs not provisioned by CSI driver](https://github.com/longhorn/longhorn/issues/5286)
 
 # [v1.3.2](https://github.com/longhorn/longhorn/releases/tag/v1.3.2)
 
