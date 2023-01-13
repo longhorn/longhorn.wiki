@@ -5,6 +5,7 @@ This page is used for tracking outstanding regression issues found in the offici
 # [v1.4.0](https://github.com/longhorn/longhorn/releases/tag/v1.4.0)
 
 - [[BUG] System Backup is stuck at Uploading if there are PVs not provisioned by CSI driver](https://github.com/longhorn/longhorn/issues/5286)
+- [[BUG] RWX doesn't work with release 1.4.0 due to end grace update error from recovery backend](https://github.com/longhorn/longhorn/issues/5183)
 
 # [v1.3.2](https://github.com/longhorn/longhorn/releases/tag/v1.3.2)
 
