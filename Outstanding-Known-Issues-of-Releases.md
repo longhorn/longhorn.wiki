@@ -5,6 +5,7 @@ This page is used for tracking outstanding regression issues found in the offici
 # [v1.4.1](https://github.com/longhorn/longhorn/releases/tag/v1.4.1)
 
 - [[BUG] RWX volume is stuck at detaching when the attached node is down](https://github.com/longhorn/longhorn/issues/5558)
+- [[BUG] instance-manager-e emits Wait for process pvc-xxxx to shutdown constantly and failed unamp operation will leads to the controller dead lock](https://github.com/longhorn/longhorn/issues/5575)
 
 # [v1.4.0](https://github.com/longhorn/longhorn/releases/tag/v1.4.0)
 
