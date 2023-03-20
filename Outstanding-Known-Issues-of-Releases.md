@@ -13,6 +13,11 @@ This page is used for tracking outstanding regression issues found in the offici
 - [[BUG] RWX doesn't work with release 1.4.0 due to end grace update error from recovery backend](https://github.com/longhorn/longhorn/issues/5183)
 - [[BUG] Memory leak in CSI plugin caused by stuck umount processes if the RWX volume is already gone
 ](https://github.com/longhorn/longhorn/issues/5296)
+
+# [v1.3.3](https://github.com/longhorn/longhorn/releases/tag/v1.3.3)
+
+N/A
+
 # [v1.3.2](https://github.com/longhorn/longhorn/releases/tag/v1.3.2)
 
 N/A
