@@ -69,7 +69,7 @@ You can use the `--disable=traefik` option to make your dev machine's port 80 av
 ## Install Dapper
 [Dapper - Docker Build Wrapper](https://github.com/rancher/dapper)
 
-  `go get github.com/rancher/dapper`
+  `go get github.com/rancher/dapper` or `go install github.com/rancher/dapper` in Go 1.17+
 
 
 # Development
