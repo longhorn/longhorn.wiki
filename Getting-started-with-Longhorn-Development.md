@@ -57,7 +57,9 @@ Warning: Since the local repo and the remote repo are different local repos from
   `sudo usermod -aG docker $USER`
 
 ## Install K3S on Linux
-You can develop Longhorn in a single-node installation using [K3S](https://github.com/rancher/k3s). You can use the `--no-traefik` option to make your dev machine's port 80 available to Longhorn UI instead of Traefik.
+You can develop Longhorn in a single-node installation using [K3S](https://github.com/rancher/k3s). 
+
+You can use the `--disable=traefik` option to make your dev machine's port 80 available to Longhorn UI instead of Traefik. When using the [Quick-Start Install Script](https://github.com/k3s-io/k3s/#quick-start---install-script), this looks like `curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="--disable=traefik" sh -`.
 
 ## Install `open-iscsi` package on Linux
 
