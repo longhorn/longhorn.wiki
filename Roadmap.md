@@ -2,30 +2,37 @@
 
 ## Longhorn v1.5 (Q2 2023)
 
-1. Disk-based replica auto rebalance
-1. Local volume with passthrough and local replication
 1. Cluster Autoscaler - GA
-1. Instance Manager Consolidation for new Data Plane
-1. Azure blob storage + CIFS Backup Target
+1. Instance Manager Engine/Replica Consolidation
+1. Auto FS Trim
+1. RWX Volume Trim
+1. Azure Blob Storage Backup Store
+1. CIFS Backup Store
 1. Backup Compression Methods
-1. S3 gateway - Experimental
-1. Next-Gen Data Engine based on SPDK - Experimental
+1. SPDK Data Engine - Experimental
+1. Upgrade Path Enforcement
+1. Backing Image Management via CSI VolumeSnapshot
+1. Drain Policy
+1. Snapshot Delete/Cleanup Recurring Jobs
 
 # Planned Releases
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. S3 gateway GA
-1. Replica sharding (across disks) - Experimental
-1. SPDK data plane + NVMeOF frontend with all feature parities - Experimental
-1. Backup & Restore compression strategy/method
+1. Disk-based Replica Auto Rebalancing
+1. Local Volume Passthrough
+1. S3 gateway - Experimental
+1. SPDK Data Engine with Feature Parity - Experimental
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group.
-1. Backing image backup & restore
-1. Data integrity improvement
-   - Chunk-based checksum
-   - Bit Rot protection to avoid data degradation based on chunk-based checksum
+1. Backing Image Backup & Restore
+
+## Longhorn v1.7 (Q2 2024)
+
+1. S3 gateway GA
+1. SPDK Data Engine with Feature Parity - GA
+1. Replica Sharding for SPDK Data Engine (across disks) - Experimental
 
 # Previous releases
 
