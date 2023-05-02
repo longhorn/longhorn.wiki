@@ -53,6 +53,7 @@ QAs: @chriscchien @yangchiu @roger-ryao @khushboo-rancher
 1. [ ] [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node/node-drain-deletion/)
 1. [ ] [Physical node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node/physical-node-down/)
 1. [ ] [Consolidated node disruption Test](https://github.com/roger-ryao/longhorn-tests/commit/f7d70934bdc7ee7343574577bf878b81b6c53765)
+1. [ ] Entire cluster down
 
 **Resiliency:**
 1. [ ] [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/)
