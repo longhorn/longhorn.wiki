@@ -1,33 +1,33 @@
 > Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.2)
 
-> QAs: @chriscchien @yangchiu @roger-ryao @khushboo-rancher
+> QAs: Chris, Yang, Roger, Khushboo, Ray
 
 ## e2e Pipelines
 
-✅❌ - Analyze test result of SLES on 1.4.x (AMD) - @chriscchien 
+✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Chris
 
-✅❌ - Analyze test result of SLES on 1.4.x (ARM) - @chriscchien
+✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Chris
 
-✅❌ - Analyze upgrade test result of SLES on 1.4.x (AMD) - @yangchiu
+✅❌ - Analyze upgrade test result of SLES on 1.4.x (AMD) - Yang
 
-✅❌ - Analyze upgrade test result of SLES on 1.4.x (ARM) - @yangchiu
+✅❌ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Yang
 
-✅❌ - Analyze test result of SLE Micro on 1.4.x (AMD) - @roger-ryao
+✅❌ - Analyze test result of SLE Micro on 1.4.x (AMD) - Roger
 
-✅❌ - Analyze test result of SLE Micro on 1.4.x (ARM) - @roger-ryao
+✅❌ - Analyze test result of SLE Micro on 1.4.x (ARM) - Roger
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - @chriscchien
+✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - @chriscchien
+✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
 
 
 ## Non-e2e Pipelines
 
-✅❌ - Benchmark (compare with 1.4.1) - @yangchiu
+✅❌ - Benchmark (compare with 1.4.1) - Yang
 
-✅❌ - Air-Gap (manifest, helm chart, rancher chart) - @roger-ryao
+✅❌ - Air-Gap (manifest, helm chart, rancher chart) - Roger
 
-✅❌ - Vulnerability scanning (trivy) - @yangchiu
+✅❌ - Vulnerability scanning (trivy) - Yang
 
 ## Manual Testing
 
@@ -67,7 +67,7 @@
 
 ## Chart Testing
 
-✅❌ - v2.6.x Rancher - @chriscchien
+✅❌ - v2.6.x Rancher - Chris
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
@@ -76,7 +76,7 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
 
-✅❌ - v2.7.x Rancher - @yangchiu
+✅❌ - v2.7.x Rancher - Yang
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
        Test steps:
@@ -85,7 +85,7 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
 
-✅❌ - Longhorn Chart - @roger-ryao
+✅❌ - Longhorn Chart - Roger
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
