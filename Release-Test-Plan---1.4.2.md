@@ -4,7 +4,7 @@
 
 ## e2e Pipelines
 
-1. [ ] Analyze test result of SLES on 1.4.x (AMD) - @chriscchien
+1. [ ] Analyze test result of SLES on 1.4.x (AMD) - @chriscchien 
 
 1. [ ] Analyze test result of SLES on 1.4.x (ARM) - @chriscchien
 
