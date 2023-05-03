@@ -2,7 +2,6 @@
 Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.2)
 
 QAs: @chriscchien @yangchiu @roger-ryao @khushboo-rancher
-
 ---
 
 ## e2e Pipelines
