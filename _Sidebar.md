@@ -1,3 +1,3 @@
-## Release Testing Plans
+### Home
 
-* [1.4.2](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan)
+* [Release Test Plans](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan)
