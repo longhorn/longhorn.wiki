@@ -1,1 +1,14 @@
+## How to update the test result for each test item?
+
+Please use the below emjois to express the testing result. 
+- ✅: Passed
+- ❌: Failed
+
+For example:
+1. ✅ Analyze test result of SLES on 1.4.x (AMD) - @chriscchien 
+1. ❌ Analyze test result of SLES on 1.4.x (AMD) - @chriscchien
+> Add failed reason or extra info via blockquote
+
+## Test Plans
+
 * [1.4.2](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan---1.4.2)
