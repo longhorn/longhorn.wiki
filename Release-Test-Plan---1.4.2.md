@@ -30,14 +30,17 @@
 ✅❌ - Vulnerability scanning (trivy) - @yangchiu
 
 ## Manual Testing
-**HA:**
+
+### **HA:**
+
 ✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/)
 
 ✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/single-replica-node-down/)
 
 ✅❌ - [Engine not deployed on all nodes - case 3](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/partial-engine-deployment/)
 
-**Node:**
+### **Node:**
+
 ✅❌ - [Node disconnection test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node/node-disconnection/)
 
 ✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node/node-drain-deletion/)
@@ -48,12 +51,14 @@
 
 ✅❌ - Entire cluster down
 
-**Resiliency:**
+### **Resiliency:**
+
 ✅❌ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/)
 
 ✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/)
 
-**Upgrade:**
+### **Upgrade:**
+
 ✅❌ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/auto-upgrade-engine/)
 
 ✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/)
@@ -61,6 +66,7 @@
 ✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/)
 
 ## Chart Testing
+
 ✅❌ - v2.6.x Rancher - @chriscchien
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
