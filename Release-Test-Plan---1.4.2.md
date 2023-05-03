@@ -1,13 +1,3 @@
-Details on the testing that is being done prior to each Longhorn release can be found on this page.
-
---------
-Release Testing for v1.4.2
---------
-
-
-**Release Date :**  
-v1.4.2 RC1: 
-
 ---
 Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.2)
 
