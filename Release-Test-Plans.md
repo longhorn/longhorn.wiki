@@ -5,8 +5,8 @@ Please use the below emjois to express the testing result.
 - ❌: Failed
 
 For example:
-1. ✅ Analyze test result of SLES on 1.4.x (AMD) - @chriscchien 
-1. ❌ Analyze test result of SLES on 1.4.x (AMD) - @chriscchien
+- ✅ Analyze test result of SLES on 1.4.x (AMD) - @chriscchien 
+- ❌ Analyze test result of SLES on 1.4.x (AMD) - @chriscchien
 > Add failed reason or extra info via blockquote
 
 ## Test Plans
