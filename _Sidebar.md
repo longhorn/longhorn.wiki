@@ -2,3 +2,4 @@
 
 - ### [Roadmap](https://github.com/longhorn/longhorn/wiki/Roadmap)
 - ### [Release Test Plans](https://github.com/longhorn/longhorn/wiki/Release-Test-Plans)
+- ### [Deprecation Policy](https://github.com/longhorn/longhorn/wiki/Deprecation-Policy)
