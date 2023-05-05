@@ -25,7 +25,7 @@
 
 ✅❌ - Benchmark (compare with 1.4.1) - Yang
 
-✅❌ - Air-Gap (manifest, helm chart, rancher chart) - Roger
+✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3726/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3727/), ~rancher chart~) - **RC1** Roger
 
 ✅❌ - Vulnerability scanning (trivy) - Yang
 
@@ -96,3 +96,5 @@
        2. Uninstallation
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
+
+***
