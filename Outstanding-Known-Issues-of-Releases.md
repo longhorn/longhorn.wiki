@@ -2,6 +2,10 @@ This page is used for tracking outstanding regression issues found in the offici
 - Those issues of each release will be planned to fix in the upcoming patch release. 
 - The workaround for each issue will be provided in the issue comment if possible.
 
+# [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
+
+N/A
+
 # [v1.4.1](https://github.com/longhorn/longhorn/releases/tag/v1.4.1)
 
 - [[BUG] RWX volume is stuck at detaching when the attached node is down](https://github.com/longhorn/longhorn/issues/5558)
