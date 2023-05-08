@@ -28,7 +28,7 @@
 ✅❌ - Benchmark (compare with 1.4.1) - Yang
 
 ✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3726/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3727/), ~rancher chart~) - Roger
-> ✅ **RC1**
+  > ✅ RC1
 
 ✅❌ - Vulnerability scanning - Yang
 
