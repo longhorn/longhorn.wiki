@@ -27,7 +27,7 @@
 
 ✅❌ - Benchmark (compare with 1.4.1) - Yang
 
-✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3726/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3727/), ~rancher chart~) - Roger
+✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3746), ~rancher chart~) - Roger
   > ✅ RC1
 
 ✅❌ - Vulnerability scanning - Yang
@@ -92,6 +92,7 @@
        4. Upgrade from v1.4.1
 
 ✅❌ - Longhorn Chart - Roger
+> ✅ RC1
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
