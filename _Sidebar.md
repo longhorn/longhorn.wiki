@@ -5,3 +5,4 @@
 - ### [Deprecation Policy](https://github.com/longhorn/longhorn/wiki/Deprecation-Policy)
 - ### [Release Strategy](https://github.com/longhorn/longhorn/wiki/Release-Strategy)
 - ### [Branch Strategy](https://github.com/longhorn/longhorn/wiki/Branch-Strategy)
+- ### [Contribuitoin Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
