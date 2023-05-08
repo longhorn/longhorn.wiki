@@ -36,7 +36,7 @@
 
 ### **HA:**
 
-✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
 > ✅ RC1
 
 ### **Node not ready:**
@@ -92,7 +92,7 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
 
-✅❌ - Longhorn Chart - Roger
+✅ - Longhorn Chart - Roger
 > ✅ RC1
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
