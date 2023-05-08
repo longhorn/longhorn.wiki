@@ -37,7 +37,7 @@
 ### **HA:**
 
 ✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
-
+> ✅ RC1
 
 ### **Node not ready:**
 
