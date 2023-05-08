@@ -2,6 +2,8 @@
 
 > QAs: Chris, Yang, Roger, Khushboo, Ray
 
+# Testing Version: v1.4.2-rc1
+
 ## e2e Pipelines
 
 ✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Chris
