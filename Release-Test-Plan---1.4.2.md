@@ -25,7 +25,8 @@
 
 ## Non-e2e Pipelines
 
-✅❌ - Benchmark (compare with 1.4.1) - Yang
+✅ - Benchmark (compare with 1.4.1) - Yang
+> [benchmark test v1.3.2 vs v1.4.1-rc2](https://confluence.suse.com/display/LON/benchmark+test+v1.3.2+vs+v1.4.1-rc2)
 
 ✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3746), ~rancher chart~) - Roger
   > ✅ RC1
