@@ -12,7 +12,7 @@
 1. SPDK Data Engine - Experimental
 1. Upgrade Path Enforcement
 1. Backing Image Management via CSI VolumeSnapshot
-1. Drain Policy
+1. Kubernetes Upgrade Node Drain Policy​
 1. Snapshot Delete/Cleanup Recurring Jobs
 
 # Planned Releases
