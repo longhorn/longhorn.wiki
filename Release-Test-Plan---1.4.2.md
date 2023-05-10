@@ -57,7 +57,8 @@
 
 ✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Yang
 
-✅❌ - [Physical node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/physical-node-down/) - Roger
+❌ - [Physical node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/physical-node-down/) - Roger
+> I would like to confirm if the expected behavior for physical node down with RWX volumes is the same as for RWO volumes, as stated in the "improve-node-failure-handling" test case. https://github.com/longhorn/longhorn/issues/5900.
 
 ✅ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
 
