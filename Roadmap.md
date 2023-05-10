@@ -4,7 +4,7 @@
 
 1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
 1. [Instance Manager Engine/Replica Consolidation](https://github.com/longhorn/longhorn/issues/5208)
-1. [Auto FS Trim](https://github.com/longhorn/longhorn/issues/5186)
+1. [Auto Trim via Recurring Job](https://github.com/longhorn/longhorn/issues/5186)
 1. [RWX Volume Trim](https://github.com/longhorn/longhorn/issues/5143)
 1. [Azure Blob Storage Backup Store](https://github.com/longhorn/longhorn/issues/1309)
 1. [CIFS Backup Store](https://github.com/longhorn/longhorn/issues/3599)
