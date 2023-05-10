@@ -21,10 +21,10 @@
 ✅❌ - Analyze test result of SLE Micro on 1.4.x (ARM) - Roger
 
 ✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
-> [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3754/#showFailuresLink): 5 failures, [5906](https://github.com/longhorn/longhorn/issues/5906)
+> [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3754/#showFailuresLink): 5 failures
 
 ✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
-> [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3749/#showFailuresLink): 6 failures, [5906](https://github.com/longhorn/longhorn/issues/5906)
+> [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3749/#showFailuresLink): 6 failures
 
 ## Non-e2e Pipelines
 
