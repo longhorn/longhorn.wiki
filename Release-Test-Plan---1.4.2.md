@@ -31,7 +31,8 @@
 ✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3746), ~rancher chart~) - Roger
   > ✅ RC1
 
-✅❌ - Vulnerability scanning - Yang
+✅ - Vulnerability scanning - Yang
+> [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/990/): 70 HIGH, 0 CRITICAL
 
 ## Manual Testing
 
