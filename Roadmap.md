@@ -4,16 +4,16 @@
 
 1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
 1. [Instance Manager Engine/Replica Consolidation](https://github.com/longhorn/longhorn/issues/5208)
-1. Auto FS Trim
-1. RWX Volume Trim
+1. [Auto FS Trim](https://github.com/longhorn/longhorn/issues/5186)
+1. [RWX Volume Trim](https://github.com/longhorn/longhorn/issues/5143)
 1. [Azure Blob Storage Backup Store](https://github.com/longhorn/longhorn/issues/1309)
 1. [CIFS Backup Store](https://github.com/longhorn/longhorn/issues/3599)
 1. [Backup Compression Methods](https://github.com/longhorn/longhorn/issues/5189)
 1. [SPDK Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/5751)
 1. [Upgrade Path Enforcement](https://github.com/longhorn/longhorn/issues/5131)
 1. [Backing Image Management via CSI VolumeSnapshot](https://github.com/longhorn/longhorn/issues/5005)
-1. Kubernetes Upgrade Node Drain Policy
-1. Snapshot Delete/Cleanup Recurring Jobs
+1. [Kubernetes Upgrade Node Drain Policy](https://github.com/longhorn/longhorn/issues/5549)
+1. [Snapshot Delete/Cleanup Recurring Jobs](https://github.com/longhorn/longhorn/issues/3836)
 
 # Planned Releases
 
