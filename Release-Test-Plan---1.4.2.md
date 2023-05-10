@@ -13,6 +13,7 @@
 ✅❌ - Analyze upgrade test result of SLES on 1.4.x (AMD) - Yang
 
 ✅❌ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Yang
+> [v1.4.2-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-arm64/155/): 2 failures
 
 ✅❌ - Analyze test result of SLE Micro on 1.4.x (AMD) - Roger
 
