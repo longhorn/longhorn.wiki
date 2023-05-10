@@ -18,13 +18,17 @@
 
 ✅❌ - Analyze test result of SLE Micro on 1.4.x (AMD) - Roger
 > [v1.4.2-rc1](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/amd64/job/longhorn-tests-sle-micro-amd64/4/): 5 failures.
-> Four of them were due to flaky tests that are already documented in issue [#5459](https://github.com/longhorn/longhorn/issues/5459). 
+>
+> Four of them were due to flaky tests that are already documented in issue [#5459](https://github.com/longhorn/longhorn/issues/5459).
+> 
 > The remaining issue with SLE Micro has been reported in issue [#5909](https://github.com/longhorn/longhorn/issues/5909).
 
 
 ✅❌ - Analyze test result of SLE Micro on 1.4.x (ARM) - Roger
 > [v1.4.2-rc1](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/arm64/job/longhorn-tests-sle-micro-arm64/4/): 4 failures.
+>
 > Three of them were due to flaky tests that are already documented in issue [#5459](https://github.com/longhorn/longhorn/issues/5459).
+>
 > The remaining issue with SLE Micro has been reported in issue [#5909](https://github.com/longhorn/longhorn/issues/5909).
 
 
