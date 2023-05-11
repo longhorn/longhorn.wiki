@@ -6,9 +6,11 @@
 
 ## e2e Pipelines
 
-✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Chris
+✅ - Analyze test result of SLES on 1.4.x (AMD) - Chris
+> [v1.4.2-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-amd64/160/): 3 failures
 
-✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Chris
+✅ - Analyze test result of SLES on 1.4.x (ARM) - Chris
+> [v1.4.2-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-arm64/151/): 2 failures
 
 ✅ - Analyze upgrade test result of SLES on 1.4.x (AMD) - Yang
 > [v1.4.2-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/): 4 failures
@@ -31,10 +33,10 @@
 > The remaining issue with SLE Micro has been reported in issue [#5909](https://github.com/longhorn/longhorn/issues/5909).
 
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
+✅ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
 > [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3754/#showFailuresLink): 5 failures
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
+✅ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
 > [v1.4.2-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3749/#showFailuresLink): 6 failures
 
 ## Non-e2e Pipelines
