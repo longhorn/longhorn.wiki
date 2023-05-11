@@ -122,4 +122,10 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
 
+## RobotFramework
+### Node not ready
+* Kubelet restart
+  * ![image](https://github.com/longhorn/longhorn/assets/17548901/edd72c11-0669-4858-b27b-c1c7089e5262)
+  * ![image](https://github.com/longhorn/longhorn/assets/17548901/5db2f40f-e170-42a6-a1f5-0d9258e8afeb)
+
 ***
