@@ -125,6 +125,7 @@
 ![image](https://github.com/longhorn/longhorn/assets/17548901/85be0f98-cbae-429f-8b84-bb9127f9d7b0)
 * Powering off
   ![image](https://github.com/longhorn/longhorn/assets/17548901/0e790181-2819-4719-a261-fea083defcb8)
+  ![image](https://github.com/longhorn/longhorn/assets/17548901/800cd8af-83f1-41f8-90ff-065f3481b07c)
 
 ***
 
