@@ -123,6 +123,8 @@
   <img width="1393" alt="截圖 2023-05-12 下午3 59 26" src="https://github.com/longhorn/longhorn/assets/17548901/0ff159bc-991d-4ce3-b283-e8ab1e76fba8">
   <img width="1392" alt="截圖 2023-05-12 下午4 04 45" src="https://github.com/longhorn/longhorn/assets/17548901/ae3cbbed-f89c-450d-8628-c614e6076494">
 ![image](https://github.com/longhorn/longhorn/assets/17548901/85be0f98-cbae-429f-8b84-bb9127f9d7b0)
+* Powering off
+  ![image](https://github.com/longhorn/longhorn/assets/17548901/0e790181-2819-4719-a261-fea083defcb8)
 
 ***
 
