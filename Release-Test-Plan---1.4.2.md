@@ -118,5 +118,12 @@
 * Kubelet restart
   * ![image](https://github.com/longhorn/longhorn/assets/17548901/edd72c11-0669-4858-b27b-c1c7089e5262)
   * ![image](https://github.com/longhorn/longhorn/assets/17548901/5db2f40f-e170-42a6-a1f5-0d9258e8afeb)
+* Reboot
+  <img width="1404" alt="截圖 2023-05-12 下午4 06 35" src="https://github.com/longhorn/longhorn/assets/17548901/6b377fb7-a922-43dd-ac14-0240e0768e61">
+  <img width="1393" alt="截圖 2023-05-12 下午3 59 26" src="https://github.com/longhorn/longhorn/assets/17548901/0ff159bc-991d-4ce3-b283-e8ab1e76fba8">
+  <img width="1392" alt="截圖 2023-05-12 下午4 04 45" src="https://github.com/longhorn/longhorn/assets/17548901/ae3cbbed-f89c-450d-8628-c614e6076494">
+![image](https://github.com/longhorn/longhorn/assets/17548901/85be0f98-cbae-429f-8b84-bb9127f9d7b0)
 
 ***
+
+
