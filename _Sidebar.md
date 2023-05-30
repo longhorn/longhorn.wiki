@@ -8,3 +8,4 @@
 - ### [Branch Strategy](https://github.com/longhorn/longhorn/wiki/Branch-Strategy)
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
 - ### [Contribuitoin Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
+- ### [Coding Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
