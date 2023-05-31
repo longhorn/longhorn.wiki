@@ -85,7 +85,7 @@
 
 ## Chart Testing
 
-✅❌ - v2.6.x Rancher - Chris
+❌ - v2.6.x Rancher - Not required Rancher v2.6.x is EOM
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
@@ -94,7 +94,7 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
 
-✅❌ - v2.7.x Rancher - Yang
+✅ - v2.7.x Rancher - Khushboo
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
        Test steps:
