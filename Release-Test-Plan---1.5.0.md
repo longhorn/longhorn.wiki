@@ -1,4 +1,4 @@
-> Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.2)
+> Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.5.0)
 
 > QAs: Chris, Yang, Roger, Khushboo, Ray
 
@@ -26,7 +26,7 @@
 
 ✅❌ - Benchmark (compare with 1.4.1) - Yang
 
-✅❌ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart]
+✅❌ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart] - Chris
 
 ✅❌ - Vulnerability scanning - Chris
 
