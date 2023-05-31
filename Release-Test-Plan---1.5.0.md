@@ -2,7 +2,7 @@
 
 > QAs: Chris, Yang, Roger, Khushboo, Ray
 
-# Testing Version: v1.4.2-rc1
+# Testing Version: v1.5.0-rc1
 
 ## e2e Pipelines
 
