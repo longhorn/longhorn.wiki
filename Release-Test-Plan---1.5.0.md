@@ -39,7 +39,6 @@
 ### **Node not ready:**
 
 ✅❌ - Entire cluster down - Khushboo
-> After entire cluster down(include control plane), power up all nodes wait them ready, deployment data intact, e2e core test cases all passed.
 
 ✅❌ - [Test kubelet restart on a node of the cluster](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/kubelet-restart/kubelet-restart-on-a-node/) - Roger
 
