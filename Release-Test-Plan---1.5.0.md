@@ -30,33 +30,34 @@
 
 ✅❌ - Vulnerability scanning - Chris
 
+✅❌ - Negative testing
+      * Node not ready - Ray
+
 ## Manual Testing
+
+### **Environment:**
+
+✅❌ - [Test Longhorn Deployment on RKE2 with CIS-1.5 profile](https://longhorn.github.io/longhorn-tests/manual/pre-release/environment/rke2-cis-1.5-profile/) - Yang
 
 ### **HA:**
 
 ✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Yang
 
-### **Node not ready:**
-
 ✅❌ - Entire cluster down - Khushboo
 
-✅❌ - [Test kubelet restart on a node of the cluster](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/kubelet-restart/kubelet-restart-on-a-node/) - Roger
+### **Node Down**
 
-✅❌ - [Node disconnection test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-disconnection/node-disconnection/) - Chris
+✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 
-✅❌ - [The node the restore volume attached to is down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/restore-volume-node-down/) - Yang
-
-✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Roger
-
-✅❌ - [Physical node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/physical-node-down/) - Chris
-
-✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
-
-✅❌ - [Physical node reboot](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-restart/physical-node-reboot/) - Roger
+✅❌ - [The node the DR volume attached to is rebooted](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-restart/dr-volume-node-rebooted/) - Roger
 
 ### **Resiliency:**
 
 ✅❌ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Chris
+
+### **Stability**
+
+✅❌ - [Checksum enabled large volume with multiple rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/stability/checksum-enabled-large-volume/) - Yang
 
 ✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang
 
@@ -67,6 +68,8 @@
 ✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
 
 ✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
+
+✅❌ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Ray
 
 ## Chart Testing
 
