@@ -24,8 +24,8 @@
 1. Local Volume Passthrough and Snapshot Disabling
 1. Object Storage Volume - Experimental
 1. SPDK Data Engine - Experimental
-   - Feature parity - phase 1
-   - Live upgrade experiment
+   - Feature parity
+   - Live upgrade
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
