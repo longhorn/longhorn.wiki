@@ -19,10 +19,11 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
+1. Instnace Manager Resource Request Strategy
 1. Disk-based Replica Auto Rebalancing
 1. Local Volume Passthrough
 1. S3 gateway - Experimental
-1. SPDK Data Engine with Feature Parity - Experimental
+1. SPDK Data Engine - Experimental
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group.
@@ -31,7 +32,7 @@
 ## Longhorn v1.7 (Q2 2024)
 
 1. S3 gateway GA
-1. SPDK Data Engine with Feature Parity - GA
+1. SPDK Data Engine - GA
 1. Replica Sharding for SPDK Data Engine (across disks) - Experimental
 
 # Previous releases
