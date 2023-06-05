@@ -22,7 +22,7 @@
 1. Instnace Manager Resource Request Strategy
 1. Disk-based Replica Auto Rebalancing
 1. Local Volume Passthrough and Snapshot Disabling
-1. S3 gateway - Experimental
+1. Object Storage Volume - Experimental
 1. SPDK Data Engine - Experimental
    - Feature parity - phase 1
    - Live upgrade experiment
