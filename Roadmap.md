@@ -21,7 +21,7 @@
 
 1. Instnace Manager Resource Request Strategy
 1. Disk-based Replica Auto Rebalancing
-1. Local Volume Passthrough
+1. Local Volume Passthrough and Snapshot Disabling
 1. S3 gateway - Experimental
 1. SPDK Data Engine - Experimental
    - Feature parity - phase 1
@@ -30,7 +30,6 @@
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. Multiple Backup Stores
-1. Local Volume Passthrough and Snapshot Disabling
 1. Replica Scheduling w/ Dynamic Factors
 1. Backing Image Backup & Restore
 1. Block Volume Encryption
