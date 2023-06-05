@@ -26,7 +26,9 @@
 1. SPDK Data Engine - Experimental
 1. Volume Group
    - Application consistent backup and restore
-   - Soft/Hard anti-affinity option for the volume group.
+   - Soft/Hard anti-affinity option for the volume group
+1. Multiple Backup Stores
+1. Replica Scheduling w/ Dynamic Factors
 1. Backing Image Backup & Restore
 
 ## Longhorn v1.7 (Q2 2024)
