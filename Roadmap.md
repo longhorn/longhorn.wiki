@@ -24,18 +24,27 @@
 1. Local Volume Passthrough
 1. S3 gateway - Experimental
 1. SPDK Data Engine - Experimental
+   - Feature parity - phase 1
+   - Live upgrade experiment
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. Multiple Backup Stores
+1. Local Volume Passthrough and Snapshot Disabling
 1. Replica Scheduling w/ Dynamic Factors
 1. Backing Image Backup & Restore
+1. Block Volume Encryption
+1. Ecosystem Support - Talos and OKD
 
 ## Longhorn v1.7 (Q2 2024)
 
 1. S3 gateway GA
 1. SPDK Data Engine - GA
-1. Replica Sharding for SPDK Data Engine (across disks) - Experimental
+1. Sharding - Experimental
+
+## Longhorn v1.8 (Q4 2024)
+
+1. Sharding - GA
 
 # Previous releases
 
