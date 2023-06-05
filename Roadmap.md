@@ -40,6 +40,7 @@
 1. S3 gateway GA
 1. SPDK Data Engine - GA
 1. Sharding - Experimental
+1. Share Manager HA
 
 ## Longhorn v1.8 (Q4 2024)
 
