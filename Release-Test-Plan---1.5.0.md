@@ -25,7 +25,7 @@
 
 ### Distro Matrix Support (e2e Pipelines)
 
-✅❌ - SLE Micro 5.4 (AMD & ARM) - Roger
+✅❌ - SLE Micro 5.3 (AMD & ARM) - Roger
 
 ✅❌ - RHEL 9.1 (ARM & ARM) - Yang
 
