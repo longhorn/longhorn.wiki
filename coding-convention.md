@@ -6,9 +6,9 @@
 - If an error will be returned/bubbled up, no need to log the error but just enrich the error message with error wrapper and return it for upper function to handle and log the error.
 
 ### Wording
-- For log messages, need to try starting with a capitalized Verb word with different tenses (V+ing, V+ed).
+- For log messages, need to try starting with a capitalized Verb word with different tenses `(V+ing, V+ed)`.
     - If there is an error, needs to wrap in the logger instead of string interpolation in the message directly.
-- For errors to return , need to try starting with a lowercase Verb word with different tenses (V+ing, V+ed).
+- For errors to return , need to try starting with a lowercase Verb word with different tenses `(V+ing, V+ed)`.
 
 ### Level convention
 Longhorn by default use `Info` for logging level, since we rely on users' support bundles to help debug the issue. We tend to minimize the number of `Debug` message since they will not be shown in the support bundles by default.
