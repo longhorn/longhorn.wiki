@@ -13,6 +13,6 @@
 ### Level convention
 Longhorn by default use `Info` for logging level, since we rely on users' support bundles to help debug the issue. We tend to minimize the number of `Debug` message since they will not be shown in the support bundles by default.
 
-- Info: Used to track the change of states or the start of operations. These messages can help us to observe behaviors or debug issues.
-- Warn: Used for errors or abnormal behaviors which have been handled and won't effect and break this reconcile loop.
-- Error: Used for errors not being handled and will break this reconcile loop. Should be only used in the top caller function who catches the error.
+- **Info**: Used to track the change of states or the start of operations. These messages can help us to observe behaviors or debug issues.
+- **Warn**: Used for errors or abnormal behaviors which have been handled and won't effect and break this reconcile loop.
+- **Error**: Used for errors not being handled and will break this reconcile loop. Should be only used in the top caller function who catches the error.
