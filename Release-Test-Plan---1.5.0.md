@@ -23,7 +23,7 @@
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 
-## Distro Matrix Support (e2e Pipelines)
+### Distro Matrix Support (e2e Pipelines)
 
 ✅❌ - SLE Micro 5.4 (AMD & ARM) - Roger
 
