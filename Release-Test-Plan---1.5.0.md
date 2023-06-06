@@ -19,13 +19,25 @@
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
 
-✅❌ - Analyze test result of SLE Micro on 1.5.x (AMD) - Roger
+✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 
-✅❌ - Analyze test result of SLE Micro on 1.5.x (ARM) - Roger
+✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
+## Distro Matrix Support (e2e Pipelines)
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
+✅❌ - SLE Micro 5.4 (AMD & ARM) - Roger
+
+✅❌ - RHEL 9.1 (ARM & ARM) - Yang
+
+✅❌ - CentOS 8.5 (ARM & ARM) - Chris
+
+✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
+
+✅❌ - Rocky Linux 9 (ARM & ARM) - Yang
+
+✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
+
+✅❌ - Oracle Linux  (ARM & ARM) - Chris
 
 ## Non-e2e Pipelines
 
