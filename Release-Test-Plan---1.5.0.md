@@ -44,7 +44,8 @@
 
 ✅❌ - Benchmark (compare with 1.4.1) - Yang
 
-✅❌ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4028/)) - Chris
+✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4028/)) - Chris
+> ✅ RC1 
 
 ✅❌ - Vulnerability scanning - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1023/)
