@@ -20,10 +20,10 @@
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
-> [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4026/)
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4026/)
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
-> [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4027/)
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4027/)
 
 ### Distro Matrix Support (e2e Pipelines)
 
@@ -32,7 +32,7 @@
 ✅❌ - RHEL 9.1 (ARM & ARM) - Yang
 
 ✅❌ - CentOS 8.5 (ARM & ARM) - Chris
-> rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4029/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4030/)
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4029/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4030/)
 
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 
@@ -41,7 +41,7 @@
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
 
 ✅❌ - Oracle Linux  (ARM & ARM) - Chris
-> rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
 
 ## Non-e2e Pipelines
 
@@ -50,6 +50,7 @@
 ✅❌ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4028/)) - Chris
 
 ✅❌ - Vulnerability scanning - Chris
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1023/)
 
 ✅❌ - Negative testing
       * Node not ready - Ray
