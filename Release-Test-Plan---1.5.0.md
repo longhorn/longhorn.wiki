@@ -34,6 +34,7 @@
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 
 ✅❌ - Rocky Linux 9 (ARM & ARM) - Eric
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4034/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4035/)
 
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
 
