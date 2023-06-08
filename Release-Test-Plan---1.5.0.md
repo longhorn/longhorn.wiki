@@ -61,6 +61,7 @@
 ### **Environment:**
 
 ✅❌ - [Test Longhorn Deployment on RKE2 with CIS-1.5 profile](https://longhorn.github.io/longhorn-tests/manual/pre-release/environment/rke2-cis-1.5-profile/) - Eric
+> CIS-1.5 is no longer supported in RKE2. As of v1.25, only CIS-1.23 is. Continuing to test with CIS-1.23, then will circle back around.
 
 ### **HA:**
 
