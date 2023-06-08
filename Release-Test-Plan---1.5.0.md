@@ -34,7 +34,8 @@
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 
 ✅❌ - Rocky Linux 9 (ARM & ARM) - Eric
-> v1.5.0-rc1, Rocky 9.0 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4041/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4042/)
+> v1.5.0-rc1, Rocky 9.0 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4041/) 
+> v1.5.0-rc1, Rocky 9.0 - No ARM AMIs available matching our name query. Need to use a different name.
 
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
 
