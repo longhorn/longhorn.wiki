@@ -77,11 +77,11 @@
 
 ✅❌ - [Checksum enabled large volume with multiple rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/stability/checksum-enabled-large-volume/) - James
 
-✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang
+✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - James
 
 ### **Upgrade:**
 
-✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Roger
+✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Jack
 > ✅ RC1
 
 ✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
