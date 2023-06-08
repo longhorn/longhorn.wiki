@@ -32,8 +32,7 @@
 ✅❌ - RHEL 9.1 (ARM & ARM) - Yang
 
 ✅❌ - CentOS 8.5 (ARM & ARM) - Chris
-> rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4029/)
-> rc1 [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4030/)
+> rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4029/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4030/)
 
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 
@@ -42,8 +41,7 @@
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
 
 ✅❌ - Oracle Linux  (ARM & ARM) - Chris
-> rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/)
-> rc2 [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
+> rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
 
 ## Non-e2e Pipelines
 
