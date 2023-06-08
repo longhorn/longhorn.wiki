@@ -48,7 +48,7 @@
 > ✅ RC1 
 
 ✅❌ - Vulnerability scanning - Chris
-> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1023/)
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1023/) 74 failures
 
 ✅❌ - Negative testing
       * Node not ready - Ray
