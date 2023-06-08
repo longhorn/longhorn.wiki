@@ -1,6 +1,6 @@
 > Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.5.0)
 
-> QAs: Chris, Yang, Roger, Khushboo, Ray
+> Contributor is testing: Chris, Yang, Roger, Khushboo, Ray, James, Jack, Eric
 
 # Testing Version: v1.5.0-rc1
 
@@ -33,7 +33,7 @@
 
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 
-✅❌ - Rocky Linux 9 (ARM & ARM) - Yang
+✅❌ - Rocky Linux 9 (ARM & ARM) - Eric
 
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
 
@@ -54,7 +54,7 @@
 
 ### **Environment:**
 
-✅❌ - [Test Longhorn Deployment on RKE2 with CIS-1.5 profile](https://longhorn.github.io/longhorn-tests/manual/pre-release/environment/rke2-cis-1.5-profile/) - Yang
+✅❌ - [Test Longhorn Deployment on RKE2 with CIS-1.5 profile](https://longhorn.github.io/longhorn-tests/manual/pre-release/environment/rke2-cis-1.5-profile/) - Eric
 
 ### **HA:**
 
@@ -84,11 +84,11 @@
 ✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Jack
 > ✅ RC1
 
-✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Eric
 
 ✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
 
-✅❌ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Ray
+✅❌ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Eric
 
 ## Chart Testing
 
