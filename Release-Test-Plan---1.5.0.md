@@ -33,7 +33,11 @@
 ### Distro Matrix Support (e2e Pipelines)
 
 ✅❌ - SLE Micro 5.3 (AMD & ARM) - Roger
-> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/amd64/job/longhorn-tests-sle-micro-amd64/11/)
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/amd64/job/longhorn-tests-sle-micro-amd64/11/): 13 failures.
+>
+> Eleven of them were due to flaky tests that are already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
+> 
+> The remaining issue has been reported in issue [#6076](https://github.com/longhorn/longhorn/issues/6076) and [#6089](https://github.com/longhorn/longhorn/issues/6089).
 
 ✅❌ - RHEL 9.1 (ARM & ARM) - Yang
 
