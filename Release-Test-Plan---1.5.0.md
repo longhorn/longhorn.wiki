@@ -80,8 +80,76 @@
 
 ### **Environment:**
 
-✅❌ - [Test Longhorn Deployment on RKE2 with CIS-1.5 profile](https://longhorn.github.io/longhorn-tests/manual/pre-release/environment/rke2-cis-1.5-profile/) - Eric
-> CIS-1.5 is no longer supported in RKE2 (https://github.com/rancher/rke2/pull/3282). As of v1.25, only CIS-1.23 is. Continuing to test with CIS-1.23, then will circle back around.
+❌ - [Test Longhorn deployment on RKE2 v1.24- with CIS-1.6 profile](https://github.com/ejweber/longhorn-tests/blob/6092-rework-manual-cis-tests/docs/content/manual/pre-release/environment/rke2-cis-1.6-profile.md) - Eric
+> Test fails in the `kubectl` case at step 12. `longhorn-uninstall-rm58r` uses the `global-restricted-psp` which disallows containers that run as root. We clearly intend it to use the `longhorn-uninstall-psp`. This looks very similar to the failure in a PR for the original issue. That PR originally targeted the Helm case and was only merged into v1.1.1 specifically, so this is all a bit confusing. Work around and uninstall by adding the securityContext from that PR to the job in `uninstall.yaml` (forces the uninstall pod to use `longhorn-uninstall-psp` instead.
+
+```
+> kubectl get -n longhorn-system pod
+...
+longhorn-uninstall-rm58r                            0/1     CreateContainerConfigError   0          11s
+
+> kubectl describe -n longhorn-system pod longhorn-uninstall-rm58r
+Name:         longhorn-uninstall-rm58r
+Namespace:    longhorn-system
+Priority:     0
+Node:         eweber-cis-test-rocky-02/142.93.197.135
+Start Time:   Fri, 09 Jun 2023 20:47:01 +0000
+Labels:       controller-uid=bef88e5d-019c-401f-8f9d-44e5aec282cf
+              job-name=longhorn-uninstall
+Annotations:  cni.projectcalico.org/containerID: 90eb1dc91a570495c85223db56a075390a470ca0ca98a109f02783e5b616f7e0
+              cni.projectcalico.org/podIP: 10.42.1.49/32
+              cni.projectcalico.org/podIPs: 10.42.1.49/32
+              kubernetes.io/psp: global-restricted-psp
+Status:       Pending
+IP:           10.42.1.49
+IPs:
+  IP:           10.42.1.49
+Controlled By:  Job/longhorn-uninstall
+Containers:
+  longhorn-uninstall:
+    Container ID:
+    Image:         longhornio/longhorn-manager:v1.5.0-rc1
+    Image ID:
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      longhorn-manager
+      uninstall
+      --force
+    State:          Waiting
+      Reason:       CreateContainerConfigError
+    Ready:          False
+    Restart Count:  0
+    Environment:
+      LONGHORN_NAMESPACE:  longhorn-system
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-k87m8 (ro)
+Conditions:
+  Type              Status
+  Initialized       True
+  Ready             False
+  ContainersReady   False
+  PodScheduled      True
+Volumes:
+  kube-api-access-k87m8:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  27s                default-scheduler  Successfully assigned longhorn-system/longhorn-uninstall-rm58r to eweber-cis-test-rocky-02
+  Normal   Pulled     14s (x4 over 27s)  kubelet            Container image "longhornio/longhorn-manager:v1.5.0-rc1" already present on machine
+  Warning  Failed     14s (x4 over 27s)  kubelet            Error: container has runAsNonRoot and image will run as root (pod: "longhorn-uninstall-rm58r_longhorn-system(3efe856d-cda4-4444-833d-ca68e3ad2d5e)", container: longhorn-uninstall)
+```
+
+✅ - [Test Longhorn deployment on RKE2 v1.25+ with CIS-1.23 profile](https://github.com/ejweber/longhorn-tests/blob/6092-rework-manual-cis-tests/docs/content/manual/pre-release/environment/rke2-cis-1.23-profile.md) - Eric
 
 ### **HA:**
 
