@@ -36,6 +36,7 @@
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4029/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4030/)
 
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
 
 ✅❌ - Rocky Linux 9 (ARM & ARM) - Eric
 > v1.5.0-rc1, Rocky 9.0 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4041/)  
