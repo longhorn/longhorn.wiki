@@ -71,6 +71,9 @@
  - Node not ready - Ray
    - Node reboot
      <br><img src=https://github.com/longhorn/longhorn/assets/17548901/32e326a2-5b1d-4b4e-8527-213466681463 width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/7c5f79d5-58e5-45e9-85d6-a709cdf680f8 width="75%" height="75%"></br>
+   - Node Power Off [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc1/node_power_off)
+     <br><img src=https://github.com/longhorn/longhorn/assets/17548901/9d162c4d-3a61-4173-aa84-80002607e871 width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/d1fbb5ee-c157-4e71-9948-4b51b3b6e511 width="75%" height="75%"></br>
+
 
 ## Manual Testing
 
