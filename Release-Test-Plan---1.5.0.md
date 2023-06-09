@@ -29,6 +29,7 @@
 ### Distro Matrix Support (e2e Pipelines)
 
 ✅❌ - SLE Micro 5.3 (AMD & ARM) - Roger
+> v1.5.0-rc1 [AMD64] https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/amd64/job/longhorn-tests-sle-micro-amd64/11/
 
 ✅❌ - RHEL 9.1 (ARM & ARM) - Yang
 
