@@ -9,12 +9,16 @@
 ❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4008/): 8 failures.
 >
-> [test_inc_restoration_with_multiple_rebuild_and_expansion](https://github.com/longhorn/longhorn/issues/6089)
+> Seven of them were due to flaky tests that are already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
+> 
+> The remaining issue has been reported in issue [#6089](https://github.com/longhorn/longhorn/issues/6089).
 
 ❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4009/): 7 failures.
 >
-> [test_inc_restoration_with_multiple_rebuild_and_expansion](https://github.com/longhorn/longhorn/issues/6089)
+> Five of them were due to flaky tests that are already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1584077645).
+> 
+> The remaining issue has been reported in issue [#6076](https://github.com/longhorn/longhorn/issues/6076) and [#6089](https://github.com/longhorn/longhorn/issues/6089).
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
