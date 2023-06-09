@@ -33,6 +33,7 @@
 1. Replica Scheduling w/ Dynamic Factors
 1. Backing Image Backup & Restore
 1. Block Volume Encryption
+1. Container OS Support
 1. Ecosystem Support - Talos and OKD
 
 ## Longhorn v1.7 (Q2 2024)
