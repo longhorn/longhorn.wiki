@@ -34,7 +34,7 @@
 ✅❌ - RHEL 9.1 (ARM & ARM) - Yang
 
 ✅❌ - CentOS 8.5 (ARM & ARM) - Chris
-> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4029/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4030/)
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4052/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4053/)
 
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 > v1.5.0-rc1 [AMD](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/) , [ARM64]()
