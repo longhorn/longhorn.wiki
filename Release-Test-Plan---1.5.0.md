@@ -183,11 +183,11 @@ Events:
 ✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Jack
 > ✅ RC1
 
-✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Eric
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - James
 
 ✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
 
-✅❌ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Eric
+✅❌ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Jack
 
 ## Chart Testing
 
