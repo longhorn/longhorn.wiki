@@ -58,7 +58,7 @@
 
 ## Non-e2e Pipelines
 
-✅❌ - Benchmark (compare with 1.4.1) - Yang
+✅❌ - Benchmark (compare with 1.4.2) - Yang
 
 ✅ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4028/)) - Chris
 > ✅ RC1 
