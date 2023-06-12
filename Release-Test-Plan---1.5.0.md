@@ -56,8 +56,41 @@
 > - [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4065/)
 >   - under running
 
-✅❌ - Rocky Linux 9 (ARM & ARM) - Eric
-> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)
+✅❌ - Rocky Linux 9 (AMD & ARM) - Eric
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)  
+> Many errors in AMD64  
+> [tests.test_backing_image.test_snapshot_with_backing_image](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_backing_image/test_snapshot_with_backing_image/)  
+> [tests.test_basic.test_restore_basic[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_basic/test_restore_basic_s3_/)  
+> [tests.test_ha.test_rebuild_with_restoration[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_rebuild_with_restoration_s3_/)  
+> [tests.test_ha.test_rebuild_with_restoration[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_rebuild_with_restoration_nfs_/)  
+> [tests.test_ha.test_single_replica_restore_failure[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_single_replica_restore_failure_s3_/)  
+> [tests.test_ha.test_single_replica_restore_failure[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_single_replica_restore_failure_nfs_/)  
+> [tests.test_ha.test_dr_volume_with_restore_command_error[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_s3_/)  
+> [tests.test_ha.test_dr_volume_with_restore_command_error[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_nfs_/)  
+> [tests.test_kubernetes.test_kubernetes_status](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_kubernetes/test_kubernetes_status/)  
+> [tests.test_kubernetes.test_backup_kubernetes_status[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_kubernetes/test_backup_kubernetes_status_s3_/)  
+> [tests.test_kubernetes.test_backup_kubernetes_status[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_kubernetes/test_backup_kubernetes_status_nfs_/)  
+> [tests.test_migration.test_migration_confirm](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_migration/test_migration_confirm/)  
+> [tests.test_recurring_job.test_recurring_jobs_when_volume_detached_unexpectedly[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_recurring_job/test_recurring_jobs_when_volume_detached_unexpectedly_s3_/)  
+> [tests.test_recurring_job.test_recurring_job_restored_from_backup_target[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_recurring_job/test_recurring_job_restored_from_backup_target_nfs_/)  
+> [tests.test_settings.test_setting_concurrent_volume_backup_restore_limit[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_settings/test_setting_concurrent_volume_backup_restore_limit_nfs_/)  
+> [tests.test_ha.test_inc_restoration_with_multiple_rebuild_and_expansion[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_inc_restoration_with_multiple_rebuild_and_expansion_s3_/)  
+> [tests.test_ha.test_inc_restoration_with_multiple_rebuild_and_expansion[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/testReport/junit/tests/test_ha/test_inc_restoration_with_multiple_rebuild_and_expansion_nfs_/)  
+> Many errors in ARM  
+> [tests.test_ha.test_autosalvage_with_data_locality_enabled](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_ha/test_autosalvage_with_data_locality_enabled/)  
+> [tests.test_recurring_job.test_recurring_job[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_recurring_job/test_recurring_job_s3_/)  
+> [tests.test_recurring_job.test_recurring_job[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_recurring_job/test_recurring_job_nfs_/)  
+> [tests.test_recurring_job.test_recurring_jobs_when_volume_detached_unexpectedly[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_recurring_job/test_recurring_jobs_when_volume_detached_unexpectedly_nfs_/)
+> [tests.test_ha.test_rebuild_with_restoration[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_ha/test_rebuild_with_restoration_s3_/)  
+> [tests.test_ha.test_rebuild_with_restoration[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_ha/test_rebuild_with_restoration_nfs_/)  
+> [tests.test_ha.test_single_replica_restore_failure[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_ha/test_single_replica_restore_failure_s3_/)  
+> [tests.test_ha.test_single_replica_restore_failure[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_ha/test_single_replica_restore_failure_nfs_/)  
+> [tests.test_ha.test_dr_volume_with_restore_command_error[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_nfs_/)  
+> [tests.test_kubernetes.test_kubernetes_status](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_kubernetes/test_kubernetes_status/)  
+> [tests.test_kubernetes.test_backup_kubernetes_status[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_kubernetes/test_backup_kubernetes_status_s3_/)  
+> [tests.test_kubernetes.test_backup_kubernetes_status[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_kubernetes/test_backup_kubernetes_status_nfs_/)  
+> [tests.test_recurring_job.test_recurring_job_restored_from_backup_target[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_recurring_job/test_recurring_job_restored_from_backup_target_nfs_/)  
+> Looks like something is going badly with backup/restore functionality in this environment. Retesting to eliminate flakes and investigating.
 
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
 > [All tests are failing with ERROR.](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/) Likely a setup issue. Using RKE2 instead of K3s because we know RKE2 has a fixed SELinux policy. Investigating.
