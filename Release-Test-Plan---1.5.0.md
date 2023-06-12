@@ -60,7 +60,7 @@
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)
 
 ✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
-> Wait on https://github.com/longhorn/longhorn-tests/pull/1405/ to proceed.
+> [All tests are failing with error.](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/) Likely a setup issue. Using RKE2 instead of K3s because we know RKE2 has a fixed SELinux policy. Investigating.
 
 ✅❌ - Oracle Linux  (ARM & ARM) - Chris
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
