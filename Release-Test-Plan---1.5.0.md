@@ -51,6 +51,9 @@
 >     - [tests.test_ha.test_inc_restoration_with_multiple_rebuild_and_expansion[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_ha/test_inc_restoration_with_multiple_rebuild_and_expansion_s3_/)
 >     - [tests.test_ha.test_dr_volume_with_restore_command_error[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_s3_/)
 >     - [tests.test_orphan.test_orphaned_dirs_in_duplicated_disks](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_orphan/test_orphaned_dirs_in_duplicated_disks/)
+>   - After rerunning, all three failed cases can pass successfully 
+>     ![image](https://github.com/longhorn/longhorn/assets/17548901/d7a1d72a-c33f-46db-a64d-96606fc7235f)
+
 > - [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4065/)
 
 ✅❌ - Rocky Linux 9 (ARM & ARM) - Eric
