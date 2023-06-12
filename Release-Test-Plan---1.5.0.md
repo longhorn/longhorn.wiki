@@ -198,7 +198,10 @@ Events:
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - James
 > ✅ RC1 
 
-✅❌ - Entire cluster down - Khushboo
+✅ - Entire cluster down - Khushboo
+> ✅ RC1 - 
+>   1. All the nodes including etcd/control plane were power cycled and brought back after 1 hour - PASSED
+>   2. All the nodes rebooted together - PASSED
 
 ### **Node Down**
 
