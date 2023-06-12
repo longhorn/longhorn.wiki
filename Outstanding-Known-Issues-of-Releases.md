@@ -2,6 +2,10 @@ This page is used for tracking outstanding regression issues found in the offici
 - Those issues of each release will be planned to fix in the upcoming patch release. 
 - The workaround for each issue will be provided in the issue comment if possible.
 
+# [v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0)
+
+TBU
+
 # [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
 
 - [[BUG]  Unable to create support bundle if the previous one stayed in ReadyForDownload phase](https://github.com/longhorn/longhorn/issues/5882)
