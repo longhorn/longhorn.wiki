@@ -167,6 +167,7 @@ Events:
 ### **Node Down**
 
 ✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Jack
+> ✅ RC1 
 
 ✅ - [The node the DR volume attached to is rebooted](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-restart/dr-volume-node-rebooted/) - Roger
 > ✅ RC1
@@ -174,6 +175,7 @@ Events:
 ### **Resiliency:**
 
 ✅ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Jack
+> ✅ RC1
 
 ### **Stability**
 
@@ -195,7 +197,8 @@ Events:
 
 > ✅ RC1 Upgrade from v1.4.2 to v1.5.0-rc1
 
-✅❌ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Jack
+✅ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Jack
+> ✅ RC1 Upgrade from v1.4.2 to v1.5.0-rc1
 
 ## Chart Testing
 
