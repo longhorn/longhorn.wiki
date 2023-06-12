@@ -92,8 +92,8 @@
 > [tests.test_recurring_job.test_recurring_job_restored_from_backup_target[nfs]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/testReport/junit/tests/test_recurring_job/test_recurring_job_restored_from_backup_target_nfs_/)  
 > Looks like something is going badly with backup/restore functionality in this environment. Retesting to eliminate flakes and investigating.
 
-✅❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
-> [All tests are failing with ERROR.](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/) Likely a setup issue. Using RKE2 instead of K3s because we know RKE2 has a fixed SELinux policy. Investigating.
+❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
+> [All tests are failing with ERROR.](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/) Likely caused by https://github.com/longhorn/longhorn/issues/6108.
 
 ✅❌ - Oracle Linux  (ARM & ARM) - Chris
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
