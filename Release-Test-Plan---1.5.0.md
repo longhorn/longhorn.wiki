@@ -25,10 +25,10 @@
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
-> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4050/): 14 failures.
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4050/): 14 failures. Analyzing
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
-> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051//): 13 failures.
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051//): 13 failures. Analyzing
 
 ### Distro Matrix Support (e2e Pipelines)
 
