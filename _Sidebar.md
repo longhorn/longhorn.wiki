@@ -9,4 +9,4 @@
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
 - ### [Contribuitoin Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
 - ### [Coding Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
-- ### [Know Issues of Releases](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
+- ### [Known Issues of Releases](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
