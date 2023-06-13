@@ -100,9 +100,15 @@
 > ~tests.test_kubernetes.test_backup_kubernetes_status[s3]~ - known in Kubernetes v1.27  
 > ~tests.test_kubernetes.test_backup_kubernetes_status[nfs]~ - known in Kubernetes v1.27  
 
+> v1.5.0-rc2, [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4113/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4114/)  
+
 
 ❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
-> [All tests are failing with ERROR.](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/) Likely caused by https://github.com/longhorn/longhorn/issues/6108.
+> v1.5.0-rc1, All tests failed with ERROR.  
+> - Fixes from https://github.com/longhorn/longhorn-tests/pull/1424 will allow testing to proceed with both RKE2 and k3s.  
+> - A fix for https://github.com/longhorn/longhorn/issues/6108 will be required to get backing image tests working with RKE2.  
+
+> v1.5.0-rc2, Testing ongoing outside of Jenkins platform until https://github.com/longhorn/longhorn-tests/pull/1424 merges.
 
 ✅❌ - Oracle Linux  (ARM & ARM) - Chris
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
