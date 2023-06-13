@@ -40,12 +40,13 @@
 
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
 >
-> Below need verify - Ongoing
+> Rerun pass
 >   - test_engine_image_not_fully_deployed_perform_dr_restoring_expanding_volume
 >   - test_migration.test_migration_with_restore_volume
->   - test_settings.test_setting_concurrent_volume_backup_restore_limit
 >   - test_snapshot.test_snapshot_hash_detect_corruption_in_global_enabled_mode
-
+>
+> Analyzing
+>   - test_settings.test_setting_concurrent_volume_backup_restore_limit
 ### Distro Matrix Support (e2e Pipelines)
 
 ✅❌ - SLE Micro 5.3 (AMD & ARM) - Roger
