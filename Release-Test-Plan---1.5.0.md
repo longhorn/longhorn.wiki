@@ -25,10 +25,19 @@
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
-> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4050/): 14 failures. Analyzing
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4050/): 14 failures.
+> Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
+>
+> Below need verify - ongoing
+>   - test_rebuild_with_inc_restoration
+>   - test_engine_image_not_fully_deployed_perform_engine_upgrade
+>   - test_recovery_from_im_deletion
+>   - test_snapshot_hash_detect_corruption_in_global_enabled_mode
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051//): 13 failures. Analyzing
+> Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
+
 
 ### Distro Matrix Support (e2e Pipelines)
 
