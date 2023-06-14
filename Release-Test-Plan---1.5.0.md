@@ -158,7 +158,9 @@ Error: Your query returned no results. Please change your search criteria and tr
 ## Non-e2e Pipelines
 
 ✅ - Benchmark (compare with 1.4.2) - Yang
+
 > ✅ RC1 
+> ✅ RC2 
 
 ✅ - Air-Gap () - Chris
 > ✅ RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4028/)
