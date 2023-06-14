@@ -77,6 +77,16 @@
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4052/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4053/)
 >
 > v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4120/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4121/)
+>
+> No test result
+```
+Error: Your query returned no results. Please change your search criteria and try again.
+
+  with data.aws_ami.aws_ami_centos,
+  on data.tf line 6, in data "aws_ami" "aws_ami_centos":
+   6: data "aws_ami" "aws_ami_centos" {
+
+```
 
 ✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 > v1.5.0-rc1 
@@ -135,7 +145,16 @@
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
 >
 > v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4122/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4128/)
+>
+> pipeline not support arm64
+>
+```
+Error: Your query returned no results. Please change your search criteria and try again.
 
+  with data.aws_ami.aws_ami_oraclelinux,
+  on data.tf line 6, in data "aws_ami" "aws_ami_oraclelinux":
+   6: data "aws_ami" "aws_ami_oraclelinux" {
+```
 ## Non-e2e Pipelines
 
 ✅ - Benchmark (compare with 1.4.2) - Yang
