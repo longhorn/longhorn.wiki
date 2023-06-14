@@ -46,7 +46,7 @@
 > [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4118/)
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
-> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051//): 13 failures.
+> [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051/): 13 failures.
 
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
 >
@@ -58,7 +58,7 @@
 > Analyzing
 >   - test_settings.test_setting_concurrent_volume_backup_restore_limit
 >
-> [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4119/)
+> [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4130/)
 ### Distro Matrix Support (e2e Pipelines)
 
 ✅❌ - SLE Micro 5.3 (AMD & ARM) - Roger
