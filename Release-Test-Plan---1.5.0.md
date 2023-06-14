@@ -78,7 +78,7 @@
 >
 > v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4120/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4121/)
 >
-> No test result
+> No test result on both amd64 arm64 pipeline
 ```
 Error: Your query returned no results. Please change your search criteria and try again.
 
