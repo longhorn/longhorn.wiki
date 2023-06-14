@@ -140,7 +140,7 @@
 ✅ - Air-Gap () - Chris
 > ✅ RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4028/)
 > 
-> RC2 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4124/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4125/)
+> ✅ RC2 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4124/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4125/)
 >
 ✅ - Vulnerability scanning - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1023/) 74 failures
