@@ -83,7 +83,8 @@
 >     - [tests.test_orphan.test_orphaned_dirs_in_duplicated_disks](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_orphan/test_orphaned_dirs_in_duplicated_disks/)
 >   - After rerunning, all three failed cases can pass successfully 
 >     ![image](https://github.com/longhorn/longhorn/assets/17548901/d7a1d72a-c33f-46db-a64d-96606fc7235f)
-> - [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4065/)
+> v1.5.0-rc2
+> - [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4127/)
 >   - under running
 
 ✅❌ - Rocky Linux 9 (AMD & ARM) - Eric
