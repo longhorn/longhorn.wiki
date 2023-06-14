@@ -85,6 +85,8 @@
 >     ![image](https://github.com/longhorn/longhorn/assets/17548901/d7a1d72a-c33f-46db-a64d-96606fc7235f)
 
 > v1.5.0-rc2
+> - [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/)
+>   - under running
 > - [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4127/)
 >   - under running
 
