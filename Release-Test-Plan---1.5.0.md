@@ -302,3 +302,4 @@ Events:
        2. Uninstallation
        3. Upgrade from v1.4.2
 > ✅ RC1
+> ✅ RC2
