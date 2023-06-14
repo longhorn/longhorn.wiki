@@ -260,7 +260,8 @@ Events:
 ### **HA:**
 
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - James
-> ✅ RC1 
+> ✅ RC1
+> ✅ RC2 
 
 ✅ - Entire cluster down - Khushboo
 > ✅ RC1 - 
