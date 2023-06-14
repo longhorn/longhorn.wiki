@@ -2,7 +2,7 @@
 
 > Contributor is testing: Chris, Yang, Roger, Khushboo, Ray, James, Jack, Eric
 
-# Testing Version: v1.5.0-rc1
+# Testing Version: v1.5.0-rc1, v1.5.0-rc2
 
 ## e2e Pipelines
 
@@ -249,6 +249,7 @@ Events:
 
 ✅ - [The node the DR volume attached to is rebooted](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-restart/dr-volume-node-rebooted/) - Roger
 > ✅ RC1
+> ✅ RC2
 
 ### **Resiliency:**
 
