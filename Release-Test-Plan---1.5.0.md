@@ -20,9 +20,13 @@
 > 
 > The remaining issue has been reported in issue [#6076](https://github.com/longhorn/longhorn/issues/6076) and [#6089](https://github.com/longhorn/longhorn/issues/6089).
 
-✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
+✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
-✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+> [v1.5.0-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/10/): 6 failures
+
+✅ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+
+> [v1.5.0-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/13/): 5 failures.
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4050/): 14 failures.
@@ -56,7 +60,10 @@
 > 
 > The remaining issue has been reported in issue [#6076](https://github.com/longhorn/longhorn/issues/6076) and [#6089](https://github.com/longhorn/longhorn/issues/6089).
 
-✅❌ - RHEL 9.1 (ARM & ARM) - Yang
+✅ - RHEL 9.1 (ARM & ARM) - Yang
+
+> v1.5.0-rc1 [amd64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/amd64/job/longhorn-tests-rhel-amd64/60/): 7 failures
+> v1.5.0-rc1 [arm64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/arm64/job/longhorn-tests-rhel-arm64/42/): 5 failures
 
 ✅❌ - CentOS 8.5 (ARM & ARM) - Chris
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4052/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4053/)
