@@ -38,6 +38,8 @@
 >   - test_engine_image_not_fully_deployed_perform_engine_upgrade
 >   - test_recovery_from_im_deletion
 >   - test_snapshot_hash_detect_corruption_in_global_enabled_mode
+>
+> [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4118/)
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051//): 13 failures.
