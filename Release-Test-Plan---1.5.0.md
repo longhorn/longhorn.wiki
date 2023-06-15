@@ -14,15 +14,20 @@
 > The remaining issue has been reported in issue [#6089](https://github.com/longhorn/longhorn/issues/6089).
 > 
 > [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/11): 8 failures.
+> 
+> They are already documented in issue in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
+>
+> The remaining issue has been reported in issue [#6076](https://github.com/longhorn/longhorn/issues/6076), [#6089](https://github.com/longhorn/longhorn/issues/6089), [#6124](https://github.com/longhorn/longhorn/issues/6124),[#6129](https://github.com/longhorn/longhorn/issues/6129), [#6130](https://github.com/longhorn/longhorn/issues/6130)
 
-❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+
+✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4009/): 7 failures.
 >
 > Five of them were due to flaky tests that are already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1584077645).
 > 
 > The remaining issue has been reported in issue [#6076](https://github.com/longhorn/longhorn/issues/6076) and [#6089](https://github.com/longhorn/longhorn/issues/6089).
-> 
-> [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/13/): 
+>
+> [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/15/): 
 
 ✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
@@ -66,7 +71,7 @@
 > [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4144/)
 ### Distro Matrix Support (e2e Pipelines)
 
-✅❌ - SLE Micro 5.3 (AMD & ARM) - Roger
+❌ - SLE Micro 5.3 (AMD & ARM) - Roger
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/amd64/job/longhorn-tests-sle-micro-amd64/11/): 13 failures.
 >
 > Eleven of them were due to flaky tests that are already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
@@ -76,6 +81,8 @@
 > v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/amd64/job/longhorn-tests-sle-micro-amd64/19/): 6 failures.
 > 
 > v1.5.0-rc2 [ARM64](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/arm64/job/longhorn-tests-sle-micro-arm64/17/): 5 failures.
+>
+> They are already documented in issue in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
 
 ✅ - RHEL 9.1 (ARM & ARM) - Yang
 
