@@ -319,6 +319,9 @@ Events:
 > ✅ RC1 
 - Rebuilding needs about 3 minutes and 20 seconds for v1.3.x and 3 minutes for v1.5.0-rc1
 
+> ✅ RC2 
+- Rebuilding needs about 2 minutes for v1.5.0-rc2
+
 ✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - James
 > ✅ RC1
 > ✅ RC2
