@@ -222,7 +222,10 @@ Error: Your query returned no results. Please change your search criteria and tr
 ✅ - Negative testing
  - Node not ready - Ray
    - Node reboot
-     <br><img src=https://github.com/longhorn/longhorn/assets/17548901/32e326a2-5b1d-4b4e-8527-213466681463 width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/7c5f79d5-58e5-45e9-85d6-a709cdf680f8 width="75%" height="75%"></br>
+     - rc1
+       <br><img src=https://github.com/longhorn/longhorn/assets/17548901/32e326a2-5b1d-4b4e-8527-213466681463 width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/7c5f79d5-58e5-45e9-85d6-a709cdf680f8 width="75%" height="75%"></br>
+     - rc2 [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc2/node_reboot)
+       <br><img src=https://github.com/longhorn/longhorn/assets/17548901/b90b7c01-9493-4c29-aa9e-c6aba1e71a66 width="50%" height="50%"></br>
    - Node Power Off [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc1/node_power_off)
      <br><img src=https://github.com/longhorn/longhorn/assets/17548901/9d162c4d-3a61-4173-aa84-80002607e871 width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/d1fbb5ee-c157-4e71-9948-4b51b3b6e511 width="75%" height="75%"></br>
    - Restart Kublet 
@@ -230,6 +233,7 @@ Error: Your query returned no results. Please change your search criteria and tr
       <br><img src=https://github.com/longhorn/longhorn/assets/17548901/f8efde9d-34d8-49be-ac63-ed470fbc02ce width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/f9bc08bb-ce5d-4b6f-95df-95521b9f02f4 width="50%" height="50%"></br>
      - rc2 [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc2/restart_kubelet)
       <br><img src=https://github.com/longhorn/longhorn/assets/17548901/d6949fa9-53b5-4c7b-8a95-dd33a784d935 width="50%" height="50%"></br>
+![image]()
 
 
 ## Manual Testing
