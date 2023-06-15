@@ -44,6 +44,11 @@
 >   - test_snapshot_hash_detect_corruption_in_global_enabled_mode
 >
 > [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4118/)
+> Rerun pass
+>   - tests.test_migration.test_migration_with_unscheduled_replica
+>   - tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_enabled_mode
+>   - tests.test_system_backup_restore.test_system_backup_with_volume_backup_policy_if_not_present
+>   - tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051/): 13 failures.
