@@ -106,6 +106,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 > - [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/)
 >   - under analysis
 >     - [tests.test_ha.test_dr_volume_with_restore_command_error[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_s3_/)
+        ![image](https://github.com/longhorn/longhorn/assets/17548901/56c857e5-ac33-4b28-905d-ad4366698091)
 >     - [tests.test_ha.test_engine_image_not_fully_deployed_perform_auto_upgrade_engine](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_ha/test_engine_image_not_fully_deployed_perform_auto_upgrade_engine/)
 >     - [tests.test_ha.test_autosalvage_with_data_locality_enabled](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_ha/test_autosalvage_with_data_locality_enabled/)
 >     - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_enabled_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_enabled_mode/)
