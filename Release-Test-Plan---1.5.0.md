@@ -366,7 +366,7 @@ Events:
 
 ✅ - [Upgrade Conflict Handling test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-conflict-handling/) - Jack
 > ✅ RC1 Upgrade from v1.4.2 to v1.5.0-rc1
-> ✅ RC1 Upgrade from v1.4.2 to v1.5.0-rc2
+> ✅ RC2 Upgrade from v1.4.2 to v1.5.0-rc2
 
 ## Chart Testing
 
