@@ -230,7 +230,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 ✅ - Vulnerability scanning - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1023/) 74 failures
 >
-> [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/image-security-scan/1032/) Running
+> [v1.5.0-rc2](https://ci.longhorn.io/job/private/job/image-security-scan/1032/) 39 failures
 
 ✅ - Negative testing
  - Node not ready - Ray
