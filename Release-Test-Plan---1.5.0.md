@@ -38,7 +38,7 @@
 
 > [v1.5.0-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/13/): 5 failures.
 
-✅ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
+❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4050/): 14 failures.
 >
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
@@ -59,7 +59,7 @@
 >
 > [v1.5.0-rc2 2ec round](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4167/)
 >
-✅ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
+❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051/): 13 failures.
 
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
