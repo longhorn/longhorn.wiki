@@ -236,7 +236,7 @@ Error: Your query returned no results. Please change your search criteria and tr
    - Node Power Off 
      - rc1 [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc1/node_power_off)
      <br><img src=https://github.com/longhorn/longhorn/assets/17548901/9d162c4d-3a61-4173-aa84-80002607e871 width="50%" height="50%"><img src=https://github.com/longhorn/longhorn/assets/17548901/d1fbb5ee-c157-4e71-9948-4b51b3b6e511 width="75%" height="75%"></br>
-     - rc2 
+     - rc2 [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc2/node_power_off)
        <br><img src=https://github.com/longhorn/longhorn/assets/17548901/d4422588-3eaa-4f45-9a5b-99bb1b5ba2e8 width="50%" height="50%"></br>
    - Restart Kublet 
      - rc1 [report files](https://github.com/weizhe0422/upload/tree/master/longhorn/negative_testing/1.5.0-rc1/restart_kubelet)
