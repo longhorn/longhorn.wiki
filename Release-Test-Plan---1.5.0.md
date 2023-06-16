@@ -102,7 +102,7 @@
 > v1.5.0-rc1 [amd64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/amd64/job/longhorn-tests-rhel-amd64/60/): 7 failures
 > v1.5.0-rc1 [arm64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/arm64/job/longhorn-tests-rhel-arm64/42/): 5 failures
 
-❌ - CentOS 8.5 (ARM & ARM) - Chris
+❌ - CentOS 8.5 (ARM & ARM) - Chris : No suitable ami for testing
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4052/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4053/)
 >
 > v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4120/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4121/)
