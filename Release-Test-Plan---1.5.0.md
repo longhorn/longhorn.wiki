@@ -217,6 +217,10 @@ Error: Your query returned no results. Please change your search criteria and tr
 ```
 > Oracle AMD64 pipeline had hit volume can not attach [issue](https://github.com/longhorn/longhorn/issues/5990), manually applied [workaround](https://github.com/longhorn/longhorn/issues/5990#issuecomment-1582731394) solved this problem and run core test on local environment as below
 ![Screenshot from 2023-06-16 20-24-17](https://github.com/longhorn/longhorn/assets/73337386/d1007762-3df7-41f4-a264-5a637e06b54a)
+>
+> 2 failed case
+>  - test_restore_inc_with_offline_expansion - Rerun pass
+>  - test_single_replica_failed_during_engine_start - Failed, we could verify after issue [5990](https://github.com/longhorn/longhorn/issues/5990) resolved
 
 
 ## Non-e2e Pipelines
