@@ -202,9 +202,9 @@ Error: Your query returned no results. Please change your search criteria and tr
 > v1.5.0-rc2, Testing ongoing outside of Jenkins platform until https://github.com/longhorn/longhorn-tests/pull/1424 merges.
 
 ✅❌ - Oracle Linux  (ARM & ARM) - Chris
-> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/) - 369 failures
 >
-> v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4122/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4128/)
+> v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4122/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4128/) - not support
 >
 > pipeline not support arm64
 >
@@ -215,6 +215,10 @@ Error: Your query returned no results. Please change your search criteria and tr
   on data.tf line 6, in data "aws_ami" "aws_ami_oraclelinux":
    6: data "aws_ami" "aws_ami_oraclelinux" {
 ```
+> Oracle AMD64 pipeline had hit volume can not attach [issue](https://github.com/longhorn/longhorn/issues/5990), manually applied [workaround](https://github.com/longhorn/longhorn/issues/5990#issuecomment-1582731394) solved this problem and run core test on local environment as below
+![Screenshot from 2023-06-16 20-24-17](https://github.com/longhorn/longhorn/assets/73337386/d1007762-3df7-41f4-a264-5a637e06b54a)
+
+
 ## Non-e2e Pipelines
 
 ✅ - Benchmark (compare with 1.4.2) - Yang
