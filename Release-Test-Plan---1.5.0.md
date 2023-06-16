@@ -117,9 +117,9 @@ Error: Your query returned no results. Please change your search criteria and tr
 
 ```
 
-✅❌ - Ubuntu 22.04 (ARM & ARM) - Ray
+✅ - Ubuntu 22.04 (ARM & ARM) - Ray
 > v1.5.0-rc1 
-> - ✅ [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
+> - [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
 >   - 3 failures
 >     - [tests.test_ha.test_inc_restoration_with_multiple_rebuild_and_expansion[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_ha/test_inc_restoration_with_multiple_rebuild_and_expansion_s3_/)
 >     - [tests.test_ha.test_dr_volume_with_restore_command_error[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_s3_/)
