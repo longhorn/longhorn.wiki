@@ -177,11 +177,11 @@ Error: Your query returned no results. Please change your search criteria and tr
 > 10 failures in AMD  
 > tests.test_csi.test_csi_block_volume_online_expansion  
 > tests.test_ha.test_rebuild_with_inc_restoration[s3]  
-> tests.test_ha.test_dr_volume_with_restore_command_error[s3]  
+> tests.test_ha.test_dr_volume_with_restore_command_error[s3] - https://github.com/longhorn/longhorn/issues/6130  
 > tests.test_migration.test_migration_with_rebuilding_replica  
 > tests.test_node.test_node_eviction_multiple_volume  
-> tests.test_recurring_job.test_recurring_jobs_allow_detached_volume[s3]  
-> tests.test_recurring_job.test_recurring_jobs_allow_detached_volume[nfs]  
+> tests.test_recurring_job.test_recurring_jobs_allow_detached_volume[s3] - https://github.com/longhorn/longhorn/issues/6124  
+> tests.test_recurring_job.test_recurring_jobs_allow_detached_volume[nfs] - https://github.com/longhorn/longhorn/issues/6124  
 > **tests.test_recurring_job.test_recurring_job_restored_from_backup_target[nfs]** - has failed every time
 > tests.test_settings.test_setting_concurrent_volume_backup_restore_limit[s3]  
 > tests.test_settings.test_setting_concurrent_volume_backup_restore_limit_should_not_effect_dr_volumes[nfs]  
@@ -189,9 +189,9 @@ Error: Your query returned no results. Please change your search criteria and tr
 > 6 failures in ARM  
 > tests.test_basic.test_backup_status_for_unavailable_replicas[s3]  
 > tests.test_ha.test_dr_volume_with_restore_command_error[nfs]  
-> tests.test_ha.test_engine_image_not_fully_deployed_perform_replica_scheduling  
+> tests.test_ha.test_engine_image_not_fully_deployed_perform_replica_scheduling - https://github.com/longhorn/longhorn/issues/6130    
 > tests.test_infra.test_offline_node  
-> tests.test_ha.test_dr_volume_with_restore_command_error[s3]  
+> tests.test_ha.test_dr_volume_with_restore_command_error[s3] - https://github.com/longhorn/longhorn/issues/6130    
 > tests.test_recurring_job.test_recurring_job_restored_from_backup_target[nfs]  
 
 ❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
