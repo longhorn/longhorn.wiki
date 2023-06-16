@@ -73,7 +73,7 @@
 > 
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
 >
-> Analyzing
+> Rerun Pass
 >   - tests.test_migration.test_migration_with_failed_replica
 >   - tests.test_settings.test_setting_concurrent_volume_backup_restore_limit_should_not_effect_dr_volumes[s3]
 ### Distro Matrix Support (e2e Pipelines)
