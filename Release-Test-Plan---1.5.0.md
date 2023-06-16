@@ -15,7 +15,7 @@
 > 
 > [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/11): 8 failures.
 > 
-> They are already documented in issue in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
+> These failures have already been documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
 
 
 ❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
@@ -27,7 +27,7 @@
 >
 > [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/15/): 7 failures.
 >
-> They are already documented in issue in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
+> These failures have already been documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
 
 
 ✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
@@ -89,7 +89,7 @@
 > 
 > v1.5.0-rc2 [ARM64](https://ci.longhorn.io/job/public/job/master/job/sle-micro/job/arm64/job/longhorn-tests-sle-micro-arm64/17/): 5 failures.
 >
-> They are already documented in issue in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
+> These failures have already been documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
 
 ✅ - RHEL 9.1 (ARM & ARM) - Yang
 
