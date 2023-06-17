@@ -215,9 +215,9 @@ Error: Your query returned no results. Please change your search criteria and tr
 > v1.5.0-rc2, Testing ongoing outside of Jenkins platform until https://github.com/longhorn/longhorn-tests/pull/1424 merges.
 
 ✅ - Oracle Linux  (ARM & ARM) - Chris
-> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/) - 369 failures
+> v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
 >
-> v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4122/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4128/) - not support
+> v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4122/) - 369 failures, [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4128/) - not support
 >
 > pipeline not support arm64
 >
