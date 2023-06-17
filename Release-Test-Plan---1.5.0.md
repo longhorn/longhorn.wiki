@@ -127,9 +127,9 @@ Error: Your query returned no results. Please change your search criteria and tr
 
 ```
 
-✅ - Ubuntu 22.04 (ARM & ARM) - Ray
+❌ - Ubuntu 22.04 (ARM & ARM) - Ray
 > v1.5.0-rc1 
-> - [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
+> - ✅ [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
 >   - 3 failures
 >     - [tests.test_ha.test_inc_restoration_with_multiple_rebuild_and_expansion[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_ha/test_inc_restoration_with_multiple_rebuild_and_expansion_s3_/)
 >     - [tests.test_ha.test_dr_volume_with_restore_command_error[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_s3_/)
@@ -138,7 +138,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 >     ![image](https://github.com/longhorn/longhorn/assets/17548901/d7a1d72a-c33f-46db-a64d-96606fc7235f)
 
 > v1.5.0-rc2
-> - [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/)
+> - ✅ [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/)
 >   - After rerunning, the failed cases can pass successfully
 >     - [tests.test_ha.test_dr_volume_with_restore_command_error[s3]](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_ha/test_dr_volume_with_restore_command_error_s3_/)
         ![image](https://github.com/longhorn/longhorn/assets/17548901/56c857e5-ac33-4b28-905d-ad4366698091)
@@ -152,8 +152,8 @@ Error: Your query returned no results. Please change your search criteria and tr
           ![image](https://github.com/longhorn/longhorn/assets/17548901/c348c876-8e53-4282-9484-7d2ac029372a)
 >     - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_fast_check_mode/)
         ![image](https://github.com/longhorn/longhorn/assets/17548901/9f9a8ce5-f8ce-4207-a93e-16a7e1924a1d)
-> - [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4158/)
->   - under running
+> - ❌ [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4158/)
+>   - 308 failures 
 
 ✅❌ - Rocky Linux 9 (AMD & ARM) - Eric
 > v1.5.0-rc1, round 1, [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)  
