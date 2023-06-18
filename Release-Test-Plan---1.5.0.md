@@ -61,7 +61,7 @@
 >
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
 >
-> Analyzing
+> Rerun pass
 >   - tests.test_ha.test_salvage_auto_crash_all_replicas
 >   - tests.test_migration.test_migration_confirm
 
@@ -82,13 +82,13 @@
 > 
 > Most of them were known issue already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
 >
-> Rerun Pass
+> Rerun pass
 >   - tests.test_migration.test_migration_with_failed_replica
 >   - tests.test_settings.test_setting_concurrent_volume_backup_restore_limit_should_not_effect_dr_volumes[s3]
 >
 > [v1.5.0-rc2 2ec round](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4168/): 7 failures
 >
-> Analyzing
+> Rerun pass
 >   - tests.test_basic.test_engine_image_daemonset_restart
 >   - tests.test_basic.test_backuptarget_available_during_engine_image_not_ready
 
