@@ -152,9 +152,8 @@ Error: Your query returned no results. Please change your search criteria and tr
           ![image](https://github.com/longhorn/longhorn/assets/17548901/c348c876-8e53-4282-9484-7d2ac029372a)
 >     - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_fast_check_mode/)
         ![image](https://github.com/longhorn/longhorn/assets/17548901/9f9a8ce5-f8ce-4207-a93e-16a7e1924a1d)
-> - ❌ [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4158/)
->   - 308 failures
->     - same symptoms: `Volume.longhorn.io "<volume-name>" is invalid: spec.backendStoreDriver: Unsupported value: "longhorn": supported values: "v1", "v2"`
+> - ❌ [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/)
+>   - Re-trigger with `longhornio/longhorn-manager:v1.5.x-head`, will update result later
 
 ✅❌ - Rocky Linux 9 (AMD & ARM) - Eric
 > v1.5.0-rc1, round 1, [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)  
