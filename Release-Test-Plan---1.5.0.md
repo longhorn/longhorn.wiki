@@ -246,6 +246,8 @@ Error: Your query returned no results. Please change your search criteria and tr
 > Below failed case all passed after rerun
 >  - test_restore_inc_with_offline_expansion 
 >  - test_single_replica_failed_during_engine_start
+> 
+> ✅ v1.5.0-rc2 2ec round [AMD64]: Core test all passed
 >
 ## Non-e2e Pipelines
 
