@@ -238,7 +238,8 @@ Error: Your query returned no results. Please change your search criteria and tr
   on data.tf line 6, in data "aws_ami" "aws_ami_oraclelinux":
    6: data "aws_ami" "aws_ami_oraclelinux" {
 ```
-> Oracle AMD64 pipeline had hit volume can not attach [issue](https://github.com/longhorn/longhorn/issues/5990), manually applied [workaround](https://github.com/longhorn/longhorn/issues/5990#issuecomment-1582731394) solved this problem and run core test on local environment as below
+>
+> Oracle AMD64 pipeline had hit volume can not attach [issue](https://github.com/longhorn/longhorn/issues/5990), Logged here for [tracking](https://github.com/longhorn/longhorn/issues/6150) manually applied [workaround](https://github.com/longhorn/longhorn/issues/5990#issuecomment-1582731394) solved this problem and run core test on local environment as below
 ![Screenshot from 2023-06-16 20-24-17](https://github.com/longhorn/longhorn/assets/73337386/d1007762-3df7-41f4-a264-5a637e06b54a)
 >
 > 2 failed case
