@@ -107,12 +107,12 @@
 >
 > These failures have already been documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
 
-✅ - RHEL 9.1 (ARM & ARM) - Yang
+✅ - RHEL 9.1 (AMD & ARM) - Yang
 
 > v1.5.0-rc1 [amd64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/amd64/job/longhorn-tests-rhel-amd64/60/): 7 failures
 > v1.5.0-rc1 [arm64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/arm64/job/longhorn-tests-rhel-arm64/42/): 5 failures
 
-❌ - CentOS 8.5 (ARM & ARM) - Chris : No suitable ami for testing
+❌ - CentOS 8.5 (AMD & ARM) - Chris : No suitable ami for testing
 > **Note:** CentOS is removed from the verified distro list due to https://github.com/longhorn/website/commit/bcbdec90ce9450428891db6660ea38d52f3516b2
 > v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4052/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4053/)
 >
@@ -128,7 +128,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 
 ```
 
-❌ - Ubuntu 22.04 (ARM & ARM) - Ray
+❌ - Ubuntu 22.04 (AMD & ARM) - Ray
 > v1.5.0-rc1 
 > - ✅ [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
 >   - 3 failures
@@ -218,14 +218,14 @@ Error: Your query returned no results. Please change your search criteria and tr
 > tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode - https://github.com/longhorn/longhorn/issues/6129  
 > ~tests.test_infra.test_offline_node~ - known to be flaky  
 
-❌ - RHEL/CentOS/Rocky Linux SELinux enabled (ARM & ARM) - https://github.com/longhorn/longhorn/issues/5627
+❌ - RHEL/CentOS/Rocky Linux SELinux enabled (AMD & ARM) - https://github.com/longhorn/longhorn/issues/5627
 > v1.5.0-rc1, All tests failed with ERROR.  
 > - Fixes from https://github.com/longhorn/longhorn-tests/pull/1424 will allow testing to proceed with both RKE2 and k3s.  
 > - A fix for https://github.com/longhorn/longhorn/issues/6108 will be required to get backing image tests working with RKE2.  
 
 > v1.5.0-rc2, Testing ongoing outside of Jenkins platform until https://github.com/longhorn/longhorn-tests/pull/1424 merges.
 
-✅ - Oracle Linux  (ARM & ARM) - Chris
+✅ - Oracle Linux  (AMD & ARM) - Chris
 > ❌ v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
 >
 > ✅ v1.5.0-rc2 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4122/) - 369 failures, [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4128/) - not support
