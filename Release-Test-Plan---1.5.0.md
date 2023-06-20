@@ -137,7 +137,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 
 ```
 
-❌ - Ubuntu 22.04 (AMD & ARM) - Ray
+✅ - Ubuntu 22.04 (AMD & ARM) - Ray
 > v1.5.0-rc1 
 > - ✅ [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4049/)
 >   - 3 failures
@@ -162,25 +162,20 @@ Error: Your query returned no results. Please change your search criteria and tr
           ![image](https://github.com/longhorn/longhorn/assets/17548901/c348c876-8e53-4282-9484-7d2ac029372a)
 >     - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4129/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_fast_check_mode/)
         ![image](https://github.com/longhorn/longhorn/assets/17548901/9f9a8ce5-f8ce-4207-a93e-16a7e1924a1d)
-> - ❌ [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/)
+> - ✅ [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/)
 >   - Re-trigger with `longhornio/longhorn-manager:v1.5.x-head`
 >     - 9 failures
 >       - [tests.test_backing_image.test_exporting_backing_image_from_volume](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_backing_image/test_exporting_backing_image_from_volume/)
-          ![image](https://github.com/longhorn/longhorn/assets/17548901/c0f6f805-2436-4edc-892f-9f42c04c1d2a)
 >       - [tests.test_basic.test_space_usage_for_rebuilding_only_volume](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_basic/test_space_usage_for_rebuilding_only_volume/)
-          ![image](https://github.com/longhorn/longhorn/assets/17548901/39767a20-8e3f-4ca1-aa2e-8bb443d7fb1b)
 >       - [tests.test_engine_upgrade.test_engine_live_upgrade_while_replica_concurrent_rebuild](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_engine_upgrade/test_engine_live_upgrade_while_replica_concurrent_rebuild/)
-          ![image](https://github.com/longhorn/longhorn/assets/17548901/497f0d67-5ad4-46d5-96e7-62eae563aaba)
 >       - [tests.test_ha.test_ha_recovery_with_expansion](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_ha/test_ha_recovery_with_expansion/)
-          ![image](https://github.com/longhorn/longhorn/assets/17548901/6b73fd81-6d47-4d99-a0af-690d9f5a353f)
 >       - [tests.test_scheduling.test_replica_rebuild_per_volume_limit](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_scheduling/test_replica_rebuild_per_volume_limit/)
-          ![image](https://github.com/longhorn/longhorn/assets/17548901/1455815c-2b18-47b6-b10e-8fe7e2279e4d)
 >       - [tests.test_scheduling.test_data_locality_basic](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_scheduling/test_data_locality_basic/)
-          ![image](https://github.com/longhorn/longhorn/assets/17548901/51c8441b-76c9-473a-94fe-db343bc32f54)
 >       - [tests.test_settings.test_setting_concurrent_rebuild_limit](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_settings/test_setting_concurrent_rebuild_limit/)
 >       - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_enabled_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_enabled_mode/)
 >       - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_fast_check_mode/)
-![image](https://github.com/longhorn/longhorn/assets/17548901/f20053b1-76cb-4a71-8503-7f95bdf39a38)
+>     - After rerunning, the failed cases can pass successfully
+        ![image](https://github.com/longhorn/longhorn/assets/17548901/bb24beb0-ce04-487d-b4f6-4529e82a6566)
 
 ✅❌ - Rocky Linux 9 (AMD & ARM) - Eric
 > v1.5.0-rc1, round 1, [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)  
