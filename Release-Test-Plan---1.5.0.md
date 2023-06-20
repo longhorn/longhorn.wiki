@@ -33,11 +33,13 @@
 ✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
 > [v1.5.0-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/10/): 6 failures
+>
 > [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/12/): 7 failures
 
 ✅ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
 
 > [v1.5.0-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/13/): 5 failures
+>
 > [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/15/): 9 failures
 
 ✅ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
@@ -112,9 +114,11 @@
 ✅ - RHEL 9.1 (AMD & ARM) - Yang
 
 > v1.5.0-rc1 [amd64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/amd64/job/longhorn-tests-rhel-amd64/60/): 7 failures
+>
 > v1.5.0-rc1 [arm64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/arm64/job/longhorn-tests-rhel-arm64/42/): 5 failures
 
 > v1.5.0-rc2 [amd64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/amd64/job/longhorn-tests-rhel-amd64/64/): 7 failures
+>
 > v1.5.0-rc2 [arm64](https://ci.longhorn.io/job/public/job/master/job/rhel/job/arm64/job/longhorn-tests-rhel-arm64/46/): 3 failures
 
 ❌ - CentOS 8.5 (AMD & ARM) - Chris : No suitable ami for testing
