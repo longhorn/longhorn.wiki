@@ -241,10 +241,29 @@ Error: Your query returned no results. Please change your search criteria and tr
 
 ❌ - RHEL/CentOS/Rocky Linux SELinux enabled (AMD & ARM) - https://github.com/longhorn/longhorn/issues/5627
 > v1.5.0-rc1, All tests failed with ERROR.  
+  
 > - Fixes from https://github.com/longhorn/longhorn-tests/pull/1424 will allow testing to proceed with both RKE2 and k3s.  
 > - A fix for https://github.com/longhorn/longhorn/issues/6108 will be required to get backing image tests working with RKE2.  
 
-> v1.5.0-rc2, Testing ongoing outside of Jenkins platform until https://github.com/longhorn/longhorn-tests/pull/1424 merges.
+> v1.5.0-rc2, Tested outside of Jenkins platform while waiting on longhorn-tests PRs.  
+
+> Failed due to flake or known issue:  
+> test_ha.py::test_dr_volume_with_restore_command_error[nfs] - https://github.com/longhorn/longhorn/issues/6130  
+> test_ha.py::test_engine_image_not_fully_deployed_perform_engine_upgrade - known to be flaky, passed on rerun  
+> test_ha.py::test_autosalvage_with_data_locality_enabled - https://github.com/longhorn/longhorn/issues/4814  
+> test_orphan.py::test_orphan_with_same_orphaned_dir_name_in_another_disk - passed on rerun  
+> test_recurring_job.py::test_recurring_jobs_allow_detached_volume[nfs] - https://github.com/longhorn/longhorn/issues/6124  
+> test_recurring_job.py::test_recurring_jobs_when_volume_detached_unexpectedly[s3] - https://github.com/longhorn/longhorn/issues/6124  
+> test_recurring_job.py::test_recurring_jobs_when_volume_detached_unexpectedly[nfs] - https://github.com/longhorn/longhorn/issues/6124  
+> test_settings.py::test_setting_concurrent_volume_backup_restore_limit[nfs] - known to be flaky, passed on rerun  
+> test_settings.py::test_setting_concurrent_volume_backup_restore_limit_should_not_effect_dr_volumes[nfs] - known to be flaky, passed on rerun  
+> test_snapshot.py::test_snapshot_hash_detect_corruption_in_global_enabled_mode - https://github.com/longhorn/longhorn/issues/6129, passed on rerun  
+
+> Failed due to local environment:  
+> test_csi_snapshotter.py::all - did not install snapshot controller  
+> test_infra.py::test_offline_node - did not inject necessary variable  
+
+> test_ha.py::test_recovery_from_im_deletion - NEW ISSUE
 
 ✅ - Oracle Linux  (AMD & ARM) - Chris
 > ❌ v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
