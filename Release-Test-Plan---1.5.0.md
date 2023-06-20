@@ -180,6 +180,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 >       - [tests.test_settings.test_setting_concurrent_rebuild_limit](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_settings/test_setting_concurrent_rebuild_limit/)
 >       - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_enabled_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_enabled_mode/)
 >       - [tests.test_snapshot.test_snapshot_hash_detect_corruption_in_global_fast_check_mode](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_snapshot/test_snapshot_hash_detect_corruption_in_global_fast_check_mode/)
+![image](https://github.com/longhorn/longhorn/assets/17548901/f20053b1-76cb-4a71-8503-7f95bdf39a38)
 
 ✅❌ - Rocky Linux 9 (AMD & ARM) - Eric
 > v1.5.0-rc1, round 1, [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4056/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4057/)  
