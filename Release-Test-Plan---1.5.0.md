@@ -263,7 +263,8 @@ Error: Your query returned no results. Please change your search criteria and tr
 > test_csi_snapshotter.py::all - did not install snapshot controller  
 > test_infra.py::test_offline_node - did not inject necessary variable  
 
-> test_ha.py::test_recovery_from_im_deletion - NEW ISSUE
+> Net new issue. Cannot pass over multiple attempts:  
+> test_ha.py::test_recovery_from_im_deletion - https://github.com/longhorn/longhorn/issues/6171
 
 ✅ - Oracle Linux  (AMD & ARM) - Chris
 > ❌ v1.5.0-rc1 [AMD64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4031/), [ARM64](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4032/)
