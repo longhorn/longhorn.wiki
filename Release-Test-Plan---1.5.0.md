@@ -166,6 +166,7 @@ Error: Your query returned no results. Please change your search criteria and tr
 >   - Re-trigger with `longhornio/longhorn-manager:v1.5.x-head`
 >     - 9 failures
 >       - [tests.test_backing_image.test_exporting_backing_image_from_volume](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_backing_image/test_exporting_backing_image_from_volume/)
+          ![image](https://github.com/longhorn/longhorn/assets/17548901/c0f6f805-2436-4edc-892f-9f42c04c1d2a)
 >       - [tests.test_basic.test_space_usage_for_rebuilding_only_volume](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_basic/test_space_usage_for_rebuilding_only_volume/)
 >       - [tests.test_engine_upgrade.test_engine_live_upgrade_while_replica_concurrent_rebuild](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_engine_upgrade/test_engine_live_upgrade_while_replica_concurrent_rebuild/)
 >       - [tests.test_ha.test_ha_recovery_with_expansion](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4231/testReport/junit/tests/test_ha/test_ha_recovery_with_expansion/)
