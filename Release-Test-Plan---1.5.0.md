@@ -461,7 +461,10 @@ Events:
 ## Rancher Integration
 
 ✅ - [Drain using Rancher UI](https://longhorn.github.io/longhorn-tests/manual/rancher-integration/drain-using-rancher-ui/) - Khushboo
+
 ✅ - [Longhorn in an hardened cluster](https://longhorn.github.io/longhorn-tests/manual/rancher-integration/lh-hardend-rancher/) - Khushboo
+
+✅❌ - [Upgrade Kubernetes using Rancher UI](https://longhorn.github.io/longhorn-tests/manual/rancher-integration/upgrade-using-rancher-ui/) - Khushboo
 
 ## Chart Testing
 
