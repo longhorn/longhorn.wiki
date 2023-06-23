@@ -458,6 +458,11 @@ Events:
 > ✅ RC1 Upgrade from v1.4.2 to v1.5.0-rc1
 > ✅ RC2 Upgrade from v1.4.2 to v1.5.0-rc2
 
+## Rancher Integration
+
+✅ - [Drain using Rancher UI](https://longhorn.github.io/longhorn-tests/manual/rancher-integration/drain-using-rancher-ui/) - Khushboo
+✅ - [Longhorn in an hardened cluster](https://longhorn.github.io/longhorn-tests/manual/rancher-integration/lh-hardend-rancher/) - Khushboo
+
 ## Chart Testing
 
 ✅❌ - v2.7.x Rancher - Khushboo
