@@ -69,9 +69,9 @@
 >   - tests.test_ha.test_salvage_auto_crash_all_replicas
 >   - tests.test_migration.test_migration_confirm
 >
-> [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4339/) - 11 failures
+> ❌ [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4339/) - 11 failures
 >
-> Analyzing
+> Rerun Pass
 >   - test_basic.test_backuptarget_available_during_engine_image_not_ready
 >   - test_basic.test_backup_failed_disable_auto_cleanup[s3]
 >   - test_ha.test_recovery_from_im_deletion
@@ -109,7 +109,14 @@
 >   - tests.test_basic.test_engine_image_daemonset_restart
 >   - tests.test_basic.test_backuptarget_available_during_engine_image_not_ready
 >
-> [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4340/)
+> ❌ [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4340/)
+>
+> Analyzing
+>   - ttest_orphan.test_orphan_with_same_orphaned_dir_name_in_another_disk
+>   - ttest_ha.test_engine_image_not_fully_deployed_perform_dr_restoring_expanding_volume
+>
+> Failure
+>   - test_upgrade.test_upgrade[from_transient]: issue [6200](https://github.com/longhorn/longhorn/issues/6200)
 >
 ### Distro Matrix Support (e2e Pipelines)
 
