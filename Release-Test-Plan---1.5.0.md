@@ -69,8 +69,19 @@
 >   - tests.test_ha.test_salvage_auto_crash_all_replicas
 >   - tests.test_migration.test_migration_confirm
 >
-> [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4339/)
+> [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4339/) - 11 failures
 >
+> Analyzing
+>   - test_basic.test_backuptarget_available_during_engine_image_not_ready
+>   - test_basic.test_backup_failed_disable_auto_cleanup[s3]
+>   - test_ha.test_recovery_from_im_deletion
+>   - test_node.test_replica_scheduler_rebuild_restore_is_too_big[s3]
+>   - test_ha.test_engine_image_not_fully_deployed_perform_dr_restoring_expanding_volume[s3]
+>   - test_migration.test_migration_with_rebuilding_replica
+>
+> Failure
+>   - test_upgrade.test_upgrade[from_transient]: issue [6200](https://github.com/longhorn/longhorn/issues/6200)
+
 ✅ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051/): 13 failures.
 
