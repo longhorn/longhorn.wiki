@@ -68,7 +68,9 @@
 > Rerun pass
 >   - tests.test_ha.test_salvage_auto_crash_all_replicas
 >   - tests.test_migration.test_migration_confirm
-
+>
+> [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4339/)
+>
 ✅ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.2 → 1.4.2 → 1.5.0-rc - Chris
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4051/): 13 failures.
 
@@ -95,7 +97,9 @@
 > Rerun pass
 >   - tests.test_basic.test_engine_image_daemonset_restart
 >   - tests.test_basic.test_backuptarget_available_during_engine_image_not_ready
-
+>
+> [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4340/)
+>
 ### Distro Matrix Support (e2e Pipelines)
 
 ❌ - SLE Micro 5.3 (AMD & ARM) - Roger
