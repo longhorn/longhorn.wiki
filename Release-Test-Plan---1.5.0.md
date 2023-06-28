@@ -115,7 +115,7 @@
 >
 > ❌ [v1.5.0-rc3](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4340/)
 >
-> Analyzing
+> Rerun pass
 >   - test_orphan.test_orphan_with_same_orphaned_dir_name_in_another_disk
 >   - test_ha.test_engine_image_not_fully_deployed_perform_dr_restoring_expanding_volume
 >
