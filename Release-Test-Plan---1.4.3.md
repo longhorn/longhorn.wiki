@@ -1,0 +1,86 @@
+> Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.3)
+
+> QAs: Chris, Yang, Roger, Khushboo
+
+# Testing Version: v1.4.3
+
+## e2e Pipelines
+
+✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Chris
+
+✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Chris
+
+✅❌ - Analyze upgrade test result of SLES on 1.4.x (AMD) - Yang
+
+✅❌ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Yang
+
+✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
+
+✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
+
+## Non-e2e Pipelines
+
+✅❌ - Benchmark (compare with 1.4.1) - Yang
+
+✅❌ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart]
+
+✅❌ - Vulnerability scanning - Yang
+
+## Manual Testing
+
+### **HA:**
+
+✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+
+### **Node not ready:**
+
+✅❌ - Entire cluster down - Khushboo
+
+✅❌ - [Test kubelet restart on a node of the cluster](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/kubelet-restart/kubelet-restart-on-a-node/) - Yang
+
+✅❌ - [Node disconnection test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-disconnection/node-disconnection/) - Roger
+
+✅❌ - [The node the restore volume attached to is down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/restore-volume-node-down/) - Chris
+
+✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Yang
+
+✅❌ - [Physical node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/physical-node-down/) - Roger
+> Need to update test case https://github.com/longhorn/longhorn/issues/5900.
+
+✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
+
+✅❌ - [Physical node reboot](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-restart/physical-node-reboot/) - Yang
+
+### **Resiliency:**
+
+✅❌ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Roger
+
+✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Chris
+
+### **Upgrade:**
+
+✅❌ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Yang
+
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Roger
+
+✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Chris
+
+## Chart Testing
+
+✅❌ - v2.7.x Rancher - Khushboo
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.3.3
+       4. Upgrade from v1.4.1
+
+✅❌ - Longhorn Chart - Roger
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.3.3
+       4. Upgrade from v1.4.1
