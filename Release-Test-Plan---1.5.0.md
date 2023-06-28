@@ -2,11 +2,11 @@
 
 > Contributor is testing: Chris, Yang, Roger, Khushboo, Ray, James, Jack, Eric
 
-# Testing Version: v1.5.0-rc1, v1.5.0-rc2
+# Testing Version: v1.5.0-rc1, v1.5.0-rc2, v1.5.0-rc3
 
 ## e2e Pipelines
 
-❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+✅ - Analyze test result of SLES on 1.5.x (AMD) - Roger
 > [v1.5.0-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4008/): 8 failures.
 >
 > Seven of them were due to flaky tests that are already documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1577914536).
@@ -16,6 +16,10 @@
 > [v1.5.0-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/11): 8 failures.
 > 
 > These failures have already been documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1592458186).
+> 
+> [v1.5.0-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/25/#showFailuresLink): 3 failures.
+> 
+> These failures have already been documented in issue [#5460](https://github.com/longhorn/longhorn/issues/5460#issuecomment-1610413393).
 
 
 ❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
