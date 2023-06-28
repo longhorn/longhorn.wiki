@@ -1,6 +1,6 @@
 > Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.3)
 
-> QAs: Chris, Yang, Roger, Khushboo
+> QAs: Chris, Yang, Roger, Khushboo, Ray
 
 # Testing Version: v1.4.3
 
@@ -14,17 +14,19 @@
 
 ✅❌ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Yang
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
+✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Roger
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Chris
+✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Roger
 
 ## Non-e2e Pipelines
 
 ✅❌ - Benchmark (compare with 1.4.1) - Yang
 
-✅❌ - Air-Gap ([manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/3744/), [helm chart]
+✅❌ - Air-Gap (manifest, helm chart) - Chris
 
 ✅❌ - Vulnerability scanning - Yang
+
+✅❌ - Negative Testing - Roger
 
 ## Manual Testing
 
@@ -36,30 +38,15 @@
 
 ✅❌ - Entire cluster down - Khushboo
 
-✅❌ - [Test kubelet restart on a node of the cluster](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/kubelet-restart/kubelet-restart-on-a-node/) - Yang
+✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 
-✅❌ - [Node disconnection test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-disconnection/node-disconnection/) - Roger
+✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
 
-✅❌ - [The node the restore volume attached to is down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/restore-volume-node-down/) - Chris
-
-✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Yang
-
-✅❌ - [Physical node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/physical-node-down/) - Roger
-> Need to update test case https://github.com/longhorn/longhorn/issues/5900.
-
-✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
-
-✅❌ - [Physical node reboot](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-restart/physical-node-reboot/) - Yang
-
-### **Resiliency:**
-
-✅❌ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Roger
+### **Uninstall:**
 
 ✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Chris
 
 ### **Upgrade:**
-
-✅❌ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Yang
 
 ✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Roger
 
