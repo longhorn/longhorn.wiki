@@ -2,7 +2,7 @@
 
 ## Longhorn v1.5 (Q2 2023)
 
-1. [SPDK Data Engine - Preview](https://github.com/longhorn/longhorn/issues/5751)
+1. [Longhorn Engine v2 base on SPDK - Preview](https://github.com/longhorn/longhorn/issues/5751)
 1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
 1. [Instance Manager Engine/Replica Consolidation](https://github.com/longhorn/longhorn/issues/5208)
 1. [Auto Trim via Recurring Job](https://github.com/longhorn/longhorn/issues/5186)
