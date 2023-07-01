@@ -1,6 +1,6 @@
 > Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.4.3)
 
-> QAs: Chris, Yang, Roger, Khushboo, Ray
+> QAs: Chris, Yang, Roger, Khushboo
 
 # Testing Version: v1.4.3
 
@@ -24,7 +24,7 @@
 
 ✅❌ - Air-Gap (manifest, helm chart) - Chris
 
-✅❌ - Vulnerability scanning - Yang
+✅❌ - Vulnerability scanning - Roger
 
 ✅❌ - Negative Testing - Roger
 
@@ -34,23 +34,27 @@
 
 ✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
 
+✅❌ - Recurring job interruption - Khushboo
+
+✅❌ - [HA Volume Migration](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/ha-volume-migration/) - Yang
+
 ### **Node not ready:**
 
 ✅❌ - Entire cluster down - Khushboo
 
 ✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 
-✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
+✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
 
 ### **Uninstall:**
 
-✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Chris
+✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang
 
 ### **Upgrade:**
 
-✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Roger
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
 
-✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Chris
+✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
 
 ## Chart Testing
 
