@@ -22,9 +22,13 @@
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-arm64/207/): 4 failures
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.2 → 1.4.2-rc - Roger
+✅ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.3 → 1.4.3-rc - Roger
 
-✅❌ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.2 → 1.4.2-rc - Roger
+> [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4401/): 6 failures
+
+✅ - Analyze two stage test result of SLES on 1.4.x (ARM) 1.2.6 → 1.3.3 → 1.4.3-rc - Roger
+
+> [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4402/): 6 failures
 
 ## Non-e2e Pipelines
 
@@ -32,7 +36,9 @@
 
 ✅❌ - Air-Gap (manifest, helm chart) - Chris
 
-✅❌ - Vulnerability scanning - Roger
+✅ - Vulnerability scanning - Roger
+
+> [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1051/): 71 HIGH, 0 CRITICAL
 
 ✅❌ - Negative Testing - Roger
 
@@ -75,11 +81,13 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.1
 
-✅❌ - Longhorn Chart - Roger
+✅ - Longhorn Chart - Roger
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
        1. Fresh installation
        2. Uninstallation
        3. Upgrade from v1.3.3
-       4. Upgrade from v1.4.1
+       4. Upgrade from v1.4.2
+
+> ✅ - RC1
