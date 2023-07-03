@@ -48,7 +48,9 @@
 
 ### **HA:**
 
-✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+
+> v1.4.3-rc1
 
 ✅❌ - Recurring job interruption - Khushboo
 
