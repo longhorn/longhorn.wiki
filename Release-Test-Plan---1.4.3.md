@@ -64,7 +64,9 @@
 
 > v1.4.3-rc1
 
-✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
+✅ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
+
+> v1.4.3-rc1
 
 ### **Uninstall:**
 
