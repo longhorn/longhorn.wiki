@@ -68,7 +68,9 @@
 
 ### **Uninstall:**
 
-✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang
+✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang
+
+> v1.4.3-rc1 ✅
 
 ### **Upgrade:**
 
