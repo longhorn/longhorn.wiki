@@ -54,7 +54,9 @@
 
 ✅❌ - Recurring job interruption - Khushboo
 
-✅❌ - [HA Volume Migration](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/ha-volume-migration/) - Yang
+✅ - [HA Volume Migration](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/ha-volume-migration/) - Yang
+
+> v1.4.3-rc1 ✅
 
 ### **Node not ready:**
 
