@@ -80,7 +80,9 @@
 
 ### **Upgrade:**
 
-✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
+✅ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
+
+> from v1.26.6+k3s1 to v1.27.3+k3s1, from v1.25.10+rke2r1 to v1.26.5+rke2r1
 
 ✅ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
 
