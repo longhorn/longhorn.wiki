@@ -44,7 +44,11 @@
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1051/): 71 HIGH, 0 CRITICAL
 
-✅❌ - Negative Testing - Roger
+✅ - Negative Testing - Roger
+
+> v1.4.3-rc1
+![Screenshot_20230705_231038](https://github.com/longhorn/longhorn/assets/104337648/615aa035-a2e8-4c8d-9e6a-66e46d14add6)
+
 
 ## Manual Testing
 
