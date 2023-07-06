@@ -58,7 +58,8 @@
 
 > v1.4.3-rc1
 
-✅❌ - Recurring job interruption - Khushboo
+✅ - Recurring job interruption - Khushboo
+> Interrupting a recurring backup job with whole cluster down
 
 ✅ - [HA Volume Migration](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/ha-volume-migration/) - Yang
 
@@ -66,7 +67,8 @@
 
 ### **Node not ready:**
 
-✅❌ - Entire cluster down - Khushboo
+✅ - Entire cluster down - Khushboo
+> v1.4.3-rc1
 
 ✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 
