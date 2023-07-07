@@ -5,6 +5,7 @@ This page is used for tracking outstanding regression issues found in the offici
 # [v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0)
 
 - [[BUG] Upgrade to 1.5.0 failed: validator.longhorn.io denied the request if having orphan resources](https://github.com/longhorn/longhorn/issues/6246)
+- [[BUG] Unused webhook and recovery backend deployment left in helm chart](https://github.com/longhorn/longhorn/issues/6252)
 
 # [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
 
