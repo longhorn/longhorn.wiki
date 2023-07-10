@@ -1,22 +1,5 @@
 # Upcoming Releases
 
-## Longhorn v1.5 (Q2 2023)
-
-1. [Longhorn Engine v2 base on SPDK - Preview](https://github.com/longhorn/longhorn/issues/5751)
-1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
-1. [Instance Manager Engine/Replica Consolidation](https://github.com/longhorn/longhorn/issues/5208)
-1. [Auto Trim via Recurring Job](https://github.com/longhorn/longhorn/issues/5186)
-1. [RWX Volume Trim](https://github.com/longhorn/longhorn/issues/5143)
-1. [Azure Blob Storage Backup Store](https://github.com/longhorn/longhorn/issues/1309)
-1. [CIFS Backup Store](https://github.com/longhorn/longhorn/issues/3599)
-1. [Backup Compression Methods](https://github.com/longhorn/longhorn/issues/5189)
-1. [Upgrade Path Enforcement](https://github.com/longhorn/longhorn/issues/5131)
-1. [Backing Image Management via CSI VolumeSnapshot](https://github.com/longhorn/longhorn/issues/5005)
-1. [Kubernetes Upgrade Node Drain Policy](https://github.com/longhorn/longhorn/issues/5549)
-1. [Snapshot Delete/Cleanup Recurring Jobs](https://github.com/longhorn/longhorn/issues/3836)
-
-# Planned Releases
-
 ## Longhorn v1.6 (Q4 2023)
 
 1. Instnace Manager Resource Request Strategy
@@ -36,6 +19,8 @@
 1. Container OS Support
 1. Ecosystem Support - Talos and OKD
 
+# Planned Releases
+
 ## Longhorn v1.7 (Q2 2024)
 
 1. S3 gateway GA
@@ -48,6 +33,21 @@
 1. Sharding - GA
 
 # Previous releases
+
+## Longhorn v1.5 (Q2 2023)
+
+1. [Longhorn Engine v2 base on SPDK - Preview](https://github.com/longhorn/longhorn/issues/5751)
+1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
+1. [Instance Manager Engine/Replica Consolidation](https://github.com/longhorn/longhorn/issues/5208)
+1. [Auto Trim via Recurring Job](https://github.com/longhorn/longhorn/issues/5186)
+1. [RWX Volume Trim](https://github.com/longhorn/longhorn/issues/5143)
+1. [Azure Blob Storage Backup Store](https://github.com/longhorn/longhorn/issues/1309)
+1. [CIFS Backup Store](https://github.com/longhorn/longhorn/issues/3599)
+1. [Backup Compression Methods](https://github.com/longhorn/longhorn/issues/5189)
+1. [Upgrade Path Enforcement](https://github.com/longhorn/longhorn/issues/5131)
+1. [Backing Image Management via CSI VolumeSnapshot](https://github.com/longhorn/longhorn/issues/5005)
+1. [Kubernetes Upgrade Node Drain Policy](https://github.com/longhorn/longhorn/issues/5549)
+1. [Snapshot Delete/Cleanup Recurring Jobs](https://github.com/longhorn/longhorn/issues/3836)
 
 ## Longhorn v1.4
 
