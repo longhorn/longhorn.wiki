@@ -2,7 +2,7 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. Instnace Manager Resource Request Strategy
+1. Instance Manager Resource Request Strategy
 1. Disk-based Replica Auto Rebalancing
 1. Local Volume Passthrough and Snapshot Disabling
 1. Object Storage Volume - Experimental
