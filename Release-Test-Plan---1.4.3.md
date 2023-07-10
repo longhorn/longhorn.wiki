@@ -141,3 +141,5 @@
        4. Upgrade from v1.4.2
 
 > ✅ - RC1
+
+> RC2
