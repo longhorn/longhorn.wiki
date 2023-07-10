@@ -6,6 +6,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 - [[BUG] Upgrade to 1.5.0 failed: validator.longhorn.io denied the request if having orphan resources](https://github.com/longhorn/longhorn/issues/6246)
 - [[BUG] Unused webhook and recovery backend deployment left in helm chart](https://github.com/longhorn/longhorn/issues/6252)
+- [[BUG] Longhorn Manager Pods CrashLoop after upgrade from 1.4.0 to 1.5.0 while backing up volumes](https://github.com/longhorn/longhorn/issues/6264)
 
 # [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
 
