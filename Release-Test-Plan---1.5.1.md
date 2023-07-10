@@ -1,0 +1,55 @@
+> Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.5.1)
+
+> Contributor is testing: Chris, Yang, Roger, Khushboo
+
+# Testing Version: v1.5.1-rc1
+
+## e2e Pipelines
+
+✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+
+✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+
+✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
+
+✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+
+✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.3 → 1.4.2 → 1.5.0-rc - Chris
+
+✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.3 → 1.4.2 → 1.5.0-rc - Chris
+
+## Non-e2e Pipelines
+
+✅❌ - Benchmark (compare with 1.4.2) - Yang
+
+✅❌ - Air-Gap () - Chris
+
+✅❌ - Vulnerability scanning - Chris
+
+## Manual Testing
+
+✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Roger
+
+### **Upgrade:**
+
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
+
+✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
+
+## Chart Testing
+
+✅❌ - v2.7.x Rancher - Khushboo
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.4.2
+
+✅❌ - Longhorn Chart - Roger
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.4.2
