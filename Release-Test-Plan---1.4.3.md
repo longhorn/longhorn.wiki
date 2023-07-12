@@ -60,7 +60,7 @@
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1051/): 71 HIGH, 0 CRITICAL
 
-> v1.4.3-rc2
+> v1.4.3-rc2 
 
 ✅ - Negative Testing - Roger
 
@@ -72,7 +72,7 @@
 
 ### **HA:**
 
-✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger, Nitendra
 
 > v1.4.3-rc1 ✅
 
@@ -100,7 +100,7 @@
 
 ### **Uninstall:**
 
-✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang
+✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Yang, Nitendra
 
 > v1.4.3-rc1 ✅
 
