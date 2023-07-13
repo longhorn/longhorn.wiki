@@ -60,7 +60,7 @@
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1051/): 71 HIGH, 0 CRITICAL
 
-> v1.4.3-rc2 
+> [v1.4.3-rc2](https://ci.longhorn.io/job/private/job/image-security-scan/1064/): 67 HIGH, 0 CRITICAL
 
 ✅ - Negative Testing - Roger
 
