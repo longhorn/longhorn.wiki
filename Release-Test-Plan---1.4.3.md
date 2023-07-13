@@ -104,7 +104,7 @@
 
 > v1.4.3-rc1 ✅
 
-> v1.4.3-rc2
+> v1.4.3-rc2 ✅
 
 ### **Upgrade:**
 
@@ -117,6 +117,8 @@
 ✅ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Yang
 
 > from v1.3.3 to v1.4.3-rc1, from v1.4.2 to v1.4.3-rc1 ✅
+
+> from v1.3.3 to v1.4.3-rc2, from v1.4.2 to v1.4.3-rc2 ✅
 
 > v1.4.3-rc2 (Check volume restore after upgrade)
 
