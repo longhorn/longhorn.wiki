@@ -48,7 +48,7 @@
 
 > v1.4.3-rc1 ✅
 
-> v1.4.3-rc2
+> v1.4.3-rc2 ✅
 
 ✅ - Air-Gap (manifest, helm chart) - Chris
 
