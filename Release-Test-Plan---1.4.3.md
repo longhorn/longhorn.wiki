@@ -54,7 +54,7 @@
 
 > v1.4.3-rc1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4410/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4411/)
 
-> v1.4.3-rc2
+> v1.4.3-rc2 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4562/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4563/)
 
 ✅ - Vulnerability scanning - Roger
 
