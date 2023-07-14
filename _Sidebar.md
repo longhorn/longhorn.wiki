@@ -7,7 +7,7 @@
 - ### [Release Strategy](https://github.com/longhorn/longhorn/wiki/Release-Strategy)
 - ### [Branch Strategy](https://github.com/longhorn/longhorn/wiki/Branch-Strategy)
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
-- ### [Contribuitoin Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
+- ### [Contribution Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
 - ### [Coding Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
 - ### [Known Issues of Releases](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
