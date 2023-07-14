@@ -76,7 +76,7 @@
 
 > v1.4.3-rc1 ✅
 
-> v1.4.3-rc2
+> v1.4.3-rc2 ✅
 
 ✅ - Recurring job interruption - Khushboo
 > Interrupting a recurring backup job with whole cluster down
@@ -104,7 +104,7 @@
 
 > v1.4.3-rc1 ✅
 
-> v1.4.3-rc2 ✅
+> v1.4.3-rc2
 
 ### **Upgrade:**
 
