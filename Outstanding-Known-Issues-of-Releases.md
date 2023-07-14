@@ -8,6 +8,7 @@ This page is used for tracking outstanding regression issues found in the offici
 - [[BUG] Unused webhook and recovery backend deployment left in helm chart](https://github.com/longhorn/longhorn/issues/6252)
 - [[BUG] Longhorn Manager Pods CrashLoop after upgrade from 1.4.0 to 1.5.0 while backing up volumes](https://github.com/longhorn/longhorn/issues/6264)
 - [[BUG] 1.5.0: AttachVolume.Attach failed for volume, the volume is currently attached to different node](https://github.com/longhorn/longhorn/issues/6287)
+- [[BUG][1.5.0][Maybe] Longhorn Manager High Memory Consumption](https://github.com/longhorn/longhorn/issues/6315) 
 
 # [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
 
