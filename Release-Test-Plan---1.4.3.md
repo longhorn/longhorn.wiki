@@ -40,7 +40,7 @@
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4402/): 6 failures
 
-> [v1.4.3-rc2](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-arm64/229/): in progress
+> [v1.4.3-rc2](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-arm64/229/): 2 failures
 
 ## Non-e2e Pipelines
 
