@@ -22,13 +22,13 @@
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/215/): 4 failures
 
-> v1.4.3-rc2
+> [v1.4.3-rc2](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/232/): 2 failures
 
 ✅ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Yang
 
 > [v1.4.3-rc1](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-arm64/207/): 4 failures
 
-> v1.4.3-rc2
+> [v1.4.3-rc2](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-arm64/224/): 3 failures
 
 ✅ - Analyze two stage test result of SLES on 1.4.x (AMD) 1.2.6 → 1.3.3 → 1.4.3-rc - Roger
 
