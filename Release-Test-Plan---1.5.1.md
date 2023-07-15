@@ -22,7 +22,7 @@
 
 ✅❌ - Benchmark (compare with 1.4.2) - Yang
 
-✅❌ - Air-Gap () - Chris
+✅❌ - Air-Gap - Chris
 
 ✅❌ - Vulnerability scanning - Chris
 
