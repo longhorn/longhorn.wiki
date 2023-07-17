@@ -28,6 +28,8 @@
 
 ✅❌ - Air-Gap - Chris
 
+> rc1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4605/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4606/)
+
 ✅❌ - Vulnerability scanning - Chris
 
 ## Manual Testing
