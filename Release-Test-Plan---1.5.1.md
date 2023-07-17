@@ -32,6 +32,8 @@
 
 ✅❌ - Vulnerability scanning - Chris
 
+> [rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1071/)
+
 ## Manual Testing
 
 ✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Roger
