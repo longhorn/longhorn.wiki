@@ -36,7 +36,9 @@
 
 ## Manual Testing
 
-✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Roger
+✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Roger
+
+> ✅ RC1
 
 ### **Upgrade:**
 
@@ -56,10 +58,11 @@
        2. Uninstallation
        3. Upgrade from v1.4.2
 
-✅❌ - Longhorn Chart - Roger
+✅ - Longhorn Chart - Roger
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.4.2
+       3. Upgrade from v1.4.3
+> ✅ RC1
