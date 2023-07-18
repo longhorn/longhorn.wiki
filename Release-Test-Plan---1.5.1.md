@@ -32,7 +32,9 @@
 
 ## Non-e2e Pipelines
 
-✅❌ - Benchmark (compare with 1.4.2) - Yang
+✅ - Benchmark (compare with 1.4.2) - Yang
+
+> v1.5.1-rc1 ✅
 
 ✅ - Air-Gap - Chris
 
