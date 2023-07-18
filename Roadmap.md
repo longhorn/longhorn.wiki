@@ -2,17 +2,17 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. Instance Manager Resource Request Strategy
-1. Disk-based Replica Auto Rebalancing
 1. Object Storage Volume - Experimental
 1. SPDK Data Engine - Experimental
-   - Feature parity
-   - Live upgrade
+   - Feature Parity
+   - Live Upgrade
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
+1. Instance Manager Resource Request Strategy
+1. Disk-based Replica Auto Rebalancing
 1. Multiple Backup Stores
-1. Replica Scheduling w/ Multiple Factors
+1. Replica Scheduling with Multiple Factors
 1. Block Volume Encryption
 1. Container-Optimized OS Support
 1. Ecosystem Support - Talos and OKD
@@ -27,6 +27,7 @@
 1. Share Manager HA
 1. Backing Image Backup & Restore
 1. Local Volume Passthrough and Snapshot Disabling
+1. RWX Share Manager HA
 
 ## Longhorn v1.8 (Q4 2024)
 
