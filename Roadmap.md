@@ -13,10 +13,9 @@
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. Multiple Backup Stores
-1. Replica Scheduling w/ Dynamic Factors
-1. Backing Image Backup & Restore
+1. Replica Scheduling w/ Multiple Factors
 1. Block Volume Encryption
-1. Container OS Support
+1. Container-Optimized OS Support
 1. Ecosystem Support - Talos and OKD
 
 # Planned Releases
@@ -27,6 +26,7 @@
 1. SPDK Data Engine - GA
 1. Sharding - Experimental
 1. Share Manager HA
+1. Backing Image Backup & Restore
 
 ## Longhorn v1.8 (Q4 2024)
 
