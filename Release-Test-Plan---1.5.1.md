@@ -26,13 +26,13 @@
 
 ✅❌ - Benchmark (compare with 1.4.2) - Yang
 
-✅❌ - Air-Gap - Chris
+✅ - Air-Gap - Chris
 
-> rc1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4605/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4606/)
+> rc1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4605/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4606/) ✅
 
-✅❌ - Vulnerability scanning - Chris
+✅ - Vulnerability scanning - Chris
 
-> [rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1071/)
+> [rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1071/)- 37 failures ✅
 
 ## Manual Testing
 
