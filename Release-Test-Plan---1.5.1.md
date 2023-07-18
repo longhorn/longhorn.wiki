@@ -6,11 +6,11 @@
 
 ## e2e Pipelines
 
-✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+✅ - Analyze test result of SLES on 1.5.x (AMD) - Roger
 
 > [v1.5.1-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/63/): 4 failures.
 
-✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+✅ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 
 > [v1.5.1-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/56/): 3 failures.
 
