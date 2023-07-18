@@ -16,7 +16,7 @@
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
 
-> [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4603/)
+> [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4612/)
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
 
