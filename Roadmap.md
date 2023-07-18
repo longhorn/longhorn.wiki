@@ -2,10 +2,10 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. Object Storage Volume - Experimental
 1. SPDK Data Engine - Experimental
    - Feature Parity
    - Live Upgrade
+1. Object Storage Volume - Experimental
 1. Volume Group
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
