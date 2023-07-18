@@ -16,7 +16,11 @@
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
+> [v1.5.1-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/53/): 2 failures
+
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+
+> [v1.5.1-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/58/): 3 failures
 
 ✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
 
