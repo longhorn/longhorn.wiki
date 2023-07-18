@@ -4,7 +4,6 @@
 
 1. Instance Manager Resource Request Strategy
 1. Disk-based Replica Auto Rebalancing
-1. Local Volume Passthrough and Snapshot Disabling
 1. Object Storage Volume - Experimental
 1. SPDK Data Engine - Experimental
    - Feature parity
@@ -27,6 +26,7 @@
 1. Sharding - Experimental
 1. Share Manager HA
 1. Backing Image Backup & Restore
+1. Local Volume Passthrough and Snapshot Disabling
 
 ## Longhorn v1.8 (Q4 2024)
 
