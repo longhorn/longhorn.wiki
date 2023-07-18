@@ -15,7 +15,7 @@
 1. Replica Scheduling with Multiple Factors
 1. Block Volume Encryption
 1. Container-Optimized OS Support
-1. Ecosystem Support - Talos and OKD
+1. Talos and OKD Support
 
 # Planned Releases
 
