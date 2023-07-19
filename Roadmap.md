@@ -3,7 +3,7 @@
 ## Longhorn v1.6 (Q4 2023)
 
 1. [SPDK Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/6229)
-   - Feature Parity
+   - Feature Parity (snapshot/revert, backup/restore, backing image, DR, clone
    - Live Upgrade
 1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
