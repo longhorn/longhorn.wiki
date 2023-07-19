@@ -27,7 +27,8 @@
 1. SPDK Data Engine - GA
 1. Sharding - Experimental
 1. Share Manager HA
-1. Local Volume Passthrough and Snapshot Disabling
+1. Local Volume Passthrough
+1. [Local Volume with Snapshot Disabling)(https://github.com/longhorn/longhorn/issues/6353)
 1. RWX Share Manager HA
 
 ## Longhorn v1.8 (Q4 2024)
