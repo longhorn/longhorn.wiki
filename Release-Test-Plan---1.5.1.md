@@ -34,7 +34,7 @@
 
 >> [test_settings.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4627/) rerun : 0 failure
 
->> test_inc_restoration_with_multiple_rebuild_and_expansion flaky, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
+>> test_inc_restoration_with_multiple_rebuild_and_expansion known issue, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
 
 ✅ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
 
@@ -44,7 +44,7 @@
 
 >> [test_csi_snapshotter.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4625/) rerun : 0 failure
 
->> test_inc_restoration_with_multiple_rebuild_and_expansion flaky, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
+>> test_inc_restoration_with_multiple_rebuild_and_expansion known issue, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
 
 ## Non-e2e Pipelines
 
