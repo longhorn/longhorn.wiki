@@ -2,12 +2,16 @@ This page is used for tracking outstanding regression issues found in the offici
 - Those issues of each release will be planned to fix in the upcoming patch release. 
 - The workaround for each issue will be provided in the issue comment if possible.
 
+# [v1.5.1](https://github.com/longhorn/longhorn/releases/tag/v1.5.1)
+
+TBU
+
 # [v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0)
 
 - [[BUG] Upgrade to 1.5.0 failed: validator.longhorn.io denied the request if having orphan resources](https://github.com/longhorn/longhorn/issues/6246)
 - [[BUG] Unused webhook and recovery backend deployment left in helm chart](https://github.com/longhorn/longhorn/issues/6252)
 - [[BUG] Longhorn Manager Pods CrashLoop after upgrade from 1.4.0 to 1.5.0 while backing up volumes](https://github.com/longhorn/longhorn/issues/6264)
-- [[BUG] 1.5.0: AttachVolume.Attach failed for volume, the volume is currently attached to different node](https://github.com/longhorn/longhorn/issues/6287)
+- [[BUG] 1.5.0: AttachVolume.Attach failed for volume, the volume is currently attached to a different node](https://github.com/longhorn/longhorn/issues/6287)
 
 # [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
 
