@@ -80,7 +80,7 @@
 
 ## Chart Testing
 
-✅❌ - v2.7.x Rancher - Khushboo
+✅❌ - v2.7.x Rancher - Roger, Khushboo
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
        Test steps:
