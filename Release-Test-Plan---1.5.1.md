@@ -22,9 +22,15 @@
 
 > [v1.5.1-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/58/): 3 failures
 
-✅❌ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
+✅ - Analyze two stage test result of SLES on 1.5.x (AMD) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
 
 > [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4612/)
+
+>> [test_csi_snapshotter.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4626/) rerun : 0 failures
+
+>> [test_settings.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4627/) rerun
+
+>> test_inc_restoration_with_multiple_rebuild_and_expansion flaky, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
 
 ✅ - Analyze two stage test result of SLES on 1.5.x (ARM) 1.3.3 → 1.4.3 → 1.5.0-rc - Chris
 
