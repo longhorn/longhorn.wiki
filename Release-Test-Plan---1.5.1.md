@@ -30,9 +30,9 @@
 
 > [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4612/)
 
->> [test_csi_snapshotter.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4626/) rerun : 0 failures
+>> [test_csi_snapshotter.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4626/) rerun : 0 failure
 
->> [test_settings.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4627/) rerun
+>> [test_settings.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4627/) rerun : 0 failure
 
 >> test_inc_restoration_with_multiple_rebuild_and_expansion flaky, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
 
@@ -40,9 +40,9 @@
 
 > [rc1](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4604/)
 
->> [test_basic.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4621/) rerun : 0 failures
+>> [test_basic.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4621/) rerun : 0 failure
 
->> [test_csi_snapshotter.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4625/) rerun : 0 failures
+>> [test_csi_snapshotter.py](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/4625/) rerun : 0 failure
 
 >> test_inc_restoration_with_multiple_rebuild_and_expansion flaky, #[5496](https://github.com/longhorn/longhorn/issues/5496) 
 
