@@ -13,6 +13,11 @@ TBU
 - [[BUG] Longhorn Manager Pods CrashLoop after upgrade from 1.4.0 to 1.5.0 while backing up volumes](https://github.com/longhorn/longhorn/issues/6264)
 - [[BUG] 1.5.0: AttachVolume.Attach failed for volume, the volume is currently attached to a different node](https://github.com/longhorn/longhorn/issues/6287)
 
+
+# [v1.4.3](https://github.com/longhorn/longhorn/releases/tag/v1.4.3)
+
+TBU
+
 # [v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2)
 
 - [[BUG]  Unable to create support bundle if the previous one stayed in ReadyForDownload phase](https://github.com/longhorn/longhorn/issues/5882)
