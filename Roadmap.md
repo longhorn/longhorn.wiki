@@ -16,6 +16,7 @@
 1. Block Volume Encryption
 1. Container-Optimized OS Support
 1. Talos and OKD Support
+1. Backing Image Backup & Restore
 
 # Planned Releases
 
@@ -25,7 +26,6 @@
 1. SPDK Data Engine - GA
 1. Sharding - Experimental
 1. Share Manager HA
-1. Backing Image Backup & Restore
 1. Local Volume Passthrough and Snapshot Disabling
 1. RWX Share Manager HA
 
