@@ -9,7 +9,7 @@
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
-1. Instance Manager Resource Request Strategy
+1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
