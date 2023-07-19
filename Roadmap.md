@@ -17,7 +17,7 @@
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
-1. Backing Image Backup & Restore
+1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
 
 # Planned Releases
 
