@@ -2,20 +2,21 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. SPDK Data Engine - Experimental
+1. [SPDK Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/6229)
    - Feature Parity
    - Live Upgrade
-1. Object Storage Volume - Experimental
-1. Volume Group
+1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. Instance Manager Resource Request Strategy
-1. Disk-based Replica Auto Rebalancing
-1. Multiple Backup Stores
-1. Replica Scheduling with Multiple Factors
-1. Block Volume Encryption
-1. Container-Optimized OS Support
-1. Talos and OKD Support
+1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
+1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
+1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
+1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
+1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
+1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. Backing Image Backup & Restore
 
 # Planned Releases
