@@ -4,7 +4,7 @@
 
 1. [SPDK Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/6229)
    - Feature Parity (snapshot/revert, backup/restore, backing image, DR, clone, (trim, expend, encryption))
-   - Live Upgrade
+   - Live Upgrade, Volume Migration
 1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
