@@ -86,8 +86,10 @@
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.4.3
-> ✅ v2.7.x Rancher + v1.5.1
+       3. Upgrade from v1.4.2
+       4. Upgrade from v1.4.3
+
+> ✅ v2.7.5 Rancher + v1.5.1
 
 ✅ - Longhorn Chart - Roger
 
