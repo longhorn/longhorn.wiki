@@ -126,14 +126,15 @@
 
 ## Chart Testing
 
-✅❌ - v2.7.x Rancher - Khushboo
+✅ - v2.7.x Rancher - Khushboo, Roger
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
        Test steps:
        1. Fresh installation
        2. Uninstallation
        3. Upgrade from v1.3.3
-       4. Upgrade from v1.4.1
+       4. Upgrade from v1.4.2
+> v2.7.5 Rancher + v1.4.3
 
 ✅ - Longhorn Chart - Roger
 
