@@ -11,3 +11,4 @@
 - ### [Coding Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
 - ### [Known Issues of Releases](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
+- ### [CVE Resolution](https://github.com/longhorn/longhorn/wiki/CVE-Security-Vulnerability-Resolution)
