@@ -1,21 +1,24 @@
 # Latest Release
-* [Longhorn v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0): 07/06/2023
-* [Longhorn v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2): 05/12/2023
+* [Longhorn v1.5.1](https://github.com/longhorn/longhorn/releases/tag/v1.5.1): 07/19/2023
+* [Longhorn v1.4.3](https://github.com/longhorn/longhorn/releases/tag/v1.4.3): 07/14/2023
 * [Longhorn v1.3.3](https://github.com/longhorn/longhorn/releases/tag/v1.3.3): 04/19/2023
 * [Longhorn v1.2.6](https://github.com/longhorn/longhorn/releases/tag/v1.2.6): 11/03/2022
 
 # Latest Stable Release
-* [Longhorn v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2): 05/12/2023
+* [Longhorn v1.4.3](https://github.com/longhorn/longhorn/releases/tag/v1.4.3): 07/14/2023
 * [Longhorn v1.3.3](https://github.com/longhorn/longhorn/releases/tag/v1.3.3): 04/19/2023
 * [Longhorn v1.2.6](https://github.com/longhorn/longhorn/releases/tag/v1.2.6): 11/03/2022
 
 # Upcoming Releases
 * [Longhorn v1.7.0](https://github.com/longhorn/longhorn/milestone/43)
 * [Longhorn v1.6.0](https://github.com/longhorn/longhorn/milestone/38)
-* [Longhorn v1.5.1](https://github.com/longhorn/longhorn/milestone/47)
-* [Longhorn v1.4.3](https://github.com/longhorn/longhorn/milestone/46)
+* [Longhorn v1.5.2](https://github.com/longhorn/longhorn/milestone/49)
+* [Longhorn v1.4.4](https://github.com/longhorn/longhorn/milestone/48)
 
 # Past Releases
+* [Longhorn v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0): 07/06/2023
+
+* [Longhorn v1.4.2](https://github.com/longhorn/longhorn/releases/tag/v1.4.2): 05/12/2023
 * [Longhorn v1.4.1](https://github.com/longhorn/longhorn/releases/tag/v1.4.1): 03/13/2023
 * [Longhorn v1.4.0](https://github.com/longhorn/longhorn/releases/tag/v1.4.0): 12/29/2022
 
