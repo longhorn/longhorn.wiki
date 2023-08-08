@@ -4,6 +4,11 @@ Longhorn issues will be tracked in GitHub milestones and their status will be ma
 
 > If don't have permission to access the Longhorn Zenhub board, check with the PJM (Rebbeca)
 
+###  New
+
+- For any issue that has been created, it will be in the new state. The PM or Maintainers will review it and move it to the planning milestone for the following plan. 
+- If it's a bug, it may be moved to the upcoming milestone, depending on its severity and impact.
+
 ###  Backlog (PM or Maintainer)
 
 > Maintainers can assign issues to a milestone. RDs can also raise issues as a high priority, so the PM or Maintainer can help with setting the milestone.
