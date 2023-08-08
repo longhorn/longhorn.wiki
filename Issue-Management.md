@@ -40,7 +40,7 @@ Longhorn issues will be tracked in GitHub milestones and their status will be ma
 
 ## Close (QA)
 
-- After the test passes, the issue should be closed. If the issue doesn't require any QA e2e testing, the PM can close it directly with a reason.
+- After the test passes, the issue should be closed with a verification comment. If the issue doesn't require any QA e2e testing, the PM can close it directly with a reason.
 
 # QA or DevOps Issue Management
 
