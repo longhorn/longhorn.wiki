@@ -1,4 +1,4 @@
-## Longhorn Internal Docs
+## Longhorn Wiki
 
 - ### [Roadmap](https://github.com/longhorn/longhorn/wiki/Roadmap)
 - ### [Deprecation Policy](https://github.com/longhorn/longhorn/wiki/Deprecation-Policy)
@@ -13,3 +13,4 @@
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
 - ### [CVE Resolution](https://github.com/longhorn/longhorn/wiki/CVE-Security-Vulnerability-Resolution)
 - ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
+- ### [Community Issue Coordiantion](https://github.com/longhorn/longhorn/wiki/Community-Issue-Coordination)
