@@ -12,17 +12,19 @@ All members should be familiar with all components and features. However, for ea
 # Features
 
 * Install, Upgrade - *
-* CSI, Volume Operations, Volume Lifecycle - Phan, Eric, *
+* CSI, Volume Operations, Volume Lifecycle - Phan, Eric, Derek, Shuo, *
 * Backing Image - Jack, Shuo
 * Backup & Restore - *
 * System Backup & Restore - Chinya
 * Storage Network - Chinya
 * Platform Agnostic (public cloud, talos, etc) - Chinya
-* Chart - James, Jack
-* Metrics - Phan, Chinya
+* Chart - James Lu, Jack
+* Monitoring - Phan, Chinya
+* Replica scheduler - Chinya, Eric, Phan, *
 
 # Misc
 
+* Community contribution - James Lu
 * Performance - Derek, Shuo, Phan
 * QA - Yang, Roger, Chris, Khushboo
 * Dev Ops - Yang
