@@ -1,0 +1,32 @@
+All members should be familiar with all components and features. However, for each component and feature, we still have experts who are more familiar with it.
+
+# Components
+
+* Longhorn Manager - *
+* Longhorn Instance Manager - *
+* Longhorn Engine - *
+* Longhorn SPDK Engine - Derek, Shuo
+* Backing Image Manager - Jack, Shuo
+* Share Manager - James Munson, Derek
+
+# Features
+
+* Install, Upgrade - *
+* CSI, Volume Operations, Volume Lifecycle - Phan, Eric, *
+* Backing Image - Jack, Shuo
+* Backup & Restore - *
+* System Backup & Restore - Chinya
+* Storage Network - Chinya
+* Platform Agnostic (public cloud, talos, etc) - Chinya
+* Chart - James, Jack
+* Metrics - Phan, Chinya
+
+# Misc
+
+* Performance - Derek, Shuo, Phan
+* QA - Yang, Roger, Chris, Khushboo
+* Dev Ops - Yang
+
+
+
+
