@@ -5,7 +5,7 @@ We have a fundamental priority for different roles in the team. Basically, besid
 - Create issues for improvement (add to `planning` milestone on your own. Raise to the manager if you think that needs to prioritize first)
 - Raise blocking issues in the team meeting or team channel for discussion
 - Fix or improve doc anytime
-- Help with questions on GitHub or Slack channels with the best efforts
+- Help with questions on GitHub or Slack channels with the best efforts.
 
 ## RD Priority
 
@@ -17,8 +17,8 @@ We have a fundamental priority for different roles in the team. Basically, besid
 
 - Ready for testing items
   - How to verify them is not just based on the test cases provided by RD, but also needs to think from a negative testing perspective. 
-- Automate test cases
 - Review, update or add test cases when verifying ready-for-test issues
+- Automate test cases
 
 ## Community Coordinator Priority
 
