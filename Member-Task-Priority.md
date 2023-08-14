@@ -10,6 +10,7 @@ We have a fundamental priority for different roles in the team. Basically, besid
 ## RD Priority
 
 - Items in the backlog of the current milestone
+  - For any issue, need to consider having adding/updating LEP, unit testing, integration testing or e2e testing, doc update. 
 - P0 items
 - Bug fixing first, especially regression, stability, resilience, and performance related.
 
