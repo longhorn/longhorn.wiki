@@ -13,3 +13,4 @@
 - ### [CVE Resolution](https://github.com/longhorn/longhorn/wiki/CVE-Security-Vulnerability-Resolution)
 - ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
 - ### [Community Issue Coordiantion](https://github.com/longhorn/longhorn/wiki/Community-Issue-Coordination)
+- ### [Member Task Priority](https://github.com/longhorn/longhorn/wiki/Member-Task-Priority)
