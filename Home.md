@@ -1,4 +1,4 @@
-# Welcome to the Longhorn wiki!
+# Welcome to the Longhorn Wiki!
 
 * The latest release is Longhorn [![Releases](https://img.shields.io/github/release/longhorn/longhorn/all.svg)](https://github.com/longhorn/longhorn/releases).
 * See the previous and upcoming releases [here](https://github.com/longhorn/longhorn/wiki/Releases).
