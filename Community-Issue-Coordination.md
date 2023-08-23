@@ -1,6 +1,9 @@
-We will have a dedicated member to help with issues or feedback reported by the community. The coordinator will follow the below rotation order to check issues on the Longhorn GitHub repo and CNCF Slack channels.
+We will have a dedicated member for each sprint to help with issues or feedback reported by the community. The coordinator will follow the below rotation order to check issues on the Longhorn GitHub repo and CNCF Slack channels.
 
-Current Coordinator: Shuo
+Duty Duration:
+* A sprint, 2 weeks
+* Start from the first day after the first-week meeting
+* Finish after the second-week meeting
 
 Rotation Order:
 * Chinya
@@ -10,4 +13,4 @@ Rotation Order:
 * James Lu
 * James Munson
 * Phan
-* Shuo
+* Shuo (*)
