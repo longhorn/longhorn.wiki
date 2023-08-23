@@ -3,5 +3,11 @@ We will have a dedicated member to help with issues or feedback reported by the 
 Current Coordinator: TBU
 
 Rotation Order:
-* ...
-* ...
+* Chinya
+* Derek
+* Eric
+* Jack
+* James Lu
+* James Munson
+* Phan
+* Shuo
