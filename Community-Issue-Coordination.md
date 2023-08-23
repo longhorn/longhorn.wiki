@@ -5,6 +5,8 @@ Duty Duration:
 * Start from the first day after the first-week meeting
 * Finish after the second-week meeting
 
+> We will update the next coordinator in the second-week meeting.
+
 Rotation Order:
 * Chinya
 * Derek
