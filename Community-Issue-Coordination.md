@@ -1,3 +1,5 @@
+> !! (2023/8/24) We will finish the current remaining rotation (Jack, Eric, James Munson), and then start this new rotation list.
+
 We will have a dedicated member for each sprint to help with issues or feedback reported by the community. The coordinator will follow the below rotation order to check issues on the Longhorn GitHub repo and CNCF Slack channels.
 
 Duty Duration:
@@ -6,7 +8,6 @@ Duty Duration:
 * Finish after the second-week meeting
 
 > We will update the next coordinator in the second-week meeting.
-> (2023/8/24) We will finish the current remaining rotation (Jack, Eric, James Munson), and then start this new rotation list.
 
 Rotation Order:
 * Chinya
@@ -17,4 +18,3 @@ Rotation Order:
 * James Munson
 * Phan
 * Shuo
-
