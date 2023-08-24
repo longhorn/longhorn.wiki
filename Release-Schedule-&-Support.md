@@ -4,7 +4,7 @@ Longhorn has a consistent release plan with the following cadence:
 
 * Two feature (major or minor release) releases per year in June and December.
 * At least three months of patch support for the supported release branch until it reaches end-of-life (EOL).
-* Each supported release reaches EOL after it becomes a stable release branch.
+* A release that becomes stable will begin its support cycle until it reaches EOL.
 
 # Release Types
 
