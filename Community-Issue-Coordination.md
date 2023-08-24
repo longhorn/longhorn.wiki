@@ -6,13 +6,15 @@ Duty Duration:
 * Finish after the second-week meeting
 
 > We will update the next coordinator in the second-week meeting.
+> (2023/8/24) We will finish the current remaining rotation (Jack, Eric, James Munson), and then start this new rotation list.
 
 Rotation Order:
 * Chinya
 * Derek
 * Eric
-* Jack
+* Jack (*)
 * James Lu
 * James Munson
 * Phan
-* Shuo (*)
+* Shuo
+
