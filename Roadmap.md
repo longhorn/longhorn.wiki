@@ -33,7 +33,7 @@
 
 ## Longhorn v1.8 (Q4 2024)
 
-1. Sharding - GA
+1. v2 Data Engine Sharding - GA
 
 # Previous releases
 
