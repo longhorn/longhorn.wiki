@@ -23,14 +23,13 @@
 
 ## Longhorn v1.7 (Q2 2024)
 
-1. S3 gateway GA
-1. SPDK Data Engine - GA
-1. Sharding - Experimental
-1. Share Manager HA
-1. Local Volume Passthrough
+1. S3 gateway - GA
+1. v2 Data Engine - GA
+1. v2 Data Engine Sharding - Experimental
+1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
+1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. RWX Share Manager HA
-1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
 
 ## Longhorn v1.8 (Q4 2024)
 
