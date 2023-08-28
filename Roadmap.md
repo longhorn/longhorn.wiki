@@ -23,7 +23,7 @@
 
 ## Longhorn v1.7 (Q2 2024)
 
-1. S3 gateway - GA
+1. S3 Gateway - GA
 1. v2 Data Engine - GA
 1. v2 Data Engine Sharding - Experimental
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
