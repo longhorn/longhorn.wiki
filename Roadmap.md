@@ -30,6 +30,7 @@
 1. Local Volume Passthrough
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. RWX Share Manager HA
+1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
 
 ## Longhorn v1.8 (Q4 2024)
 
