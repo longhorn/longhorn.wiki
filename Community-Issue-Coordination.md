@@ -11,6 +11,7 @@ Duty Duration:
 
 Rotation Order:
 * Chinya
+* Damiano
 * Derek
 * Eric
 * Jack (*)
