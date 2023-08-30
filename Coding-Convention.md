@@ -16,3 +16,13 @@ Longhorn by default use `Info` for the logging level, since we rely on users' su
 - **Info**: Used to track the change of states or the start of operations. These messages can help us to observe behaviors or debug issues.
 - **Warn**: Used for errors or abnormal behaviors which have been handled and won't affect and break this reconcile loop.
 - **Error**: Used for errors not being handled and will break this reconcile loop. Should be only used in the top caller function that catches the error.
+
+# Organize Package Imports
+
+- **Package Import Order:** Organize your package imports into three distinct groups, separated by a blank line:
+  - Standard library packages
+  - Third-party packages
+  - Local packages
+- **Group Packages Thematically:** See [example](https://github.com/longhorn/longhorn-manager/blob/acb922ecda34c1777eaa10b65effc886cc4fcd93/controller/controller_manager.go#L14-L18)
+- **Group Aliased Packages:** If you alias any packages, import them immediately after the original package import and separate them with a blank line. See [example](https://github.com/longhorn/longhorn-manager/blob/acb922ecda34c1777eaa10b65effc886cc4fcd93/controller/controller_manager.go#L14-L23).
+- **Maintain Consistency:** Check the project codebase to identify the package import pattern.
