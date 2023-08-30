@@ -12,6 +12,7 @@ All members should be familiar with all components and features. However, for ea
 # Features
 
 * Install, Upgrade - *
+* Node maintenance (node drain) - Phan, Eric, Jack
 * CSI, Volume Operations, Volume Lifecycle - Phan, Eric, Derek, Shuo, *
 * Backing Image - Jack, Shuo
 * Backup & Restore, DR - *
