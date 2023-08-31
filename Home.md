@@ -19,3 +19,9 @@
 * Live upgrade of Longhorn software without impacting running volumes
 * Built-in Intuitive UI
 * One-click installation
+* Storage network
+* System backup and restore
+* Multiple data engines (v1, v2)
+* Recurring jobs for periodical volume operations
+
+
