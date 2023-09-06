@@ -6,7 +6,7 @@
 - ### [Release Schedule & Support](https://github.com/longhorn/longhorn/wiki/Release-Schedule-&-Support)
 - ### [Release Test Plans](https://github.com/longhorn/longhorn/wiki/Release-Test-Plans)
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
-- ### [Contribution Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
+- ### [Development Conventions](https://github.com/longhorn/longhorn/wiki/Development-Conventions)
 - ### [Release Known Issues](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
 - ### [CVE Resolution](https://github.com/longhorn/longhorn/wiki/CVE-Security-Vulnerability-Resolution)
