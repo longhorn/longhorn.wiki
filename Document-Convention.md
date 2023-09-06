@@ -24,7 +24,7 @@
   offlineReplicaRebuilding: ~
   ...
   ```
-- For longhorn system settings, you should describe it in more detail in **Settings Reference** in official site [link](https://longhorn.io/docs)
+- For longhorn system settings values, you should describe it in more detail in **Settings Reference** in official site [link](https://longhorn.io/docs)
 
 ## Generate README
 
