@@ -16,7 +16,7 @@
     default: "enabled"
   ```
   The description should be simple and only in one sentence.
-- In `values.yaml`, we should add the same description of the value as the comment like the following example
+- In `values.yaml`, we should add the same description as the comment like the following example
   ```
   defaultSettings:
   ...
