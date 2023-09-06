@@ -1,1 +1,2 @@
-* https://github.com/longhorn/longhorn/wiki/How-to-update-Longhorn-CRD
+* [Document Convention](https://github.com/longhorn/longhorn/wiki/document-convention)
+* [Update Longhorn CRD](How-to-update-Longhorn-CRD)
