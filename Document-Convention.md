@@ -34,3 +34,7 @@ You can generate the README by using script
 ```
 $ ./scripts/helm-docs.sh
 ```
+
+## Update Website
+
+After generate README, copy the values part to website repo `content/docs/{VERSION}/references/helm-values.md`
