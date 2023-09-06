@@ -8,6 +8,7 @@
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
 - ### [Contribution Guidance](https://github.com/longhorn/longhorn/wiki/contribution-guidance)
 - ### [Coding Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
+- ### [Document Convention](https://github.com/longhorn/longhorn/wiki/document-convention)
 - ### [Release Known Issues](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
 - ### [CVE Resolution](https://github.com/longhorn/longhorn/wiki/CVE-Security-Vulnerability-Resolution)
