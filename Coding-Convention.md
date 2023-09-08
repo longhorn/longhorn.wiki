@@ -26,3 +26,11 @@ Longhorn by default use `Info` for the logging level, since we rely on users' su
 - **Group Packages Thematically:** See [example](https://github.com/longhorn/longhorn-manager/blob/acb922ecda34c1777eaa10b65effc886cc4fcd93/controller/controller_manager.go#L14-L18)
 - **Group Aliased Packages:** If you alias any packages, import them immediately after the original package import and separate them with a blank line. See [example](https://github.com/longhorn/longhorn-manager/blob/acb922ecda34c1777eaa10b65effc886cc4fcd93/controller/controller_manager.go#L14-L23).
 - **Maintain Consistency:** Check the project codebase to identify the package import pattern.
+
+# Functions
+
+- **Descriptive and Clear Naming:** Choose function names that accurately depict their purpose and functionality.
+- **Start with Action Verbs:** Begin function names with action verbs that describe what the function accomplishes. For instance:
+  - Use createTempDirectory instead of tempDirectory for a function responsible for creating a temporary directory.
+  - Use validateVolume instead of volumeValidation for a function tasked with validating a volume.
+- **Avoid Ambiguity and Abbreviations:** Ensure function names are unambiguous and do not rely on cryptic abbreviations. Opt for names that are self-explanatory and easy to comprehend. For example, prefer `getBackupData` over `getBD`.
