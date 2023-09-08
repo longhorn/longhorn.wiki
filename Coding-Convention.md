@@ -31,6 +31,6 @@ Longhorn by default use `Info` for the logging level, since we rely on users' su
 
 - **Descriptive and Clear Naming:** Choose function names that accurately depict their purpose and functionality.
 - **Start with Action Verbs:** Begin function names with action verbs that describe what the function accomplishes. For instance:
-  - Use createTempDirectory instead of tempDirectory for a function responsible for creating a temporary directory.
-  - Use validateVolume instead of volumeValidation for a function tasked with validating a volume.
+  - Use `createTempDirectory` instead of `tempDirectory` for a function responsible for creating a temporary directory.
+  - Use `validateVolume` instead of `volumeValidation` for a function tasked with validating a volume.
 - **Avoid Ambiguity and Abbreviations:** Ensure function names are unambiguous and do not rely on cryptic abbreviations. Opt for names that are self-explanatory and easy to comprehend. For example, prefer `getBackupData` over `getBD`.
