@@ -14,8 +14,8 @@ Rotation Order:
 * Damiano
 * Derek
 * Eric
-* Jack (*)
+* Jack
 * James Lu
-* James Munson
+* James Munson (*)
 * Phan
 * Shuo
