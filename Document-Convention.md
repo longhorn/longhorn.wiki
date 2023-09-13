@@ -38,3 +38,8 @@ $ ./scripts/helm-docs.sh
 ## Update Website
 
 After generate README, copy the values part to website repo `content/docs/{VERSION}/references/helm-values.md`
+
+## Chart Repo
+
+We have another repo for official chart release: https://github.com/longhorn/charts
+When releasing, we use a script to sync the content from longhorn/longhorn repo to this chart repo, so we don't have to create a PR manually to update the content here.
