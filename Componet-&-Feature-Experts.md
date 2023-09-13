@@ -27,6 +27,7 @@ All members should be familiar with all components and features. However, for ea
 
 * Community contribution - James Lu
 * Performance - Derek, Shuo, Phan
+* Rancher chart - James Lu
 * QA - Yang, Roger, Chris, Khushboo
 * Dev Ops - Yang
 
