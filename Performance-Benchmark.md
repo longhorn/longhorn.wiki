@@ -32,7 +32,13 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 ## RWX Volume
 **share-manager Pod and workload Pod are not located on the same node**
 - v1.2.4 ~ v1.4
-![image](https://github.com/longhorn/longhorn/assets/12527233/492a755b-c54b-4663-9d6d-40736d1a7bed)
+
+![image](https://github.com/longhorn/longhorn/assets/12527233/50d243dd-98b7-44a3-99ce-9ea06f27e28d)
+
+- v1.5.0
+
+![image](https://github.com/longhorn/longhorn/assets/12527233/81947dd6-fde2-46bd-8940-cca0a7008c6a)
+
 
 
 
