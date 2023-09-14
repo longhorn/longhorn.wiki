@@ -22,9 +22,11 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 
 ## RWO Volume
 - v1.2.4 ~ v1.4
+
 ![image](https://github.com/longhorn/longhorn/assets/12527233/0193ceea-9d4c-482b-8263-67a1b53cabd6)
 
 - v1.5.0
+
 ![image](https://github.com/longhorn/longhorn/assets/12527233/589128fd-4fb0-4553-9799-cd4bf13c57c9)
 
 
