@@ -4,7 +4,8 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.5.1](https://github.com/longhorn/longhorn/releases/tag/v1.5.1)
 
-TBU
+- [[BUG] High CPU usage on one node.](https://github.com/longhorn/longhorn/issues/6578)
+- [[BUG] Longhorn Instance Manager Memory leak](https://github.com/longhorn/longhorn/issues/6481)
 
 # [v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0)
 
