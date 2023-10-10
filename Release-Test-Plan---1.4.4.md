@@ -6,11 +6,59 @@
 
 ## e2e Pipelines
 
-✅ - Analyze test result of SLES on 1.4.x (AMD) - Nitendra
+✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Nitendra
 
-✅ - Analyze test result of SLES on 1.4.x (ARM) - Nitendra
+✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Nitendra
 
-✅ - Analyze upgrade test result of SLES on 1.4.x (AMD) - Chris
+✅❌- Analyze upgrade test result of SLES on 1.4.x (AMD) - Chris
 
-✅ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Chris
+✅❌ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Chris
 
+## Non-e2e Pipelines
+
+✅❌ - Benchmark (compare with 1.4.1) - Chris
+
+✅❌ - Air-Gap (manifest, helm chart) - Roger
+
+✅❌ - Vulnerability scanning - Nitendra
+
+✅❌ - Negative Testing - Yang
+
+## Manual Tests
+
+✅❌ - [Pull backup created by another Longhorn system](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/pull-backup-created-by-another-longhorn/) - Yang
+
+✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+
+✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Roger
+
+> v1.4.3-rc1
+
+✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
+
+✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Nitendra
+
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
+
+✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Nitendra
+
+
+## Chart Testing
+
+✅❌ - v2.7.x Rancher - Khushboo, Roger
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.3.2
+       4. Upgrade from v1.4.2
+
+✅❌ - Longhorn Chart - Chris
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.3.2
+       4. Upgrade from v1.4.2
