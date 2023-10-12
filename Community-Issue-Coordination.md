@@ -18,7 +18,7 @@ We will have a dedicated member for each sprint to help with issues or feedback 
 * Eric
 * Jack
 * James Lu
-* James Munson (*)
+* James Munson
 * Phan
 * Shuo
 
