@@ -24,7 +24,7 @@ We will have a dedicated member for each sprint to help with issues or feedback 
 
 # Responsibility
 
-## Github Issues
+## GitHub Issues
 
 Review the GitHub issues ensure clarity in the issue description, and understand how the user encountered the problem. If the description appears to be unclear, kindly ask the user to provide additional information, such as step-by-step instructions to reproduce the issue or a support bundle. If the user encounters difficulty attaching the support bundle to the issue, suggest the user to send it to [longhorn-support-bundle@Suse.com](mailto:longhorn-support-bundle@Suse.com).
 
