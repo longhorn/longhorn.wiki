@@ -15,7 +15,7 @@ This page is used for tracking outstanding regression issues found in the offici
 - [[BUG] 1.5.0: AttachVolume.Attach failed for volume, the volume is currently attached to a different node](https://github.com/longhorn/longhorn/issues/6287)
 
 
-# [v1.4.3](https://github.com/longhorn/longhorn/releases/tag/v1.4.3)
+# [v1.4.4](https://github.com/longhorn/longhorn/releases/tag/v1.4.4)
 
 TBU
 
