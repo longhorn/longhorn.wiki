@@ -78,7 +78,3 @@
        2. Uninstallation
        3. Upgrade from v1.3.2
        4. Upgrade from v1.4.2
-
-
-##
-❌ - Uninstall fail - [6895](https://github.com/longhorn/longhorn/issues/6895)
