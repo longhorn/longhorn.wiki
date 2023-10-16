@@ -7,6 +7,7 @@
 ## e2e Pipelines
 
 ✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Nitendra
+> Build [333](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-amd64/333/) 
 
 ✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Nitendra
 
