@@ -30,8 +30,8 @@
 ✅ - Air-Gap (manifest, helm chart) - Roger
 > RC1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5027/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5028/) ✅
 
-✅❌ - Vulnerability scanning - Nitendra
-> Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/)
+✅ - Vulnerability scanning - Nitendra
+> Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/) : ✅ 66 HIGH, 0 CRITICAL [v1.4.4.-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1181/testReport/)
 
 ✅❌ - Negative Testing - Yang
 
