@@ -23,7 +23,7 @@
 ## Non-e2e Pipelines
 
 ✅❌ - Benchmark (compare with 1.4.1) - Chris 
-> [RC1](https://ci.longhorn.io/job/private/job/longhorn-benchmark-test/91/)
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-benchmark-test/94/) ✅
 
 ✅ - Air-Gap (manifest, helm chart) - Roger
 > rc1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5027/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5028/) ✅
