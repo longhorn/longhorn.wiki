@@ -28,7 +28,7 @@
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-benchmark-test/94/) ✅
 
 ✅ - Air-Gap (manifest, helm chart) - Roger
-> rc1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5027/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5028/) ✅
+> RC1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5027/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5028/) ✅
 
 ✅❌ - Vulnerability scanning - Nitendra
 > Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/)
@@ -42,7 +42,8 @@
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
 > RC1 ✅
 
-✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Roger
+✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Roger
+> RC1 ✅
 
 ✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
 
