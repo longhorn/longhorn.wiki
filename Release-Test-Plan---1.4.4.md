@@ -10,6 +10,7 @@
 > Build [333](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-amd64/333/) 
 
 ✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Nitendra
+> Build [324](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-arm64/324/)
 
 ✅- Analyze upgrade test result of SLES on 1.4.x (AMD) - Chris
 > Build [335](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/335/) : 1 fail
