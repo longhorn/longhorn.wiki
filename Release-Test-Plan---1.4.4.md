@@ -31,6 +31,7 @@
 > rc1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5027/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5028/) ✅
 
 ✅❌ - Vulnerability scanning - Nitendra
+> Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/)
 
 ✅❌ - Negative Testing - Yang
 
