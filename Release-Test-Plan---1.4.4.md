@@ -6,8 +6,12 @@
 
 ## e2e Pipelines
 
-✅❌ - Analyze test result of SLES on 1.4.x (AMD) - Nitendra
-> Build [334](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-amd64/334/) 
+✅ - Analyze test result of SLES on 1.4.x (AMD) - Nitendra
+> Build [334](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-amd64/334/) : [2 failed](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-amd64/334/testReport/)
+
+> [TEST] tests.test_basic.test_aws_iam_role_arn failed on SLES on 1.4.x (AMD) #6912
+
+> test_csi_umount_when_longhorn_block_device_is_disconnected_unexpectedly #[6533](https://github.com/longhorn/longhorn/issues/6533)
 
 ✅❌ - Analyze test result of SLES on 1.4.x (ARM) - Nitendra
 > Build [324](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-arm64/324/)
