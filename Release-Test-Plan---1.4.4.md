@@ -58,7 +58,6 @@
 ## Manual Tests
 
 ✅ - [Pull backup created by another Longhorn system](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/pull-backup-created-by-another-longhorn/) - Yang
-
 > RC1 ✅
 
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
