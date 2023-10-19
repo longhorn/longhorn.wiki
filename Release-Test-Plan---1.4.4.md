@@ -32,7 +32,7 @@
 
 ## Non-e2e Pipelines
 
-✅ - Benchmark (compare with 1.4.1) - Chris 
+✅ - Benchmark (compare with 1.4.3) - Chris 
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-benchmark-test/94/) ✅
 
 ✅ - Air-Gap (manifest, helm chart) - Roger
