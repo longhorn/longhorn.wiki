@@ -83,6 +83,7 @@
 > RC1 ✅
 
 ✅❌ - [Test Backing Image during Longhorn upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/backing-image-during-upgrade/) - Roger
+> RC1 ✅
 
 ✅❌ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Nitendra
 
@@ -98,8 +99,8 @@
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.3.2
-       4. Upgrade from v1.4.2
+       3. Upgrade from v1.3.3
+       4. Upgrade from v1.4.3
 
 ✅❌ - Longhorn Chart - Chris
 
@@ -107,5 +108,5 @@
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.3.2
-       4. Upgrade from v1.4.2
+       3. Upgrade from v1.3.3
+       4. Upgrade from v1.4.3
