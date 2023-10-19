@@ -74,7 +74,9 @@
 ✅ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Chris
 > from v1.27.3+k3s1 to v1.28.2+k3s1, from v1.25.10+rke2r1 to v1.26.8+rke2r1 - RC1 ✅
 
-✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Nitendra
+✅ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Nitendra
+
+> RC1 ✅
 
 ✅ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Chris
 > RC1 ✅
