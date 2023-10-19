@@ -43,6 +43,18 @@
 
 ✅❌ - Negative Testing - Yang
 
+- Reboot Volume Node While Workload Heavy Writing
+
+- Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
+
+- Reboot Volume Node While Replica Rebuilding
+
+- Reboot Replica Node While Replica Rebuilding
+
+- Restart Cluster While Workload Heavy Writing
+
+- Reboot Volume Node While Heavy Writing And Recurring Jobs Exist
+
 ## Manual Tests
 
 ✅❌ - [Pull backup created by another Longhorn system](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/pull-backup-created-by-another-longhorn/) - Yang
