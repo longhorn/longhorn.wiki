@@ -53,6 +53,7 @@
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
 
 - Reboot Replica Node While Replica Rebuilding
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/35/) ✅
 
 - Restart Cluster While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/34/) ❌
