@@ -44,16 +44,23 @@
 ✅❌ - Negative Testing - Yang
 
 - Reboot Volume Node While Workload Heavy Writing
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
 
 - Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
 
 - Reboot Volume Node While Replica Rebuilding
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
 
 - Reboot Replica Node While Replica Rebuilding
 
 - Restart Cluster While Workload Heavy Writing
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/34/) ❌
+> https://github.com/longhorn/longhorn/issues/6924
 
 - Reboot Volume Node While Heavy Writing And Recurring Jobs Exist
+> [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/36/) ❌
+> Test case issue. Lack setup backup target related logic. PR https://github.com/longhorn/longhorn-tests/pull/1539 has implemented it, but not merged yet. 
 
 ## Manual Tests
 
