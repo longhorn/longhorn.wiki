@@ -56,10 +56,12 @@
 
 - Restart Cluster While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/34/) ❌
+
 > https://github.com/longhorn/longhorn/issues/6924
 
 - Reboot Volume Node While Heavy Writing And Recurring Jobs Exist
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/36/) ❌
+
 > Test case issue. Lack setup backup target related logic. PR https://github.com/longhorn/longhorn-tests/pull/1539 has implemented it, but not merged yet. 
 
 ## Manual Tests
