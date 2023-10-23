@@ -6,6 +6,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 - [[BUG] High CPU usage on one node.](https://github.com/longhorn/longhorn/issues/6578)
 - [[BUG] Longhorn Instance Manager Memory leak](https://github.com/longhorn/longhorn/issues/6481)
+- [[BUG] Longhorn manager pods in 1.5.1 consuming 20GB+ RAM and 3-4 vCPUs](https://github.com/longhorn/longhorn/issues/6866)
 
 # [v1.5.0](https://github.com/longhorn/longhorn/releases/tag/v1.5.0)
 
