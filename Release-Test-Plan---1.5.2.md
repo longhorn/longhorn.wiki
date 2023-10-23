@@ -1,5 +1,82 @@
-> Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.5.1)
+> Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.5.2)
 
-> Contributor is testing: Chris, Yang, Roger, Khushboo
+> Contributor is testing: Chris, Yang, Roger, Nitendra, Khushboo
 
 # Testing Version: v1.5.2-rc1
+
+## e2e Pipelines
+
+✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+
+✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+
+✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
+
+✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+
+## Non-e2e Pipelines
+
+✅❌ - Benchmark (compare with 1.4.3) - Chris
+
+✅❌ - Air-Gap (manifest, helm chart) - Chris
+
+✅❌ - Vulnerability scanning - Nitendra
+
+✅❌ - Negative Testing - Yang
+
+- Reboot Volume Node While Workload Heavy Writing
+
+- Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
+
+- Reboot Volume Node While Replica Rebuilding
+
+- Reboot Replica Node While Replica Rebuilding
+
+- Restart Cluster While Workload Heavy Writing
+
+- Reboot Volume Node While Heavy Writing And Recurring Jobs Exist
+
+## Manual Tests
+
+✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+
+✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
+
+✅❌ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
+
+✅❌ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Nitendra
+
+✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Nitendra
+
+✅❌ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Chris
+
+✅❌ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Roger
+
+✅❌ - [Test backup listing S3/NFS](https://longhorn.github.io/longhorn-tests/manual/pre-release/stress/backup-listing/)
+ - Case 1
+ - Case 2
+
+✅❌ - [Test System Upgrade with New Instance Manager](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-new-instance-manager/)
+
+✅ - [Test system upgrade with a new storage class being default](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-customized-storage-class/) - Chris
+
+
+## Chart Testing
+
+✅❌ - v2.7.x Rancher - Khushboo, Roger
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.4.3
+       4. Upgrade from v1.5.1
+
+✅❌ - Longhorn Chart - Chris
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.4.3
+       4. Upgrade from v1.5.1
