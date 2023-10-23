@@ -92,7 +92,7 @@
 ✅ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Chris
 > RC1 ✅
 
-✅❌ - [Test Backing Image during Longhorn upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/backing-image-during-upgrade/) - Roger
+✅ - [Test Backing Image during Longhorn upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/backing-image-during-upgrade/) - Roger
 > RC1 ✅
 
 ✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Nitendra
