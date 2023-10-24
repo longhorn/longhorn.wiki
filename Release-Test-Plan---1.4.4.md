@@ -92,7 +92,7 @@
 > RC1 ✅
 
 ✅ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Chris
-> RC1 ✅
+> RC1 ✅ RC2 ✅
 
 ✅ - [Test Backing Image during Longhorn upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/backing-image-during-upgrade/) - Roger
 > RC1 ✅
