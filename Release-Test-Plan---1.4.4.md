@@ -101,7 +101,7 @@
 > RC1 ✅
 
 ✅ - [Test system upgrade with a new storage class being default](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-customized-storage-class/) - Chris
-> RC1 ✅
+> RC1 ✅ RC2 ✅
 
 
 ## Chart Testing
