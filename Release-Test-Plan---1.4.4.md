@@ -42,22 +42,27 @@
 ✅ - Vulnerability scanning - Nitendra
 > Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/) : ✅ 66 HIGH, 0 CRITICAL [v1.4.4.-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1181/testReport/)
 
-✅❌ - Negative Testing - Yang
+✅ - Negative Testing - Yang
 
 - Reboot Volume Node While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
+> [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/49) ✅
 
 - Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
+> [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/48) ✅
 
 - Reboot Volume Node While Replica Rebuilding
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
+> [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/48) ✅
 
 - Reboot Replica Node While Replica Rebuilding
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/35/) ✅
+> [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/49) ✅
 
 - Restart Cluster While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/34/) ❌
+> [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/49) ✅
 
 > https://github.com/longhorn/longhorn/issues/6924
 
