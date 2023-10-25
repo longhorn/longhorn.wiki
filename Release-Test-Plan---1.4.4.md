@@ -43,7 +43,7 @@
 ✅ - Vulnerability scanning - Nitendra
 > Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/) : ✅ 66 HIGH, 0 CRITICAL [v1.4.4.-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1181/testReport/)
 
-> Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1190/) : ✅ 69 HIGH, 0 CRITICAL [v1.4.4.-rc2](https://ci.longhorn.io/job/private/job/image-security-scan/1190/testReport/)
+> Build [1190](https://ci.longhorn.io/job/private/job/image-security-scan/1190/) : ✅ 69 HIGH, 0 CRITICAL [v1.4.4.-rc2](https://ci.longhorn.io/job/private/job/image-security-scan/1190/testReport/)
 
 ✅ - Negative Testing - Yang
 
