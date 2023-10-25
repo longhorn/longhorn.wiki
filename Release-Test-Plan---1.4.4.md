@@ -37,31 +37,39 @@
 
 ✅ - Air-Gap (manifest, helm chart) - Roger
 > RC1 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5027/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5028/) ✅
+
 > RC2 - [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5114/), [chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5115/) ✅
 
 ✅ - Vulnerability scanning - Nitendra
 > Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1181/) : ✅ 66 HIGH, 0 CRITICAL [v1.4.4.-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1181/testReport/)
 
+> Build [1181](https://ci.longhorn.io/job/private/job/image-security-scan/1190/) : ✅ 69 HIGH, 0 CRITICAL [v1.4.4.-rc2](https://ci.longhorn.io/job/private/job/image-security-scan/1190/testReport/)
+
 ✅ - Negative Testing - Yang
 
 - Reboot Volume Node While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
+
 > [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/49) ✅
 
 - Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
+
 > [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/48) ✅
 
 - Reboot Volume Node While Replica Rebuilding
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/32/) ✅
+
 > [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/48) ✅
 
 - Reboot Replica Node While Replica Rebuilding
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/35/) ✅
+
 > [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/49) ✅
 
 - Restart Cluster While Workload Heavy Writing
 > [RC1](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/34/) ❌
+
 > [RC2](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/49) ✅
 
 > https://github.com/longhorn/longhorn/issues/6924
@@ -76,14 +84,18 @@
 
 ✅ - [Pull backup created by another Longhorn system](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/pull-backup-created-by-another-longhorn/) - Yang
 > RC1 ✅
+
 > RC2 ✅
 
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
 > RC1 ✅
+
 > RC2 ✅
 
 ✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Roger
 > RC1 ✅
+
+> RC2 ✅
 
 ✅ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Chris
 > RC1 ✅
