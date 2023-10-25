@@ -22,7 +22,7 @@
 
 ✅- Analyze upgrade test result of SLES on 1.4.x (AMD) - Chris
 > Build [335](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/335/) : 1 fail
-
+> Build [344](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/344/) : 1 fail
 > test_csi_umount_when_longhorn_block_device_is_disconnected_unexpectedly #[6533](https://github.com/longhorn/longhorn/issues/6533)
 
 ✅ - Analyze upgrade test result of SLES on 1.4.x (ARM) - Chris
