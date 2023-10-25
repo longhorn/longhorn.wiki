@@ -84,7 +84,8 @@
 
 ## Manual Tests
 
-✅❌ - Reboot Volume node while RWX workload heavy writing - Yang
+✅ - Reboot Volume node while RWX workload heavy writing - Yang
+> RC2 ✅
 
 ✅ - [Pull backup created by another Longhorn system](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/pull-backup-created-by-another-longhorn/) - Yang
 > RC1 ✅
