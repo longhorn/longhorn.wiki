@@ -23,6 +23,10 @@
 > tests.test_basic.test_default_storage_class_syncup failed on SLES on 1.4.x (ARM)  #[6913](https://github.com/longhorn/longhorn/issues/6913)
 
 > test_csi_umount_when_longhorn_block_device_is_disconnected_unexpectedly #[6533](https://github.com/longhorn/longhorn/issues/6533)
+>
+> Build [336](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-tests-sles-arm64/336/testReport/) (RC2) : 1 fail
+>
+> test_csi_umount_when_longhorn_block_device_is_disconnected_unexpectedly #[6533](https://github.com/longhorn/longhorn/issues/6533)
 
 ✅- Analyze upgrade test result of SLES on 1.4.x (AMD) - Chris
 > Build [335](https://ci.longhorn.io/job/public/job/v1.4.x/job/v1.4.x-longhorn-upgrade-tests-sles-amd64/335/) : 1 fail
