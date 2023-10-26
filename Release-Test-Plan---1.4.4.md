@@ -149,7 +149,7 @@
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.3
 
-✅❌ - Longhorn Chart - Chris
+✅ - Longhorn Chart - Chris
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
@@ -157,3 +157,4 @@
        2. Uninstallation
        3. Upgrade from v1.3.3
        4. Upgrade from v1.4.3
+> RC2 ✅
