@@ -155,6 +155,6 @@
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.3.3
-       4. Upgrade from v1.4.3
+       3. Upgrade from v1.4.3
+       4. Upgrade from v1.4.4
 > RC2 ✅
