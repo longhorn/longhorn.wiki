@@ -129,6 +129,8 @@
 ✅ - [Test Backing Image during Longhorn upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/backing-image-during-upgrade/) - Roger
 > RC1 ✅
 
+> RC2 ✅
+
 ✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Nitendra
 > RC1 ✅
 
