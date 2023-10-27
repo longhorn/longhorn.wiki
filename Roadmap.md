@@ -3,7 +3,7 @@
 ## Longhorn v1.6 (Q4 2023)
 
 1. [SPDK Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/6229)
-   - Feature Parity (snapshot/revert, backup/restore, backing image, DR, clone, (snapshot purge, volume trim/expend/encryption))
+   - Feature Parity (snapshot/revert, backup/restore, backing image*)
    - Live Upgrade, Volume Migration
 1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
@@ -12,12 +12,10 @@
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
-1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
-1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 
 # Planned Releases
 
@@ -25,11 +23,15 @@
 
 1. S3 Gateway - GA
 1. v2 Data Engine - GA
+  1. Feature Parity (DR, clone, snapshot purge, volume trim/expend/encryption)
 1. v2 Data Engine Sharding - Experimental
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
 1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. RWX Share Manager HA
+1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
+1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+
 
 ## Longhorn v1.8 (Q4 2024)
 
