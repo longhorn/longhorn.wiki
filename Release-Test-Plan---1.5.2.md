@@ -16,7 +16,7 @@
 
 ## Non-e2e Pipelines
 
-✅❌ - Benchmark (compare with 1.4.3) - Chris
+✅❌ - Benchmark (compare with 1.4.4) - Chris
 
 ✅❌ - Air-Gap (manifest, helm chart) - Chris
 > RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5156/) [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5157/)
@@ -85,5 +85,6 @@
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.4.3
+       3. Upgrade from v1.4.4
        4. Upgrade from v1.5.1
+> RC1 ❌ upgrade fail for longhorn-manager CrashLoopBackoff [6653](https://github.com/longhorn/longhorn/issues/6653#issuecomment-1782597524)
