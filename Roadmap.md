@@ -3,9 +3,9 @@
 ## Longhorn v1.6 (Q4 2023)
 
 1. [v2 Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/6229)
-   - Snapshot/Revert
+   - Snapshot, Revert
    - Snapshot Purge
-   - Backup/Restore
+   - Backup, Restore
    - Backing image*
    - Online replica rebuilding
    - Volume Live Upgrade
