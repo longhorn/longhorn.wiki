@@ -19,7 +19,7 @@
 ✅❌ - Benchmark (compare with 1.4.3) - Chris
 
 ✅❌ - Air-Gap (manifest, helm chart) - Chris
-> RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5153/) [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5154/)
+> RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5155/) [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5154/)
 
 ✅❌ - Vulnerability scanning - Nitendra
 
