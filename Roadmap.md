@@ -17,9 +17,6 @@
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)*
-   - Application consistent backup and restore
-   - Soft/Hard anti-affinity option for the volume group
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 
 # Planned Releases
@@ -40,6 +37,9 @@
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)*
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group
 
 ## Longhorn v1.8 (Q4 2024)
 
