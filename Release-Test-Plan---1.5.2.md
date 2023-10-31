@@ -89,7 +89,7 @@
        3. Upgrade from v1.4.4
        4. Upgrade from v1.5.1
 
-✅❌ - Longhorn Chart - Chris
+✅ - Longhorn Chart - Chris
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
@@ -98,3 +98,5 @@
        3. Upgrade from v1.4.4
        4. Upgrade from v1.5.1
 > RC1 ❌ upgrade fail for longhorn-manager CrashLoopBackoff [6653](https://github.com/longhorn/longhorn/issues/6653#issuecomment-1782597524)
+>
+> RC2 ✅
