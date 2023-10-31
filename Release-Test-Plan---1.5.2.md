@@ -2,13 +2,15 @@
 
 > Contributor is testing: Chris, Yang, Roger, Nitendra, Khushboo
 
-# Testing Version: v1.5.2-rc1
+# Testing Version: v1.5.2-rc1, v1.5.2-rc2
 
 ## e2e Pipelines
 
 ✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+> [v1.5.2-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/173/): x failures.
 
 ✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+> [v1.5.2-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/168/): x failures.
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
@@ -41,7 +43,8 @@
 
 ## Manual Tests
 
-✅❌ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
+> RC2
 
 ✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 
@@ -82,7 +85,7 @@
        Test steps:
        1. Fresh installation
        2. Uninstallation
-       3. Upgrade from v1.4.3
+       3. Upgrade from v1.4.4
        4. Upgrade from v1.5.1
 
 ✅❌ - Longhorn Chart - Chris
