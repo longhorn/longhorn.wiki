@@ -12,9 +12,11 @@
 ✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 > [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/170/): 0 failure.
 
-✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
+✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
+> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/168/): 2 failures
 
-✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+✅ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/168/): 0 failure
 
 ## Non-e2e Pipelines
 
