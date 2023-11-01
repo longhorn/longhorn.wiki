@@ -40,10 +40,10 @@
 > [RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/59) ✅
 
 - Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
-[RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/59) ✅
+> [RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/59) ✅
 
 - Reboot Volume Node While Replica Rebuilding
-[RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/59) ✅
+> [RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/59) ✅
 
 - Reboot Replica Node While Replica Rebuilding
 > [RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/60/) ✅
