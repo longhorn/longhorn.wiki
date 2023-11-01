@@ -43,8 +43,10 @@
 - Reboot Volume Node While Replica Rebuilding
 
 - Reboot Replica Node While Replica Rebuilding
+> RC3 ✅
 
 - Restart Cluster While Workload Heavy Writing
+> RC3 ✅
 
 - ~~Reboot Volume Node While Heavy Writing And Recurring Jobs Exist~~
 > Not possible to run since https://github.com/longhorn/longhorn-tests/pull/1539 isn't merged
