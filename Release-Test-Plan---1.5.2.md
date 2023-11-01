@@ -20,10 +20,10 @@
 
 ✅❌ - Benchmark (compare with 1.4.4) - Chris
 
-✅❌ - Air-Gap (manifest, helm chart) - Chris
+✅ - Air-Gap (manifest, helm chart) - Chris
 > RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5156/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5157/)
 >
-> RC3 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5198/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5199/)
+> RC3 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5198/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5199/) ✅
 >
 ✅ - Vulnerability scanning - Nitendra
 
@@ -48,7 +48,8 @@
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
 > RC2
 
-✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
+✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
+> RC3 ✅
 
 ✅ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
 > RC2 ✅
