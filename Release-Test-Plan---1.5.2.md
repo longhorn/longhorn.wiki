@@ -23,7 +23,7 @@
 ✅❌ - Air-Gap (manifest, helm chart) - Chris
 > RC1 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5156/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5157/)
 >
-> RC3 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5196/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5197/)
+> RC3 [manifest](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5198/), [helm chart](https://ci.longhorn.io/job/private/job/longhorn-tests-regression/5199/)
 >
 ✅ - Vulnerability scanning - Nitendra
 
