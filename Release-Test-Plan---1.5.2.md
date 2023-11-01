@@ -2,7 +2,7 @@
 
 > Contributor is testing: Chris, Yang, Roger, Nitendra, Khushboo
 
-# Testing Version: v1.5.2-rc1, v1.5.2-rc2
+# Testing Version: v1.5.2-rc1, v1.5.2-rc2, v1.5.2-rc3
 
 ## e2e Pipelines
 
