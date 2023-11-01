@@ -7,10 +7,10 @@
 ## e2e Pipelines
 
 ✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
-> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/175/): x failures.
+> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/175/): 2 failures.
 
 ✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
-> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/170/): x failures.
+> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/170/): 0 failure.
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
@@ -73,6 +73,7 @@
  - Case 2
 
 ✅❌ - [Test System Upgrade with New Instance Manager](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-new-instance-manager/) - Roger
+> RC3 ✅
 
 ✅ - [Test system upgrade with a new storage class being default](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-customized-storage-class/) - Chris
 > RC2 ✅ 
