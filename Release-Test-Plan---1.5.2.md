@@ -7,10 +7,10 @@
 ## e2e Pipelines
 
 ✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
-> [v1.5.2-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/173/): x failures.
+> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/175/): x failures.
 
 ✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
-> [v1.5.2-rc2](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/168/): x failures.
+> [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/170/): x failures.
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
 
