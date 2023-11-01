@@ -75,7 +75,9 @@
 > RC3 ✅
 >
 ✅ - [Test Longhorn components recovery](https://longhorn.github.io/longhorn-tests/manual/pre-release/resiliency/test-longhorn-component-recovery/) - Roger
-> RC2
+> RC2 ✅
+
+> RC3 ✅
 
 ✅❌ - [Test backup listing S3/NFS](https://longhorn.github.io/longhorn-tests/manual/pre-release/stress/backup-listing/) - Nitendra
 
