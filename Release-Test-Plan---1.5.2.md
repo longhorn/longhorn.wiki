@@ -83,6 +83,7 @@
 
 ✅ - [DR volume live upgrade and rebuild](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/dr-volume-live-upgrade-and-rebuild/) - Yang
 > RC2 ✅
+> RC3 ✅
 
 ✅ - [Test backup functionality on google cloud and other s3 interop providers.](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/google-cloud-s3-interop-backups/) - Yang
 > RC2 ✅
