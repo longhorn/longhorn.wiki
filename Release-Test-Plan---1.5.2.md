@@ -51,7 +51,9 @@
 ✅❌ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 
 ✅ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
-> RC2
+> RC2 ✅
+
+> RC3 ✅
 
 ✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Nitendra
 
@@ -77,10 +79,12 @@
 ✅❌ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Nitendra
 
 ✅ - [DR volume live upgrade and rebuild](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/dr-volume-live-upgrade-and-rebuild/) - Yang
-> RC2
+> RC2 ✅
 
 ✅ - [Test backup functionality on google cloud and other s3 interop providers.](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/google-cloud-s3-interop-backups/) - Yang
-> RC2
+> RC2 ✅
+
+> RC3 ✅
 
 
 ## Chart Testing
