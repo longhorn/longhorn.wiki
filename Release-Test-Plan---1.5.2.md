@@ -34,7 +34,7 @@
 
 > Build [1204](https://ci.longhorn.io/job/private/job/image-security-scan/1204/) : ✅ 72 HIGH, 0 CRITICAL [v1.5.2.-rc3](https://ci.longhorn.io/job/private/job/image-security-scan/1204/testReport/)
 
-✅❌ - Negative Testing - Yang
+✅ - Negative Testing - Yang
 
 - Reboot Volume Node While Workload Heavy Writing (with RWO & RWX)
 > [RC3](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/59) ✅
