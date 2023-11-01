@@ -6,10 +6,10 @@
 
 ## e2e Pipelines
 
-✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+✅ - Analyze test result of SLES on 1.5.x (AMD) - Roger
 > [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/175/): 2 failures.
 
-✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+✅ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 > [v1.5.2-rc3](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/170/): 0 failure.
 
 ✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
@@ -51,7 +51,9 @@
 ## Manual Tests
 
 ✅ - [Replica Rebuilding](https://longhorn.github.io/longhorn-tests/manual/pre-release/ha/replica-rebuilding/) - Roger
-> RC2
+> RC2 ✅
+
+> RC3 ✅
 
 ✅ - [Node drain and deletion test](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/node-drain-deletion/) - Chris
 > RC3 ✅
@@ -77,7 +79,7 @@
 > Case 1 : ✅
  - Case 2
 
-✅❌ - [Test System Upgrade with New Instance Manager](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-new-instance-manager/) - Roger
+✅ - [Test System Upgrade with New Instance Manager](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-new-instance-manager/) - Roger
 > RC3 ✅
 
 ✅ - [Test system upgrade with a new storage class being default](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-customized-storage-class/) - Chris
