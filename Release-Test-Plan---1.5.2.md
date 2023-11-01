@@ -52,7 +52,6 @@
 
 ✅ - [Single replica node down](https://longhorn.github.io/longhorn-tests/manual/pre-release/node-not-ready/node-down/single-replica-node-down/) - Yang
 > RC2 ✅
-
 > RC3 ✅
 
 ✅ - [Uninstallation Checks](https://longhorn.github.io/longhorn-tests/manual/pre-release/uninstallation/uninstallation-checks/) - Nitendra
@@ -83,7 +82,6 @@
 
 ✅ - [Test backup functionality on google cloud and other s3 interop providers.](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/google-cloud-s3-interop-backups/) - Yang
 > RC2 ✅
-
 > RC3 ✅
 
 
