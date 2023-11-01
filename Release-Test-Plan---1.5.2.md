@@ -96,7 +96,9 @@
 > RC3 ✅
 >
 
-✅❌ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Nitendra
+✅ - [Test Engine Crash During Live Upgrade](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/engine-crash-during-live-upgrade/) - Nitendra
+
+> RC3 ✅
 
 ✅ - [DR volume live upgrade and rebuild](https://longhorn.github.io/longhorn-tests/manual/pre-release/backup-and-restore/dr-volume-live-upgrade-and-rebuild/) - Yang
 > RC2 ✅
