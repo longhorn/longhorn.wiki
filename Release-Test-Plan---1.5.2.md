@@ -36,13 +36,13 @@
 
 ✅❌ - Negative Testing - Yang
 
-- Reboot Volume Node While Workload Heavy Writing
+- Reboot Volume Node While Workload Heavy Writing (with RWO & RWX)
 
 - Power Off Volume Node For More Than Pod Eviction Timeout While Workload Heavy Writing
 
-- Reboot Volume Node While Replica Rebuilding (with RWO & RWX)
+- Reboot Volume Node While Replica Rebuilding
 
-- Reboot Replica Node While Replica Rebuilding (with RWO & RWX)
+- Reboot Replica Node While Replica Rebuilding
 
 - Restart Cluster While Workload Heavy Writing
 
