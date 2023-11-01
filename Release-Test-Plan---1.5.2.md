@@ -112,3 +112,5 @@
 > RC1 ❌ upgrade fail for longhorn-manager CrashLoopBackoff [6653](https://github.com/longhorn/longhorn/issues/6653#issuecomment-1782597524)
 >
 > RC2 ✅
+>
+> RC3 ✅
