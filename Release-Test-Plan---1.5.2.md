@@ -83,11 +83,11 @@
 
 > RC3 ✅
 
-✅❌ - [Test backup listing S3/NFS](https://longhorn.github.io/longhorn-tests/manual/pre-release/stress/backup-listing/) - Nitendra
+✅ - [Test backup listing S3/NFS](https://longhorn.github.io/longhorn-tests/manual/pre-release/stress/backup-listing/) - Nitendra
 
 > Case 1 : ✅
 
-> RC3 - Case 2 ✅
+> RC3 ✅
 
 ✅ - [Test System Upgrade with New Instance Manager](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-new-instance-manager/) - Roger
 > RC3 ✅
