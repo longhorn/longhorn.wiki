@@ -86,7 +86,8 @@
 ✅❌ - [Test backup listing S3/NFS](https://longhorn.github.io/longhorn-tests/manual/pre-release/stress/backup-listing/) - Nitendra
 
 > Case 1 : ✅
- - Case 2 - Roger
+
+> RC3 - Case 2 ✅
 
 ✅ - [Test System Upgrade with New Instance Manager](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/upgrade-with-new-instance-manager/) - Roger
 > RC3 ✅
