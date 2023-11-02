@@ -73,7 +73,9 @@
 > RC1 
 > RC3 ✅
 
-✅❌ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Nitendra
+✅ - [Kubernetes upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/kubernetes-upgrade-test/) - Nitendra
+
+> RC3 ✅
 
 ✅ - [Longhorn upgrade test](https://longhorn.github.io/longhorn-tests/manual/pre-release/upgrade/longhorn-upgrade-test/) - Chris
 > RC3 ✅ (v1.4.4, v1.5.1 to v1.5.2-rc3)
