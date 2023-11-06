@@ -2,7 +2,7 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. [v2 Data Engine - Experimental](https://github.com/longhorn/longhorn/issues/6229)
+1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
    - Snapshot, Revert
    - Snapshot Purge
    - Backup, Restore
@@ -24,15 +24,15 @@
 ## Longhorn v1.7 (Q2 2024)
 
 1. S3 Gateway - GA
-1. v2 Data Engine - Feature Parity
-  1. DR
-  1. Volume Clone
-  1. Volume Trim
-  1. Volume Expansion
-  1. Volume Encryption
-1. v2 Data Engine Sharding - Experimental* 
+1. Longhorn Engine v2 - Feature Parity
+    - Disaster Recovery Volume
+    - Clone
+    - TRIM
+    - Expansion
+    - Encryption
+1. Longhorn Engine v2 - Sharding - Experimental* 
 1. RWX Share Manager HA
-1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
+1. [Longhorn Engine v1 - Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
 1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
@@ -43,8 +43,8 @@
 
 ## Longhorn v1.8 (Q4 2024)
 
-1. v2 Data Engine Sharding - GA
-1. v2 Data Engine - GA
+1. Longhorn Engine v2 Sharding - GA
+1. Longhorn Engine v2 - GA
 
 # Previous releases
 
