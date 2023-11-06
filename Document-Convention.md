@@ -1,8 +1,9 @@
 # Helm Chart
 
 ## Values
+For each value, we need to
 
-- For each value, we need to add the value to `questions.yaml` like the following example
+- Add the value to [`questions.yaml`](https://github.com/longhorn/longhorn/blob/master/chart/questions.yaml) like the following example
   ```
   - variable: defaultSettings.offlineReplicaRebuilding
     label: Offline Replica Rebuilding
@@ -16,7 +17,8 @@
     default: "enabled"
   ```
   The description should be simple and only in one sentence.
-- In `values.yaml`, we should add the same description as the comment like the following example
+
+- In [`values.yaml`](https://github.com/longhorn/longhorn/blob/master/chart/values.yaml), we should add the same description as the comment like the following example
   ```
   defaultSettings:
   ...
@@ -24,7 +26,10 @@
   offlineReplicaRebuilding: ~
   ...
   ```
-- For longhorn system settings values, you can then describe it in more detail in **Settings Reference** in official site [link](https://longhorn.io/docs)
+
+- Update the setting in [`default-setting.yaml`](https://github.com/longhorn/longhorn/blob/master/chart/templates/default-setting.yaml)
+
+- Then, regenerate deployment manifest by executing [scripts/generate-longhorn-yaml.sh](https://github.com/longhorn/longhorn/blob/master/scripts/generate-longhorn-yaml.sh).
 
 ## Generate README
 
@@ -34,6 +39,10 @@ You can generate the README by using script
 ```
 $ ./scripts/helm-docs.sh
 ```
+
+## Update Official Document
+For longhorn system settings values, you can then describe it in more detail in **Settings Reference** in official site [link](https://longhorn.io/docs)
+
 
 ## Update Website
 
