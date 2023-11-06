@@ -4,7 +4,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.5.2](https://github.com/longhorn/longhorn/releases/tag/v1.5.2)
 
-TBU
+- [[BUG] Failing to mount encrypted volumes v1.5.2](https://github.com/longhorn/longhorn/issues/7045)
 
 # [v1.5.1](https://github.com/longhorn/longhorn/releases/tag/v1.5.1)
 
