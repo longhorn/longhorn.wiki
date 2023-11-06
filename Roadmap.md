@@ -26,7 +26,7 @@
 1. S3 Gateway - GA
 1. Longhorn Engine v2 - Feature Parity
     - Disaster Recovery Volume
-    - Clone
+    - Zero-copy Clone
     - TRIM
     - Expansion
     - Encryption
