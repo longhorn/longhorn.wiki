@@ -10,9 +10,9 @@
 
 ✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 
-✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Yang
+✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Chris
 
-✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Yang
+✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Chris
 
 ## Non-e2e Pipelines
 
@@ -20,7 +20,7 @@
 
 ~✅❌ - Air-Gap (manifest, helm chart) - Chris~
 
-✅❌ - Vulnerability scanning - Chris
+✅❌ - Vulnerability scanning - Yang
 
 ~✅❌ - Negative Testing - Yang~
 
