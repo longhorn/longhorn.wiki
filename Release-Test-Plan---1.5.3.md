@@ -39,6 +39,15 @@ TBU
        3. Upgrade from v1.4.4
        4. Upgrade from v1.5.2
 
+✅❌ - v2.8.x Rancher - Khushboo, Roger
+
+       Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
+       Test steps:
+       1. Fresh installation
+       2. Uninstallation
+       3. Upgrade from v1.4.4
+       4. Upgrade from v1.5.2
+
 ✅❌ - Longhorn Chart - Chris
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
