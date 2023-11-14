@@ -25,7 +25,8 @@
 
 ~✅❌ - Air-Gap (manifest, helm chart) - Chris~
 
-✅❌ - Vulnerability scanning - Yang
+✅ - Vulnerability scanning - Yang
+> [v1.5.3-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1218/): 72 HIGH, 0 CRITICAL
 
 ~✅❌ - Negative Testing - Yang~
 
