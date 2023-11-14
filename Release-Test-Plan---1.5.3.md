@@ -13,10 +13,11 @@
 > [v1.5.3-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/191/): 2 failures.
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Chris
+> [v1.5.3-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/185/): 1 failure
 
 
 ✅❌ - Analyze upgrade test result of SLES on 1.5.x (ARM) - Chris
-
+> [v1.5.3-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-arm64/185/): 3 failures
 
 ## Non-e2e Pipelines
 
