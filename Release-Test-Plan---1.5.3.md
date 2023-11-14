@@ -40,7 +40,7 @@
 
 ## Manual Tests
 
-TBU
+-
 
 ## Chart Testing
 
