@@ -6,11 +6,15 @@
 
 ## e2e Pipelines
 
-✅❌ - Analyze test result of SLES on 1.5.x (AMD) - Roger
+✅ - Analyze test result of SLES on 1.5.x (AMD) - Roger
 > [v1.5.3-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-amd64/194/): 1 failure.
+>
+> Failed test case passed after rerun
 
-✅❌ - Analyze test result of SLES on 1.5.x (ARM) - Roger
+✅ - Analyze test result of SLES on 1.5.x (ARM) - Roger
 > [v1.5.3-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-tests-sles-arm64/191/): 2 failures.
+>
+> Failed test case passed after rerun
 
 ✅ - Analyze upgrade test result of SLES on 1.5.x (AMD) - Chris
 > [v1.5.3-rc1](https://ci.longhorn.io/job/public/job/v1.5.x/job/v1.5.x-longhorn-upgrade-tests-sles-amd64/185/): 1 failure
@@ -47,7 +51,7 @@ TBU
        1. Fresh installation
        2. Uninstallation
        3. Upgrade from v1.4.4
-       4. Upgrade from v1.5.2
+       4. Upgrade from v1.5.1
 
 ✅❌ - v2.8.x Rancher - Khushboo, Roger
 
@@ -56,7 +60,7 @@ TBU
        1. Fresh installation
        2. Uninstallation
        3. Upgrade from v1.4.4
-       4. Upgrade from v1.5.2
+       4. Upgrade from v1.5.1
 
 ✅ - Longhorn Chart - Chris
 
