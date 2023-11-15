@@ -6,7 +6,6 @@
    - Snapshot, Revert
    - Snapshot Purge
    - Backup, Restore
-   - Backing image*
    - Online replica rebuilding
    - Volume Live Upgrade
    - Volume Live Migration*
@@ -25,6 +24,7 @@
 
 1. S3 Gateway - GA
 1. Longhorn Engine v2 - Feature Parity
+    - Backing image*
     - Disaster Recovery Volume
     - Zero-copy Clone
     - TRIM
