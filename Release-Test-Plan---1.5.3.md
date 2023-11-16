@@ -40,8 +40,11 @@
 
 ## Manual Tests
 
--
-
+✅- [Failing to mount encrypted volumes v1.5.2](https://github.com/longhorn/longhorn/issues/7048#issuecomment-1808962764)
+  >  - Expansion of encrypted volume.
+  >  - Attaching/detaching of encrypted volume. e.g. - Killing IM pod, rebooting attached node.
+  >  - Restoring of encrypted volumes and crashing the IM pod when the restore is in progress.
+  >  - [v1.5.3-rc1](https://github.com/longhorn/longhorn/issues/7048#issuecomment-1809814491)
 ## Chart Testing
 
 ✅❌ - v2.7.x Rancher - Khushboo, Roger
