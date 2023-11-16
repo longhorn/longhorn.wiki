@@ -36,7 +36,7 @@
 ✅ - Vulnerability scanning - Yang
 > [v1.5.3-rc1](https://ci.longhorn.io/job/private/job/image-security-scan/1218/): 72 HIGH, 0 CRITICAL
 
-✅ - Negative Testing - Yang
+✅❌ - Negative Testing - Yang
 > v1.5.3-rc1 ❌
 > https://github.com/longhorn/longhorn/issues/7106
 
