@@ -40,6 +40,8 @@
 > v1.5.3-rc1 ❌
 > https://github.com/longhorn/longhorn/issues/7106
 
+> [v1.5.x-head](https://ci.longhorn.io/job/private/job/longhorn-e2e-test/107/) ✅
+
 
 ## Manual Tests
 
