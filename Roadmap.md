@@ -2,7 +2,7 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
+1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229)
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
@@ -22,7 +22,7 @@
 ## Longhorn v1.7 (Q2 2024)
 
 1. S3 Gateway - GA
-1. Longhorn Engine v2 - Feature Parity
+1. Longhorn Engine v2 - Experimental
     - Online replica rebuilding (delta rebuilding)
     - Backing image*
     - Disaster Recovery Volume
