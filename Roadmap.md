@@ -39,7 +39,7 @@
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)*
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
-1. Backing Image Volume Encryption
+1. Backing Image based Volume Encryption
 
 ## Longhorn v1.8 (Q4 2024)
 
