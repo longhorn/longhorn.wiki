@@ -30,7 +30,6 @@
     - TRIM
     - Expansion
     - Encryption
-1. Longhorn Engine v2 - Sharding - Experimental* 
 1. RWX Share Manager HA
 1. [Longhorn Engine v1 - Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
 1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
@@ -43,8 +42,12 @@
 
 ## Longhorn v1.8 (Q4 2024)
 
-1. Longhorn Engine v2 Sharding - GA
 1. Longhorn Engine v2 - GA
+1. Longhorn Engine v2 - Sharding - Experimental
+
+## Longhorn v1.9 (Q2 2025)
+
+1. Longhorn Engine v2 Sharding - GA
 
 # Previous releases
 
