@@ -2,7 +2,7 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229)
+1. [Longhorn Engine v2 - Preview](https://github.com/longhorn/longhorn/issues/6229)
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
