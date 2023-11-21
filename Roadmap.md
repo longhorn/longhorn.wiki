@@ -4,7 +4,7 @@
 
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
    - Snapshot & Revert
-   - Backup, Restore
+   - Backup & Restore
    - Online replica rebuilding (full rebuilding)
    - Volume Live Upgrade
    - Volume Live Migration*
