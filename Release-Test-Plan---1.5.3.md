@@ -52,7 +52,7 @@
   >  - [v1.5.3-rc1](https://github.com/longhorn/longhorn/issues/7048#issuecomment-1809814491)
 ## Chart Testing
 
-✅❌ - v2.7.x Rancher - Khushboo, Roger
+✅ - v2.7.x Rancher - Khushboo, Roger
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to 0
        Test steps:
