@@ -61,7 +61,7 @@
        3. Upgrade from v1.4.4
        4. Upgrade from v1.5.1
 
-✅❌ - v2.8.x Rancher - Khushboo, Roger
+✅ - v2.8.x Rancher - Khushboo, Roger
 
        Prereq: Set Concurrent Automatic Engine Upgrade Per Node Limit to greater than 0
        Test steps:
