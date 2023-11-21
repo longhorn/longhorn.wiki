@@ -5,7 +5,7 @@
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
    - Snapshot & Revert
    - Backup, Restore
-   - Online replica rebuilding
+   - Online replica rebuilding (full rebuilding)
    - Volume Live Upgrade
    - Volume Live Migration*
 1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
@@ -23,6 +23,7 @@
 
 1. S3 Gateway - GA
 1. Longhorn Engine v2 - Feature Parity
+    - Online replica rebuilding (delta rebuilding)
     - Backing image*
     - Disaster Recovery Volume
     - Zero-copy Clone
