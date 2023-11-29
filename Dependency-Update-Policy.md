@@ -2,6 +2,7 @@
 
 For each feature release, need to update the following dependencies.
 
+- Component container base image
 - Kubernetes min version support
 - CSI sidecar versions 
 - Go version
@@ -13,6 +14,7 @@ For each feature release, need to update the following dependencies.
 > 2. DISALLOW updating the dependencies with major version changes, as they could cause breaking changes.
 > 3. To resolve vulnerability issues, update the dependencies with minor version changes, ensure compatibility, and run complete end-to-end tests.
 
+- Component container base image
 - Kubernetes libs
 - CSI side car components
 - Go version
