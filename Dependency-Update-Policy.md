@@ -2,7 +2,7 @@
 
 For each feature release, need to update the following dependencies.
 
-- Component container base image
+- Component container base image (ex: bci)
 - Kubernetes min version support
 - CSI sidecar versions 
 - Go version
