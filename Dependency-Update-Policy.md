@@ -1,4 +1,4 @@
-# Update Dependencies for Feature (Major/Minor) Release
+# Update Dependencies of Feature (Major/Minor) Release
 
 For each feature release, need to update the following dependencies.
 
@@ -8,7 +8,7 @@ For each feature release, need to update the following dependencies.
 - Go version
 - Kubernetes library versions
 
-# Update Dependencies for Maintenance (Patch) Releases
+# Update Dependencies of Maintenance (Patch) Releases
 
 > 1. When updating versions, it is necessary to ensure that there will be no breaking changes causing incompatibility.
 > 2. DISALLOW updating the dependencies with major version changes, as they could cause breaking changes.
