@@ -1,0 +1,25 @@
+# Update Dependencies for Feature Release
+
+For each feature release, need to update the following dependencies.
+
+- Kubernetes min version support
+- CSI sidecar versions 
+- Go version
+- Kubernetes library versions
+
+# Update Dependencies for Patch/Maintenance Releases
+
+> 1. When updating versions, it is necessary to ensure that there will be no breaking changes causing incompatibility.
+> 2. DISALLOW updating the dependencies with major version changes, as they could cause breaking changes.
+> 3. To resolve vulnerability issues, update the dependencies with minor version changes, ensure compatibility, and run complete end-to-end tests.
+
+- Kubernetes libs
+- CSI side car components
+- Go version
+
+# References
+
+- https://kubernetes.io/releases/patch-releases/#support-period
+- https://kubernetes.io/docs/reference/using-api/deprecation-guide/
+- https://endoflife.date/kubernetes
+
