@@ -13,4 +13,4 @@
 - ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
 - ### [Community Issue Coordiantion](https://github.com/longhorn/longhorn/wiki/Community-Issue-Coordination)
 - ### [Member Task Priority](https://github.com/longhorn/longhorn/wiki/Member-Task-Priority)
-- ### [Dependency-Update-Policy](https://github.com/longhorn/longhorn/wiki/Dependency-Update-Policy)
+- ### [Dependency Update Policy](https://github.com/longhorn/longhorn/wiki/Dependency-Update-Policy)
