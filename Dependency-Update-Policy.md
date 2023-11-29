@@ -22,4 +22,5 @@ For each feature release, need to update the following dependencies.
 - https://kubernetes.io/releases/patch-releases/#support-period
 - https://kubernetes.io/docs/reference/using-api/deprecation-guide/
 - https://endoflife.date/kubernetes
+- https://github.com/longhorn/longhorn/issues/7001, https://github.com/longhorn/longhorn/issues/2757, https://github.com/longhorn/longhorn/issues/3891
 
