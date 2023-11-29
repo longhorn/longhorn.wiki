@@ -4,6 +4,7 @@ For each feature release, need to update the following dependencies.
 
 - Component container base image (ex: bci)
 - Kubernetes min version support
+  - This can be determined by the upstream Kubernetes support versions, Longhorn metrics info, Rancher downstream provisioned cluster version, or other factors. 
 - CSI sidecar versions 
 - Go version
 - Kubernetes library versions
