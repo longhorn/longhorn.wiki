@@ -8,7 +8,6 @@
    - Online replica rebuilding (full rebuilding)
    - Volume Live Upgrade
    - Volume Live Migration*
-1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
@@ -49,6 +48,10 @@
 ## Longhorn v1.9 (Q2 2025)
 
 1. Longhorn Engine v2 Sharding - GA
+
+## Backlog
+
+1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 
 # Previous releases
 
