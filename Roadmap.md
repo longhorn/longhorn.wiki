@@ -20,7 +20,7 @@
 
 ## Longhorn v1.7 (Q2 2024)
 
-1. S3 Gateway - GA
+1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 1. Longhorn Engine v2 - Experimental
     - Online replica rebuilding (delta rebuilding)
     - Backing image*
@@ -48,10 +48,6 @@
 ## Longhorn v1.9 (Q2 2025)
 
 1. Longhorn Engine v2 Sharding - GA
-
-## Backlog
-
-1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 
 # Previous releases
 
