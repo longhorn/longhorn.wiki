@@ -2,12 +2,13 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. [Longhorn Engine v2 - Preview](https://github.com/longhorn/longhorn/issues/6229)
+1. [Longhorn Data Engine v2 - Preview](https://github.com/longhorn/longhorn/issues/6229)
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
    - Volume Live Upgrade
    - Volume Live Migration*
+1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
