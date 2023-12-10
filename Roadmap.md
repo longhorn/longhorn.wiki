@@ -8,13 +8,13 @@
    - Online replica rebuilding (full rebuilding)
    - Volume Live Upgrade
    - Volume Live Migration*
-1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
+1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
 # Planned Releases
 
