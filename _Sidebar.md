@@ -11,7 +11,7 @@
 - ### [Dependency Update Policy](https://github.com/longhorn/longhorn/wiki/Dependency-Update-Policy)
 - ### [Deprecation Policy](https://github.com/longhorn/longhorn/wiki/Deprecation-Policy)
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
-- ### [Version Update Policy] (https://github.com/longhorn/longhorn/wiki/Version-Update-Policy)
+- ### [Version Update Policy](https://github.com/longhorn/longhorn/wiki/Version-Update-Policy)
 
 - ------------
 - ### [Development Conventions](https://github.com/longhorn/longhorn/wiki/Development-Conventions)
