@@ -1,6 +1,6 @@
 # Longhorn Setting Update
 
-## Helm Chart & Deployment Manifest Update
+## Update Helm Chart & Deployment Manifest
 For each value, we need to
 
 - Add the value to [`questions.yaml`](https://github.com/longhorn/longhorn/blob/master/chart/questions.yaml) like the following example
@@ -31,7 +31,7 @@ For each value, we need to
 
 - Then, regenerate the deployment manifest by executing [scripts/generate-longhorn-yaml.sh](https://github.com/longhorn/longhorn/blob/master/scripts/generate-longhorn-yaml.sh).
 
-## Generate Chart README
+## Update Chart README
 
 We use [helm-doc](https://github.com/norwoodj/helm-docs) to generate README with a template. It will generate the table of values from the `values.yaml`.
 
