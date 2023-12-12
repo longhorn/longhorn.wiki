@@ -1,6 +1,6 @@
-# Helm Chart
+# Longhorn Setting Update
 
-## Values
+## Helm Chart & Deployment Manifest Update
 For each value, we need to
 
 - Add the value to [`questions.yaml`](https://github.com/longhorn/longhorn/blob/master/chart/questions.yaml) like the following example
@@ -29,26 +29,23 @@ For each value, we need to
 
 - Update the setting in [`default-setting.yaml`](https://github.com/longhorn/longhorn/blob/master/chart/templates/default-setting.yaml)
 
-- Then, regenerate deployment manifest by executing [scripts/generate-longhorn-yaml.sh](https://github.com/longhorn/longhorn/blob/master/scripts/generate-longhorn-yaml.sh).
+- Then, regenerate the deployment manifest by executing [scripts/generate-longhorn-yaml.sh](https://github.com/longhorn/longhorn/blob/master/scripts/generate-longhorn-yaml.sh).
 
-## Generate README
+## Generate Chart README
 
-We use [helm-doc](https://github.com/norwoodj/helm-docs) to generate README with template. It will generate the table of values from the `values.yaml`.
+We use [helm-doc](https://github.com/norwoodj/helm-docs) to generate README with a template. It will generate the table of values from the `values.yaml`.
 
-You can generate the README by using script
+You can generate the README by using the script, and then update https://github.com/longhorn/longhorn/blob/<version>/chart/README.md. https://github.com/longhorn/charts will be updated automatically during the release.
 ```
 $ ./scripts/helm-docs.sh
 ```
 
 ## Update Official Document
-For longhorn system settings values, you can then describe it in more detail in **Settings Reference** in official site [link](https://longhorn.io/docs)
 
+### Update Setting Page
 
-## Update Website
+For Longhorn system settings values, you can then describe it in more detail in **Settings Reference** on the official site [here](https://longhorn.io/docs)
 
-After generate README, copy the values part to website repo `content/docs/{VERSION}/references/helm-values.md`
+### Update Chart Value Page
 
-## Chart Repo
-
-We have another repo for official chart release: https://github.com/longhorn/charts
-When releasing, we use a script to sync the content from longhorn/longhorn repo to this chart repo, so we don't have to create a PR manually to update the content here.
+After generating the README, copy the values part to the website repo `content/docs/{VERSION}/references/helm-values.md`.
