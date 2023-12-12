@@ -1,5 +1,5 @@
 # Kubernetes Version Update
-* Do not raise the minimum version of Kubernetes until our new features rely on a specific minimum K8s version. This is an example for how to select a new min K8s version when we have to bump it https://github.com/longhorn/longhorn/issues/3891#issuecomment-1131258472
+* Do not raise the minimum version of Kubernetes until our new features rely on a specific minimum K8s version. This is an example of how to select a new min K8s version when we have to bump it https://github.com/longhorn/longhorn/issues/3891#issuecomment-1131258472
 * Continue mentioning the minimum version as usual (it's 1.21 now) but only test the actively supported K8s versions (1.26, 1.27, 1.28 now).
 * This can provide QA with a clear idea of what they should test. Align with the upstream.
 * Update documentation with all versions we support, but highlight the versions that will be verified in each release as an OS distribution.
@@ -9,6 +9,6 @@
 * Update the versions of maintained releases as needed, particularly for CVE resolution.
 * Update Kubernetes client libraries independently of the minimum version. It was assumed to be backward-compatible.
 
-# Golang Versoin Update
+# Golang Version Update
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
