@@ -11,9 +11,10 @@
 - ### [Dependency Update Policy](https://github.com/longhorn/longhorn/wiki/Dependency-Update-Policy)
 - ### [Deprecation Policy](https://github.com/longhorn/longhorn/wiki/Deprecation-Policy)
 - ### [Test Automation Strategy](https://github.com/longhorn/longhorn/wiki/Test-Automation-Strategy)
-- ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
+- ### [Version Update Policy] (https://github.com/longhorn/longhorn/wiki/Version-Update-Policy)
 
 - ------------
 - ### [Development Conventions](https://github.com/longhorn/longhorn/wiki/Development-Conventions)
+- ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
 - ### [Member Task Priority](https://github.com/longhorn/longhorn/wiki/Member-Task-Priority)
