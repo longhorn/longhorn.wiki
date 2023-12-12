@@ -14,7 +14,7 @@
 - ### [Version Update Policy](https://github.com/longhorn/longhorn/wiki/Version-Update-Policy)
 
 - ------------
-- ### [Development Conventions](https://github.com/longhorn/longhorn/wiki/Development-Conventions)
+- ### [Development](https://github.com/longhorn/longhorn/wiki/Development)
 - ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
 - ### [Member Task Priority](https://github.com/longhorn/longhorn/wiki/Member-Task-Priority)
