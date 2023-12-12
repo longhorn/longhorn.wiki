@@ -1,5 +1,5 @@
 ## Longhorn Wiki
-- ### [Release Known Issues](https://github.com/longhorn/longhorn/wiki/Outstanding-Known-Issues-of-Releases)
+- ### [Release Known Issues](https://github.com/longhorn/longhorn/wiki/Release-Known-Issues)
 - ### [Release Schedule & Support](https://github.com/longhorn/longhorn/wiki/Release-Schedule-&-Support)
 - ### [Release Test Plans](https://github.com/longhorn/longhorn/wiki/Release-Test-Plans)
 - ### [Roadmap](https://github.com/longhorn/longhorn/wiki/Roadmap)
