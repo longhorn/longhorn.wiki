@@ -12,3 +12,7 @@
 # Golang Version Update
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
+
+# CSI Sidecar Version Update
+* Continue updating the versions for new feature releases.
+* Update the versions of maintained releases as needed, especially for CVE resolution.
