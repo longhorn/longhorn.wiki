@@ -20,7 +20,6 @@
 
 ## Longhorn v1.7 (Q2 2024)
 
-1. [Object Storage Volume - Experimental](https://github.com/longhorn/longhorn/issues/4154)
 1. Longhorn Engine v2 - Experimental
     - Online replica rebuilding (delta rebuilding)
     - Backing image*
