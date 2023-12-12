@@ -1,3 +1,3 @@
 * [Longhorn Setting Update](https://github.com/longhorn/longhorn/wiki/Longhorn-Setting-Update)
-* [Update Longhorn CRD](How-to-update-Longhorn-CRD)
+* [Longhorn CRD Update](https://github.com/longhorn/longhorn/wiki/Longhorn-CRD-Update)
 * [Code Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
