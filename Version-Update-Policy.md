@@ -4,11 +4,11 @@
 * This can provide QA with a clear idea of what they should test. Align with the upstream.
 * Update documentation with all versions we support, but highlight the versions that will be verified in each release as an OS distribution.
 
-# Kubernetes Dependent Library Update
+# Kubernetes Dependent Library Version Update
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, particularly for CVE resolution.
 * Update Kubernetes client libraries independently of the minimum version. It was assumed to be backward-compatible.
 
-# Golang version update
+# Golang Versoin Update
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
