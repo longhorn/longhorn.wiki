@@ -1,5 +1,5 @@
 # Kubernetes Version Update
-* Do not raise the minimum version of Kubernetes until our new features rely on a specific minimum K8s version.
+* Do not raise the minimum version of Kubernetes until our new features rely on a specific minimum K8s version. This is an example for how to select a new min K8s version when we have to bump it https://github.com/longhorn/longhorn/issues/3891#issuecomment-1131258472
 * Continue mentioning the minimum version as usual (it's 1.21 now) but only test the actively supported K8s versions (1.26, 1.27, 1.28 now).
 * This can provide QA with a clear idea of what they should test. Align with the upstream.
 * Update documentation with all versions we support, but highlight the versions that will be verified in each release as an OS distribution.
