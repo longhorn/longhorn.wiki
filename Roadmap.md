@@ -6,7 +6,7 @@
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
-   - Volume Live Upgrade
+   - Volume Live Upgrade*
    - Volume Live Migration*
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
