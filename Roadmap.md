@@ -12,6 +12,8 @@
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
+1. [Node Drain Policy Improvement](https://github.com/longhorn/longhorn/issues/2238)
+1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
 
 # Planned Releases
 
