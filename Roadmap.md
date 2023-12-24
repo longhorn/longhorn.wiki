@@ -2,7 +2,7 @@
 
 ## Longhorn v1.6 (Q4 2023)
 
-1. [Longhorn Data Engine v2 - Preview](https://github.com/longhorn/longhorn/issues/6229)
+1. Longhorn Data Engine v2 - Preview
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
@@ -14,13 +14,12 @@
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
-1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
 # Planned Releases
 
 ## Longhorn v1.7 (Q2 2024)
 
-1. Longhorn Engine v2 - Experimental
+1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
     - Online replica rebuilding (delta rebuilding)
     - Backing image*
     - Disaster Recovery Volume
@@ -38,7 +37,8 @@
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)*
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
-1. Backing Image based Volume Encryption
+1. Backing Image-based Volume Encryption
+1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
 ## Longhorn v1.8 (Q4 2024)
 
