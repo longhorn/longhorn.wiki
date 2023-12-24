@@ -6,8 +6,6 @@
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
-   - Volume Live Upgrade*
-   - Volume Live Migration*
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
@@ -20,8 +18,10 @@
 ## Longhorn v1.7 (Q2 2024)
 
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
+    - Volume Live Upgrade
+    - Volume Live Migration
     - Online replica rebuilding (delta rebuilding)
-    - Backing image*
+    - Backing image
     - Disaster Recovery Volume
     - Zero-copy Clone
     - TRIM
