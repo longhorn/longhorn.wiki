@@ -3,10 +3,10 @@
 ## Longhorn v1.6 (Q4 2023)
 
 1. Longhorn Data Engine v2 - Preview
-   - Snapshot & Revert
-   - Backup & Restore
-   - Non-disruptive volume during IM pod restart
-   - ARM64 Support
+   - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
+   - [Backup & Restore](https://github.com/longhorn/longhorn/issues/6138)
+   - [Non-disruptive volume during IM pod restart](https://github.com/longhorn/longhorn/issues/7357)
+   - [ARM64 Support](https://github.com/longhorn/longhorn/issues/6021)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
