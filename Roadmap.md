@@ -5,7 +5,6 @@
 1. Longhorn Data Engine v2 - Preview
    - Snapshot & Revert
    - Backup & Restore
-   - Online replica rebuilding (full rebuilding)
    - Non-disruptive volume during IM pod restart
    - ARM64 Support
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
