@@ -6,7 +6,8 @@
    - Snapshot & Revert
    - Backup & Restore
    - Online replica rebuilding (full rebuilding)
-   - Non-Disruptive volume during IM pod restart
+   - Non-disruptive volume during IM pod restart
+   - ARM64 Support
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
