@@ -7,12 +7,10 @@
    - [Backup & Restore](https://github.com/longhorn/longhorn/issues/6138)
    - [Non-disruptive volume during IM pod restart](https://github.com/longhorn/longhorn/issues/7357)
    - [ARM64 Support](https://github.com/longhorn/longhorn/issues/6021)
-1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
 1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
-1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Node Drain Policy Improvement](https://github.com/longhorn/longhorn/issues/2238)
 1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
 
@@ -39,6 +37,8 @@
    - Soft/Hard anti-affinity option for the volume group
 1. Backing Image-based Volume Encryption
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
+1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 
 ## Longhorn v1.8 (Q4 2024)
 
