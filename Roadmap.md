@@ -12,6 +12,7 @@
 1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
 1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
 1. [Node Drain Policy Improvement](https://github.com/longhorn/longhorn/issues/2238)
+1. [Snapshot Space Management](https://github.com/longhorn/longhorn/issues/6563)
 1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
 
 # Planned Releases
