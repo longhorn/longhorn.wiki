@@ -1,4 +1,42 @@
-# Libraries
+# Domains
+
+## Primary Domains
+
+* Install & Upgrade & Component Deployment - All
+* Kubernetes related & Node status change (drain, node down, kubelet, etc) - _**Phan, Eric, Jack, James Lu**_
+* Volume core functions
+  * v1 data engine - All (primary: _**Phan, Eric, Chinya, Jack**_)
+  * v2 data engine - _**Derek, Shuo, Damiano**_, James M.
+* Share manager - _**James M.**_, Derek
+* CSI - All (primary: _**Phan, Eric, Derek, Shuo, Chinya**_)
+* Volume & Backing image Backup & Restore - _**Jack, Derek, Shuo, Phan**_
+* System Backup & Restore - _**Chinya**_
+* Backing image - _**Jack**_, Shuo
+* Monitoring: _**Chinya, Phan**_
+* Platforms: _**Chinya**_
+* Support: All (primary: _**Phan, Eric, James M. Derek, Shuo, James Lu, Jack Lin**_)
+* Security - _**Chinya**_
+* Community Contribution - _**James Lu**_
+* Performance - _**Derek, Shuo, Phan, Damiano**_
+* Rancher integration - _**James Lu & Phan**_
+* Infra: _**Yang Chiu**_
+* Test Automation: _**Yang Chiu, Roger, Chris**_
+* Test Coverage: All (primary: _**QAs**_)
+
+# Repos
+
+## Entry
+
+- https://github.com/longhorn/longhorn 
+
+## Components
+
+- https://github.com/longhorn/longhorn-manager
+- https://github.com/longhorn/longhorn-instance-manager
+- https://github.com/longhorn/longhorn-share-manager
+- https://github.com/longhorn/backing-image-manager
+
+## Libraries
 
 - https://github.com/longhorn/longhorn-engine
 - https://github.com/longhorn/longhorn-spdk-engine
@@ -8,7 +46,7 @@
 - https://github.com/longhorn/backupstore
 - https://github.com/longhorn/sparse-tools
 
-# 3rd-party Dependencies
+## 3rd-party Dependencies
 
 - https://github.com/rancher/liblonghorn
 - https://github.com/rancher/tgt
@@ -20,37 +58,8 @@
 - https://github.com/rancher/wrangler
 - https://github.com/rancher/lasso 
 
-# Test & Infra
+## Test, Infra, Doc
 
-- https://github.com/longhorn/infra
 - https://github.com/longhorn/longhorn-tests
+- https://github.com/longhorn/infra
 - https://github.com/longhorn/website
-
-# Features
-
-* Install & Upgrade & Component Deployment - all
-* Kubernetes node drain - Phan, Eric, Jack, James Lu
-* Volume core functions
-  * v1 data engine - all (primary: Phan, Chinya, Eric)
-  * v2 data engine - Derek, Shuo, Damiano
-* Share manager - James M, Derek
-* CSI - all (primary: Phan, Eric, Derek, Shuo)
-* Backup & Restore - Jack, 
-* System Backup & Restore - Chinya
-* Backing image - Jack, Shuo
-* Monitoring: Chinya, Phan
-* Platforms: Chinya
-
-# Misc
-
-* Security - Chinya
-* Community contribution - James Lu
-* Performance - Derek, Shuo, Phan, Damiano
-* Rancher integration - James Lu & Phan
-* QA - Yang, Roger, Chris, Khushboo
-* Infra: Yang Chiu
-* Test Automation: Yang Chiu
-* Test Coverage: Khushuboo
-
-
-
