@@ -46,7 +46,7 @@
 - https://github.com/longhorn/backupstore
 - https://github.com/longhorn/sparse-tools
 
-## 3rd-party Dependencies
+## 3rd-party Dependencies (local)
 
 - https://github.com/rancher/liblonghorn
 - https://github.com/rancher/tgt
