@@ -18,3 +18,4 @@
 - ### [Issue Management](https://github.com/longhorn/longhorn/wiki/Issue-Management)
 - ### [Performance Benchmark](https://github.com/longhorn/longhorn/wiki/Performance-Benchmark)
 - ### [Member Task Priority](https://github.com/longhorn/longhorn/wiki/Member-Task-Priority)
+- ### [Domain Experts](https://github.com/longhorn/longhorn/wiki/Domain-Experts)
