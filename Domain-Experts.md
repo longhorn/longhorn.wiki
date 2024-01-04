@@ -3,11 +3,11 @@
 ## Primary Domains
 
 * Install & Upgrade & Component Deployment - All
-* Kubernetes related & Node status change (drain, node down, kubelet, etc) - _**Phan, Eric, Jack, James Lu**_
-* Volume core functions
+* Kubernetes related & Node Status Change (drain, node down, kubelet, etc) - _**Phan, Eric, Jack, James Lu**_
+* Volume Core Functions
   * v1 data engine - All (primary: _**Phan, Eric, Chinya, Jack**_)
   * v2 data engine - _**Derek, Shuo, Damiano**_, James M.
-* Share manager - _**James M.**_, Derek
+* Share Manager - _**James M.**_, Derek
 * CSI - All (primary: _**Phan, Eric, Derek, Shuo, Chinya**_)
 * Volume & Backing image Backup & Restore - _**Jack, Derek, Shuo, Phan**_
 * System Backup & Restore - _**Chinya**_
