@@ -25,6 +25,7 @@ All members should be familiar with all components and features. However, for ea
 
 # Misc
 
+* Security - Chinya
 * Community contribution - James Lu
 * Performance - Derek, Shuo, Phan
 * Rancher chart - James Lu
