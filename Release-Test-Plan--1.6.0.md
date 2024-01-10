@@ -16,6 +16,7 @@ Contributor is testing: Chris, Yang, Roger, Khushboo
 |Title                                                                                                                                |suite                           |Assignee   |Comment|
 |-------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-----------|-------|
 |Benchmark Testing                                                                                                                    |Performance                |Yang Chiu  |       |
+|Upgrade performance testing                                                                                                                   |Performance                |Yang Chiu  |       |
 |"[#1404](https://github.com/longhorn/longhorn/issues/1404) test backup functionality on google cloud and other s3 interop providers."|Backup and Restore              |Roger Yao  |       |
 |Storage Network Test                                                                                                                 |Basic Operations                |Yang Chiu  |       |
 |Cluster using customize kubelet root directory                                                                                       |Environment                     |Roger Yao  |       |
