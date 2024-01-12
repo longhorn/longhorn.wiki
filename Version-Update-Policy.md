@@ -18,7 +18,7 @@
 * Update the versions of maintained releases as needed, especially for CVE resolution.
 
 # OS Distro Version Update
-* Distros at least needed to verify
+* Distros to verify
   * Ubuntu
   * SLES
   * SLE Micro
