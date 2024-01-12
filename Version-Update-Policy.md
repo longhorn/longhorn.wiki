@@ -16,3 +16,14 @@
 # CSI Sidecar Version Update
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
+
+# OS Distro Version Update
+* Distros at least needed to verify
+  * Ubuntu
+  * SLES
+  * SLE Micro
+  * RHEL
+  * Oracle Linux
+  * Rocky Linux
+  * Talos Linux
+* To ensure efficient testing, we will be focusing on verifying the recent major/minor version (9) as our top priority. For instance, for Longhorn 1.6, we will prioritize testing RHEL 9.3 instead of 8.9 in v1.6. If there are requests to verify other versions in the future, we will address them as they come.
