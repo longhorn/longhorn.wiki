@@ -6,7 +6,7 @@ The purpose of this document is to provide Longhorn developers with a set of com
 
 # Instructions
 
-1. Ensure you have OpenSSL v3 installed. Older versions of OpenSSL may not have all of the below flags. (The workstation used to generate these instructions is running openSUSE Leap v15.4, which does NOT come with OpenSSL v3 pre-installed.
+1. Ensure you have OpenSSL v3 installed. Older versions of OpenSSL may not have all of the below flags. (The workstation used to generate these instructions is running openSUSE Leap v15.4, which does NOT come with OpenSSL v3 pre-installed.)
 
 ```
 --> openssl version
