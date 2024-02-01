@@ -2,6 +2,10 @@ This page is used for tracking outstanding regression issues found in the offici
 - Those issues of each release will be planned to fix in the upcoming patch release. 
 - The workaround for each issue will be provided in the issue comment if possible.
 
+# [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
+
+TBU
+
 # [v1.5.3](https://github.com/longhorn/longhorn/releases/tag/v1.5.3)
 
 - [[BUG] Deadlock for RWX volume if an error occurs in its share-manager pod #7183](https://github.com/longhorn/longhorn/issues/7183)
