@@ -1,22 +1,5 @@
 # Upcoming Releases
 
-## Longhorn v1.6 (Q4 2023)
-
-1. Longhorn Data Engine v2 - Preview
-   - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
-   - [Backup & Restore](https://github.com/longhorn/longhorn/issues/6138)
-   - [Non-disruptive volume during IM pod restart](https://github.com/longhorn/longhorn/issues/7357)
-   - [ARM64 Support](https://github.com/longhorn/longhorn/issues/6021)
-1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
-1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
-1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
-1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
-1. [Node Drain Policy Improvement](https://github.com/longhorn/longhorn/issues/2238)
-1. [Snapshot Space Management](https://github.com/longhorn/longhorn/issues/6563)
-1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
-
-# Planned Releases
-
 ## Longhorn v1.7 (Q2 2024)
 
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
@@ -41,6 +24,8 @@
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 
+# Planned Releases
+
 ## Longhorn v1.8 (Q4 2024)
 
 1. Longhorn Engine v2 - GA
@@ -54,6 +39,21 @@
 1. Longhorn Engine v2 Sharding - GA
 
 # Previous releases
+
+## Longhorn v1.6 (Q4 2023)
+
+1. Longhorn Data Engine v2 - Preview
+   - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
+   - [Backup & Restore](https://github.com/longhorn/longhorn/issues/6138)
+   - [Non-disruptive volume during IM pod restart](https://github.com/longhorn/longhorn/issues/7357)
+   - [ARM64 Support](https://github.com/longhorn/longhorn/issues/6021)
+1. [Block Volume Encryption](https://github.com/longhorn/longhorn/issues/4883)
+1. [Talos Support](https://github.com/longhorn/longhorn/issues/3161)
+1. [OKD Support](https://github.com/longhorn/longhorn/issues/1831)
+1. [Backing Image Backup & Restore](https://github.com/longhorn/longhorn/issues/5821)
+1. [Node Drain Policy Improvement](https://github.com/longhorn/longhorn/issues/2238)
+1. [Snapshot Space Management](https://github.com/longhorn/longhorn/issues/6563)
+1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
 
 ## Longhorn v1.5 (Q2 2023)
 
