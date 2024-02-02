@@ -40,7 +40,7 @@
 
 # Previous releases
 
-## Longhorn v1.6 (Q4 2023)
+## Longhorn v1.6 (Q1 2024)
 
 1. Longhorn Data Engine v2 - Preview
    - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
