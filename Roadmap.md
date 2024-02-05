@@ -13,13 +13,13 @@
     - Expansion
     - Encryption
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-1. RWX Share Manager HA
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. RWX Share Manager HA
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)*
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
-1. Backing Image-based Volume Encryption
+1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
@@ -40,7 +40,7 @@
 
 # Previous releases
 
-## Longhorn v1.6 (Q1 2024)
+## Longhorn v1.6
 
 1. Longhorn Data Engine v2 - Preview
    - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
@@ -55,7 +55,7 @@
 1. [Snapshot Space Management](https://github.com/longhorn/longhorn/issues/6563)
 1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
 
-## Longhorn v1.5 (Q2 2023)
+## Longhorn v1.5
 
 1. [Longhorn Engine v2 base on SPDK - Preview](https://github.com/longhorn/longhorn/issues/5751)
 1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
