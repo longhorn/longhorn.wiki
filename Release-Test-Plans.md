@@ -11,6 +11,7 @@ For example:
 
 ## Test Plans
 
+* [1.5.4](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan--1.5.4) 
 * [1.6.0](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan--1.6.0) ✅
 * [1.5.3](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan---1.5.3) ✅
 * [1.5.2](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan---1.5.2) ✅
