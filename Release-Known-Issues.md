@@ -4,7 +4,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
 
-TBU
+[[BUG] Deadlock is possible in v1.6.0 instance manager](https://github.com/longhorn/longhorn/issues/7919)
 
 # [v1.5.3](https://github.com/longhorn/longhorn/releases/tag/v1.5.3)
 
