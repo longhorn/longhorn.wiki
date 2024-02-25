@@ -36,7 +36,7 @@
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
 
-## Longhorn v1.9 (Q2 2025)
+## Longhorn v1.9 (March 2025)
 
 1. Longhorn Engine v2 Sharding - Experimental
 1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
@@ -44,7 +44,7 @@
 
 # Previous releases
 
-## Longhorn v1.6 (Feburary 2024)
+## Longhorn v1.6 (February 2024)
 
 1. Longhorn Data Engine v2 - Preview
    - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
@@ -59,7 +59,7 @@
 1. [Snapshot Space Management](https://github.com/longhorn/longhorn/issues/6563)
 1. [Non-Disruptive Volume-related Setting Update](https://github.com/longhorn/longhorn/issues/7173)
 
-## Longhorn v1.5
+## Longhorn v1.5 (July 2023)
 
 1. [Longhorn Engine v2 base on SPDK - Preview](https://github.com/longhorn/longhorn/issues/5751)
 1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
@@ -74,7 +74,7 @@
 1. [Kubernetes Upgrade Node Drain Policy](https://github.com/longhorn/longhorn/issues/5549)
 1. [Snapshot Delete/Cleanup Recurring Jobs](https://github.com/longhorn/longhorn/issues/3836)
 
-## Longhorn v1.4
+## Longhorn v1.4 (December 2022)
 
 1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
@@ -94,7 +94,7 @@
 1. RWX support - GA
 1. ARM64 support - GA
 
-## Longhorn v1.3
+## Longhorn v1.3 (June 2022)
 
 1. CSI Snapshot support for Longhorn snapshot
 1. Kubernetes native API support w/ Admission and Conversion Webhooks
@@ -106,27 +106,27 @@
 1. Public Cloud managed Kubernetes Cluster support
 1. s390x support (experimental)
 
-## Longhorn v1.2
+## Longhorn v1.2 (September 2021)
 
 1. Encryption.
     1. At rest, in transit, and backup.
 1. Backing image support
-    1. Including upload and create a backing image from a volume.
+    1. Including uploading and creating a backing image from a volume.
 1. Volume clone
 
 ## Longhorn v1.1
 
 1. More improvements to Kubernetes node failure handling.
     1. Implement automatic recovery for the StatefulSets.
-1. Automatically remove node when the node removed from Kubernetes.
+1. Automatically remove the node when the node is removed from Kubernetes.
 1. Support moving the disk to another node automatically, e.g. for AWS ASG.
-1. Rebuild based on existing replica after the node temporarily disconnected.
+1. Rebuild based on the existing replica after the node is temporarily disconnected.
 1. Pause replica rebuild for server maintenance
 1. Replica eviction for the nodes/disks.
 1. Native RWX support, via NFS
 1. Performance metrics, including Prometheus support.
 1. Alert and notification
-1. CSI snapshotter support
-1. Support `Data Locality` option to always keep a replica local to the engine
-1. Improvement performance via removing revision counter
+1. CSI snapshooter support
+1. Support the `Data Locality` option always to keep a replica local to the engine
+1. Improvement performance via removing the revision counter
 1. ARM support (experimental).
