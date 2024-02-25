@@ -25,7 +25,7 @@
 
 ## Longhorn v1.8 (November 2024)
 
-1. Longhorn Engine v2 - GA(*)
+1. Longhorn Engine v2 - GA (* release cadence changes from 6 to 4 months and this could be uncertain)
    - Encryption
    - Disaster Recovery Volume
 1. Longhorn Engine v2 - Sharding - Experimental
