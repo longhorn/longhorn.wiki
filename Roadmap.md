@@ -12,7 +12,7 @@
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)*
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)
