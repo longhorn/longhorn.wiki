@@ -35,6 +35,7 @@
    - New frontend protocol
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
+1. Distro Support (SLE Micro, Talos, OKD)
 
 ## Longhorn v1.9 (March 2025)
 
