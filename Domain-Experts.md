@@ -22,6 +22,9 @@
 * Infra: _**Yang Chiu**_
 * Test Automation: _**Yang Chiu, Roger, Chris**_
 * Test Coverage: All (primary: _**QAs**_)
+* Performance & Benchmark: _**Derek, Phan**_
+* Metrics & Monitoring: _**Phan, Chinya**_
+* Stability: _**Eric, Shuo, Derek, Phan, Chinya**_
 
 # Repos
 
