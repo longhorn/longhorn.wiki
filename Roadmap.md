@@ -28,7 +28,7 @@
    - Encryption
    - Disaster Recovery Volume
    - Zero-copy Clone (* behavior could be different from v1)
-1. Longhorn Engine v2 - Sharding - Experimental
+1. Longhorn Engine v2 - Sharding - *Experimental
 1. RWX Share Manager HA - GA
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Longhorn Engine v1 - Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
