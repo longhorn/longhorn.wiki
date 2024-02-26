@@ -7,7 +7,6 @@
     - Volume Live Migration
     - Online replica rebuilding (delta rebuilding)
     - Backing image volume
-    - Zero-copy Clone
     - TRIM
     - Expansion
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
@@ -28,6 +27,7 @@
 1. Longhorn Engine v2 - GA (* release cadence changes from 6 to 4 months and this could be uncertain)
    - Encryption
    - Disaster Recovery Volume
+   - Zero-copy Clone
 1. Longhorn Engine v2 - Sharding - Experimental
 1. RWX Share Manager HA - GA
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
