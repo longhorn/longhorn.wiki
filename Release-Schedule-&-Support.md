@@ -15,7 +15,7 @@ What is latest or stable release?
 
 # Release Support
 
-* For each official release including stable or non-stable releases, it's supported until it reaches EOL.
+* For each official release, including stable or non-stable releases, it's supported until it reaches EOL. The EOL period starts from the first stable version.
 * We encourage users to install or upgrade to a stable version of any release branch. Using non-stable versions in production is not encouraged, because they are good for evaluation and testing purposes. 
 
  
