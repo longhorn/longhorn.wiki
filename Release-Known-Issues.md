@@ -6,6 +6,10 @@ This page is used for tracking outstanding regression issues found in the offici
 
 - [[BUG] Deadlock is possible in v1.6.0 instance manager](https://github.com/longhorn/longhorn/issues/7919)
 
+# [v1.5.4](https://github.com/longhorn/longhorn/releases/tag/v1.5.4)
+
+TBU
+
 # [v1.5.3](https://github.com/longhorn/longhorn/releases/tag/v1.5.3)
 
 - [[BUG] Deadlock for RWX volume if an error occurs in its share-manager pod #7183](https://github.com/longhorn/longhorn/issues/7183)
