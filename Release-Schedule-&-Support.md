@@ -11,7 +11,6 @@ Longhorn has a consistent release plan with the following cadence:
 
 ## After 1.7
 
-* Two feature (major or minor release) releases per year in June and December.
 * Three feature releases per year in January-February (for KubeCon Europe), July-August (for KubeCon NA), and December-January.
 * A release that becomes stable will begin its one-year support cycle and extended six-month secure patch support until it reaches EOL.
 * After the first release of a release branch, it requires at most one to two months to make a release stable. 
