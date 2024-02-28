@@ -2,9 +2,21 @@
 
 Longhorn has a consistent release plan with the following cadence:
 
+## Before 1.7
+
 * Two feature (major or minor release) releases per year in June and December.
-* At least three months of patch support for the supported release branch until it reaches end-of-life (EOL).
-* A release that becomes stable will begin its support cycle until it reaches EOL.
+* A release that becomes stable will begin its one-year support cycle until it reaches EOL.
+* After the first release of a release branch, it requires at most one to two months to make a release stable. 
+* After the first stable release, it requires three months of patch release cadence for the release branch until it reaches end-of-life (EOL).
+
+## After 1.7
+
+* Two feature (major or minor release) releases per year in June and December.
+* Three feature releases per year in January-February (for KubeCon Europe), July-August (for KubeCon NA), and December-January.
+* A release that becomes stable will begin its one-year support cycle and extended six-month secure patch support until it reaches EOL.
+* After the first release of a release branch, it requires at most one to two months to make a release stable. 
+* After the first stable release, it requires three months of patch release cadence for the release branch until it reaches end-of-life (EOL).
+* After EOL, an extended three months of security patch release cadence is required for the EOL-supported release for an extra six months. 
 
 # Release Types
 
