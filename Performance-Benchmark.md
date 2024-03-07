@@ -21,7 +21,8 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 ![image](https://github.com/longhorn/longhorn/assets/12527233/0193ceea-9d4c-482b-8263-67a1b53cabd6)
 
 ### RWX Volume
-**share-manager Pod and workload Pod are not located on the same node**
+
+- share-manager Pod and workload Pod are not located on the same node
 
 ![image](https://github.com/longhorn/longhorn/assets/12527233/50d243dd-98b7-44a3-99ce-9ea06f27e28d)
 
@@ -35,7 +36,8 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 ![image](https://github.com/longhorn/longhorn/assets/12527233/589128fd-4fb0-4553-9799-cd4bf13c57c9)
 
 ### RWX Volume
-**share-manager Pod and workload Pod are not located on the same node**
+
+- share-manager Pod and workload Pod are not located on the same node
 
 ![image](https://github.com/longhorn/longhorn/assets/12527233/81947dd6-fde2-46bd-8940-cca0a7008c6a)
 
@@ -49,6 +51,11 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 ![image](https://github.com/longhorn/longhorn/assets/12527233/eb09e76d-2b3a-437f-88fd-9882230cc07e)
 
 
+### RWX Volume
+
+- share-manager Pod and workload Pod are not located on the same node
+
+![image](https://github.com/longhorn/longhorn/assets/12527233/a01f6e8f-09a2-4907-901f-cc0aaca994e1)
 
 
 # Reference
