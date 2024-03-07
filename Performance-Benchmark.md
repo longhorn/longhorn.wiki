@@ -31,7 +31,7 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 - v1.6.0
   - Machine: Dallas/m3.small.x86
   - OS: Rocky Linux 9 / 5.15.0
-  - Network throughput between nodes (tested by iperf over 60 seconds): 2## ## 5.0 Gbits/sec
+  - Network throughput between nodes (tested by iperf over 60 seconds): 25.0 Gbits/sec
 
   ![image](https://github.com/longhorn/longhorn/assets/12527233/eb09e76d-2b3a-437f-88fd-9882230cc07e)
 
