@@ -55,7 +55,8 @@ The benchmarking results are in [Performance Investigation: kbench tab]
 
 - share-manager Pod and workload Pod are not located on the same node
 
-![image](https://github.com/longhorn/longhorn/assets/12527233/5362d8e9-a079-4968-b5ed-c9592cc0e9e9)
+![image](https://github.com/longhorn/longhorn/assets/12527233/1e5800d5-6c7d-4636-8da2-d337fff30fbb)
+
 
 
 
