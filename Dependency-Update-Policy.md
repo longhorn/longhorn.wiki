@@ -8,6 +8,7 @@ For each feature release, need to update the following dependencies.
 - CSI sidecar versions 
 - Go version
 - Kubernetes library versions
+- Major, Minor, Patch, and Digest dependent libraries. Major and Minor dependency updates will be individually reviewed. 
 
 # Update Dependencies of Maintenance (Patch) Releases
 
@@ -19,6 +20,7 @@ For each feature release, need to update the following dependencies.
 - Kubernetes libs
 - CSI side car components
 - Go version
+- Patch and Digest dependent libraries.
 
 # References
 
