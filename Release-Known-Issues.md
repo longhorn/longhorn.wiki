@@ -4,8 +4,7 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
 
-- [[BUG] Deadlock is possible in v1.6.0 instance manager](https://github.com/longhorn/longhorn/issues/7919)
-- [[BUG] no Pending workload pods for volume xxx to be mounted](https://github.com/longhorn/longhorn/issues/8072)
+[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.1)
 
 # [v1.5.4](https://github.com/longhorn/longhorn/releases/tag/v1.5.4)
 
