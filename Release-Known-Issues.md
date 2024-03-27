@@ -2,6 +2,10 @@ This page is used for tracking outstanding regression issues found in the offici
 - Those issues of each release will be planned to fix in the upcoming patch release. 
 - The workaround for each issue will be provided in the issue comment if possible.
 
+# [v1.6.1](https://github.com/longhorn/longhorn/releases/tag/v1.6.1)
+
+[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.2)
+
 # [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
 
 [Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.1)
