@@ -25,6 +25,44 @@ Longhorn by default use `Info` for the logging level, since we rely on users' su
   - Standard library packages
   - Third-party packages
   - Local packages
+  - examples:
+	```
+		import (
+			// golang standard library packages such as "fmt", "path/filepath" and so on.
+			"context"
+			"fmt"
+			"path/filepath"
+			"strconv"
+
+			// third-party packages not related to k8s
+			"github.com/pkg/errors"
+			"github.com/sirupsen/logrus"
+			"go.uber.org/multierr"
+
+			// third-party packages without alias names related to k8s
+			corev1 "k8s.io/api/core/v1"
+
+			// third-party packages with alias names related to k8s
+			"k8s.io/kubernetes/pkg/controller"
+
+			// packages without alias names from longhorn components except for this repo 
+
+			// packages with alias names from longhorn components except for this repo 
+			imapi "github.com/longhorn/longhorn-instance-manager/pkg/api"
+			imclient "github.com/longhorn/longhorn-instance-manager/pkg/client"
+			immeta "github.com/longhorn/longhorn-instance-manager/pkg/meta"
+			imutil "github.com/longhorn/longhorn-instance-manager/pkg/util"
+			lhutils "github.com/longhorn/go-common-libs/utils"
+
+			// packages without alias names from this repo
+			"github.com/longhorn/longhorn-manager/datastore"
+			"github.com/longhorn/longhorn-manager/types"
+
+			// packages with alias names from this repo
+			longhorn "github.com/longhorn/longhorn-manager/k8s/pkg/apis/longhorn/v1beta2"
+		)
+	```
+
 - **Group Packages Thematically:** See [example](https://github.com/longhorn/longhorn-manager/blob/acb922ecda34c1777eaa10b65effc886cc4fcd93/controller/controller_manager.go#L14-L18)
 - **Group Aliased Packages:** If you alias any packages, import them immediately after the original package import and separate them with a blank line. See [example](https://github.com/longhorn/longhorn-manager/blob/acb922ecda34c1777eaa10b65effc886cc4fcd93/controller/controller_manager.go#L14-L23).
 - **Maintain Consistency:** Check the project codebase to identify the package import pattern.
