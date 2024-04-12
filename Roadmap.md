@@ -3,20 +3,20 @@
 ## Longhorn v1.7 (July 2024)
 
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
+    - [Online replica rebuilding (delta rebuilding)](https://github.com/longhorn/longhorn/issues/7199)
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
     - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/8030)
-    - [Online replica rebuilding (delta rebuilding)](https://github.com/longhorn/longhorn/issues/7199)
     - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
-    - [TRIM](https://github.com/longhorn/longhorn/issues/7534)
+    - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
-1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
+1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)
-1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) (*This depended on the status of backup library refactoring)
 
