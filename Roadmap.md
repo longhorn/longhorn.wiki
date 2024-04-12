@@ -3,12 +3,12 @@
 ## Longhorn v1.7 (July 2024)
 
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
-    - Volume Live Upgrade
-    - Volume Live Migration
-    - Online replica rebuilding (delta rebuilding)
-    - Backing image volume
-    - TRIM
-    - Expansion
+    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
+    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/8030)
+    - [Online replica rebuilding (delta rebuilding)](https://github.com/longhorn/longhorn/issues/7199)
+    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
+    - [TRIM](https://github.com/longhorn/longhorn/issues/7534)
+    - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
