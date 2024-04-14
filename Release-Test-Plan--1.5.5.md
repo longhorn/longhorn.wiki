@@ -7,3 +7,4 @@ Contributor is testing: Chris, Yang, Roger, Khushboo
 **Test plan is being done and tracked on QASE, below is the Link to access the live report**
 
 ### Test with v1.5.5-rc1 : https://app.qase.io/run/LH/dashboard/18
+### Test with v1.5.5-rc2 : https://app.qase.io/run/LH/dashboard/19
