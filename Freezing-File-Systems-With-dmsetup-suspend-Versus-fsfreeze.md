@@ -2,6 +2,8 @@
 
 * [Purpose](#purpose)
 * [Kernel code executed by either command](#kernel-code-executed-by-either-command)
+* [Other investigation questions](#other-investigation-topics)
+  * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device?)
 
 # Purpose
 
@@ -49,3 +51,7 @@ TODO
 ### fsfreeze -f
 
 TODO
+
+# Other investigation questions
+
+## Does dmsetup suspend freeze all file systems on a block device?
