@@ -222,7 +222,7 @@ umount: /mnt/test: target is busy.
 /mnt/test/file:      root       8214 F.... dd
 ```
 
-### Chart
+### Matrix
 
 Environment            | Result
 -----------            | ------
