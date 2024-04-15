@@ -1,3 +1,5 @@
+# Contents
+
 * [Purpose](#purpose)
 
 # Purpose
