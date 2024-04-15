@@ -1,7 +1,7 @@
 # Contents
 
 * [Purpose](#purpose)
-* [File system interactions](#file-system-interactions)
+* [Kernel code executed by either command](#kernel-code-executed-by-either-command)
 
 # Purpose
 
@@ -13,7 +13,7 @@ The decision was made to pursue the `fsfreeze` in the short term if it could be 
 
 This page serves as a location to document the ongoing investigation into this potential issue.
 
-# File system interactions
+# Kernel code executed by either command
 
 ## Test methodology
 
