@@ -123,6 +123,82 @@ while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e freez
       * `dd` remains stuck in uninterruptible sleep (the D state) and cannot be killed.
       * The file system cannot be unmounted.
 
+## Results
+
+### Typical failure
+
+These results are for an ext4 file system in the Ubuntu environment with `fsfreeze -f`.
+
+Some numbers from the dirty page cache monitor before `fsfreeze -f`:
+
+```
+Dirty:            585920 kB
+Dirty:            540712 kB
+Dirty:            507844 kB
+```
+
+Stuck processes during the two minute iSCSI timeout window:
+
+```
+   8214    5585    8214 root     D+   42.8 dd              percpu_rwsem_wait
+   8362    7281    8362 root     D+    0.0 fsfreeze        wb_wait_for_completion
+```
+
+Some numbers from the dirty page cache monitor while stuck:
+
+```
+Dirty:            409608 kB
+Dirty:            409608 kB
+Dirty:            409608 kB
+```
+
+`fsfreeze -f` looks to have completed successfully AFTER I/O errors (paused for two minutes):
+
+```
+[root@eweber-engine-test eweber]# fsfreeze -f /mnt/test
+[root@eweber-engine-test eweber]# echo $?
+0
+```
+
+Single stuck process after fsfreeze became unstuck:
+
+```
+   8214    5585    8214 root     D+    5.4 dd              percpu_rwsem_wait
+```
+
+Can supposedly unfreeze.
+
+```
+[root@eweber-engine-test eweber]# fsfreeze -u /mnt/test
+[root@eweber-engine-test eweber]# echo $?
+0
+```
+
+Cannot kill `dd`:
+
+```
+[root@eweber-engine-test eweber]# ps -ef | grep " dd "
+root        8214    5585  3 22:19 pts/1    00:00:09 dd of=/mnt/test/file if=/dev/urandom bs=16M
+root       13403    7281  0 22:24 pts/4    00:00:00 grep --color=auto  dd 
+
+[root@eweber-engine-test eweber]# kill -9 8214
+
+[root@eweber-engine-test eweber]# ps -ef | grep " dd "
+root        8214    5585  3 22:19 pts/1    00:00:09 dd of=/mnt/test/file if=/dev/urandom bs=16M
+root       13570    7281  0 22:24 pts/4    00:00:00 grep --color=auto  dd 
+```
+
+Cannot unmount or otherwise clean up:
+
+```
+[root@eweber-engine-test eweber]# umount /mnt/test
+umount: /mnt/test: target is busy.
+
+[root@eweber-engine-test eweber]# fuser -v /mnt/test/file
+                     USER        PID ACCESS COMMAND
+/mnt/test/file:      root       8214 F.... dd
+```
+
 # Kernel code executed by both commands
 
 ## Test methodology
