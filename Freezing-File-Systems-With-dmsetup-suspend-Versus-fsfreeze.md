@@ -65,7 +65,30 @@ fsfreeze from util-linux 2.37.4
 
 ### Ubuntu
 
-TODO
+```
+PRETTY_NAME="Ubuntu 22.04.2 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.2 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+
+root@eweber-v126-worker-9c1451b4-kgxdq:~# dmsetup version
+Library version:   1.02.175 (2021-01-08)
+Driver version:    4.45.0
+
+root@eweber-v126-worker-9c1451b4-kgxdq:~# fsfreeze -V
+fsfreeze from util-linux 2.37.2
+
+root@eweber-v126-worker-9c1451b4-kgxdq:~# uname -r
+5.15.0-102-generic
+```
 
 ## Test methodology
 
@@ -125,7 +148,7 @@ while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e freez
 
 ## Results
 
-### Typical failure
+### Typical failure scenario
 
 These results are for an ext4 file system in the Ubuntu environment with `fsfreeze -f`.
 
@@ -198,6 +221,19 @@ umount: /mnt/test: target is busy.
                      USER        PID ACCESS COMMAND
 /mnt/test/file:      root       8214 F.... dd
 ```
+
+### Chart
+
+Environment            | Result
+-----------            | ------
+fsfreeze, ext4, Rocky  | FAIL (2x)
+fsfreeze, ext4, Ubuntu | PASS (2x) (`fsfreeze -f` failed with `Input/output error`, could get things unstuck)
+fsfreeze, xfs, Rocky   | FAIL (1x) (TODO: retry)
+fsfreeze, xfs, Ubuntu  | FAIL (1x) (TODO: retry)
+dmsetup, ext4, Rocky   | FAIL (2x)
+dmsetup, ext4, Ubuntu  | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
+dmsetup xfs, Rocky     | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
+dmsetup, xfs, Ubuntu   | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
 
 # Kernel code executed by both commands
 
