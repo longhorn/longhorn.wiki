@@ -183,7 +183,7 @@ Dirty:            409608 kB
 0
 ```
 
-Single stuck process after fsfreeze became unstuck:
+Single stuck process after `fsfreeze -f` became unstuck:
 
 ```
    8214    5585    8214 root     D+    5.4 dd              percpu_rwsem_wait
