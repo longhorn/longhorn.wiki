@@ -1,8 +1,8 @@
 # Contents
 
 * [Purpose](#purpose)
-* [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
 * [Failing test case](#failing-test-case)
+* [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
 * [Other investigation questions](#other-investigation-topics)
   * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device)
 
@@ -15,6 +15,113 @@ The goal of https://github.com/longhorn/longhorn/issues/2187 is to find a safe w
 The decision was made to pursue the `fsfreeze` in the short term if it could be done safely. While implementing it, we discovered a test case in which a volume failing crashing at the wrong time could strand workload processes in an uninterruptible sleep state. The only resolution to this situation is a full (potentially hard) node reboot. Further investigation also showed that this was possible in the `dmsetup suspend` case as well.
 
 This page serves as a location to document the ongoing investigation into this potential issue.
+
+# Failing test case
+
+## Overview
+
+In certain environments, with certain file systems, if the instance-manager crashes while a `dmsetup suspend` or `fsfreeze -f` is ongoing, a workload process writing to the file system gets stuck in uninterruptible sleep. We have not found a way to get the process unstuck without rebooting the node. As a result:
+
+* The workload container cannot be stopped, even with a `--force`. (It is possible to remove it from the Kubernetes API, but its process still runs on the host.
+* The mounted file system cannot be unmounted (due to the stuck workload process). The CSI flow cannot make progress.
+* The dirty page cache on the node remains as full as it was when the instance-manager crashed. The file system cannot be unmounted, and the pages cannot be written out (or apparently discarded).
+
+## Tested environments
+
+We tested both ext4 and xfs file systems in the following environments:
+
+### Rocky
+
+```
+[eweber@eweber-engine-test ~]$ cat /etc/os-release
+NAME="Rocky Linux"
+VERSION="9.3 (Blue Onyx)"
+ID="rocky"
+ID_LIKE="rhel centos fedora"
+VERSION_ID="9.3"
+PLATFORM_ID="platform:el9"
+PRETTY_NAME="Rocky Linux 9.3 (Blue Onyx)"
+ANSI_COLOR="0;32"
+LOGO="fedora-logo-icon"
+CPE_NAME="cpe:/o:rocky:rocky:9::baseos"
+HOME_URL="https://rockylinux.org/"
+BUG_REPORT_URL="https://bugs.rockylinux.org/"
+SUPPORT_END="2032-05-31"
+ROCKY_SUPPORT_PRODUCT="Rocky-Linux-9"
+ROCKY_SUPPORT_PRODUCT_VERSION="9.3"
+REDHAT_SUPPORT_PRODUCT="Rocky Linux"
+REDHAT_SUPPORT_PRODUCT_VERSION="9.3"
+
+[root@eweber-engine-test eweber]# dmsetup version
+Library version:   1.02.195 (2023-04-21)
+Driver version:    4.48.0
+
+[root@eweber-engine-test eweber]# fsfreeze -V
+fsfreeze from util-linux 2.37.4
+
+[root@eweber-engine-test eweber]# uname -r
+5.14.0-362.24.1.el9_3.0.1.x86_64
+```
+
+### Ubuntu
+
+TODO
+
+## Test methodology
+
+### Typical failure scenario
+
+1. Create a simple Longhorn volume with one replica and one engine inside a container.
+
+```
+# Use docker.
+docker run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+
+# Or, use nerdctl.
+nerdctl run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+```
+
+2. Create an ext4 or xfs file system on the volume.
+3. Mount the volume to `/mnt/test`.
+4. Use dd on a loop to keep up a stream of constant writes to a file on the file system. (Unnecessary in this section, but done for consistency.)
+
+```
+while true; do dd of=/mnt/test/file if=/dev/urandom bs=16M; done
+```
+
+5. Monitor the dirty page cache. While dd is running, there may be as much as 1 GiB of data in it.
+
+```
+while true; do cat /proc/meminfo | grep -i dirty; sleep 0.5; done
+```
+
+6. Identify the process group for the processes running in the instance-manager container.
+
+```
+# 5977 in this example.
+[root@eweber-engine-test eweber]# ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep long
+   5977    5965    5977 root     Sl    0.3 longhorn-instan ep_poll
+   6042    5977    5977 root     Sl    0.2 longhorn        futex_wait_queue
+   6050    6042    5977 root     Sl    0.0 longhorn        futex_wait_queue
+   6134    5977    5977 root     Sl    1.1 longhorn        futex_wait_queue
+```
+
+7. Execute `fsfreeze -f` or `dmsetup suspend`.
+8. Before the command completes, kill the instance-manager process group. It typically takes at least five seconds for the data to flush.
+9. Wait two minutes for the iSCSI timeout. Before the timeout, the executed command and `dd` are definitely stuck (as they are waiting for I/O to complete).
+10. Monitor the reason the processes are stuck.
+
+```
+while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e freeze -e dmsetup -e " dd"; sleep 1; done
+```
+
+11. After two minutes, evaluate success.
+    * The test is successful if:
+      * `dd` stops on its own OR the `dd` process can be killed.
+      * The file system can be unmounted.
+    * The test fails if:
+      * `dd` remains stuck in uninterruptible sleep (the D state) and cannot be killed.
+      * The file system cannot be unmounted.
 
 # Kernel code executed by both commands
 
@@ -141,10 +248,6 @@ Writing superblocks and filesystem accounting information: done
            <...>-5086  [002]    0.1353895001564: funcgraph_exit:       # 23597.295 us |    }
            <...>-5086  [002]    0.1353895001814: funcgraph_exit:       # 23603.238 us |  }
 ```
-
-# Failing test case
-
-TODO
 
 # Other investigation questions
 
