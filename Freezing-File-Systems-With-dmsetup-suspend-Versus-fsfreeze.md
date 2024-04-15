@@ -1,6 +1,7 @@
 # Contents
 
 * [Purpose](#purpose)
+* [File system interactions](#file-system-interactions)
 
 # Purpose
 
@@ -11,3 +12,40 @@ The goal of https://github.com/longhorn/longhorn/issues/2187 is to find a safe w
 The decision was made to pursue the `fsfreeze` in the short term if it could be done safely. While implementing it, we discovered a test case in which a volume failing crashing at the wrong time could strand workload processes in an uninterruptible sleep state. The only resolution to this situation is a full (potentially hard) node reboot. Further investigation also showed that this was possible in the `dmsetup suspend` case as well.
 
 This page serves as a location to document the ongoing investigation into this potential issue.
+
+# File system interactions
+
+## Test methodology
+
+1. Create a simple Longhorn volume with one replica and one engine inside a container.
+
+```
+# Use docker.
+docker run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+
+# Or, use nerdctl.
+nerdctl run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+```
+
+2. Create an ext4 or xfs file system on the volume.
+3. Mount the volume to `/mnt/test`.
+4. Use dd on a loop to keep up a stream of constant writes to a file on the file system. (Unnecessary in this section, but done for consistency.)
+
+```
+while true; do dd of=/mnt/test/file if=/dev/urandom bs=16M; done
+```
+
+5. Optional, use [strace](https://man7.org/linux/man-pages/man1/strace.1.html) to monitor system calls as either command executes.
+5. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
+
+## Similarities
+
+At the outset of this investigation, we assumed that `dmsetup suspend` and `fsfreeze -f` were fundamentally different operations that had similar effects (flushing I/O and ensuring no additional writes could reach the volume until reversed). However, where file system interactions are concerned, the two commands execute the same kernel code.
+
+### dmsetup suspend
+
+TODO
+
+### fsfreeze -f
+
+TODO
