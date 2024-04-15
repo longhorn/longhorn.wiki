@@ -2,6 +2,7 @@
 
 * [Purpose](#purpose)
 * [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
+* [Failing test case](#failing-test-case)
 * [Other investigation questions](#other-investigation-topics)
   * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device)
 
@@ -140,6 +141,10 @@ Writing superblocks and filesystem accounting information: done
            <...>-5086  [002]    0.1353895001564: funcgraph_exit:       # 23597.295 us |    }
            <...>-5086  [002]    0.1353895001814: funcgraph_exit:       # 23603.238 us |  }
 ```
+
+# Failing test case
+
+TODO
 
 # Other investigation questions
 
