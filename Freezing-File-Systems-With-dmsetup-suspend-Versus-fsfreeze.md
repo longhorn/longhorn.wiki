@@ -1,3 +1,5 @@
+* [Purpose](#purpose)
+
 # Purpose
 
 The goal of https://github.com/longhorn/longhorn/issues/2187 is to find a safe way to freeze a file system before taking a user-requested snapshot. This should help ensure the consistency of the snapshot.
