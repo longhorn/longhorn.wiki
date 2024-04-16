@@ -5,6 +5,7 @@
 * [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
 * [Other investigation questions](#other-investigation-topics)
   * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device)
+  * [Can we reduce danger by calling sync before dmsetup suspend or fsfreeze?](#Can-we-reduce-danger-by-calling-sync-before-dmsetup-suspend-or-fsfreeze)
 
 # Purpose
 
@@ -492,4 +493,65 @@ Dirty:                 0 kB
 [root@eweber-engine-test eweber]# while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e sync -e touch -e freeze -e dmsetup -e " dd"; sleep 1; done
   49589    2558   49589 root     D+   12.1 dd              percpu_rwsem_wait
   50713   46682   50713 root     D+    0.0 touch           percpu_rwsem_wait
+```
+
+## Can we reduce danger by calling sync before dmsetup suspend or fsfreeze?
+
+* We only seem to be in "danger" while the freeze operation is ongoing (whether initiated by `fsfreeze -f` or `dmsetup suspend`, and
+* The vast majority of the freeze time is spent flushing the data to cache.
+
+It seems plausible that calling `sync` purposefully before calling `fsfreeze -f` or `dmsetup suspend` would reduce the size of the dirty page cache and reduce the "danger window".
+
+### Quick answer
+
+We can reduce the time it takes to call `fsfreeze -f` or `dmsetup suspend` by ~66% under a constant write load (from about three seconds to about one second). Results may vary by environment.
+
+### Results
+
+In a limited number of tests using the `dd` invocation typical of this investigation:
+
+`fsfreeze -f` takes an average of `3.79 s`.
+
+```
+[root@eweber-engine-test eweber]# cat /proc/meminfo | grep -i dirty; time fsfreeze -f /mnt/test
+Dirty:            794576 kB
+
+real    0m4.174s
+user    0m0.001s
+sys     0m0.001s
+```
+
+Calling `sync` before `fsfreeze -f` reduces the average time to `1.09 s`. (Note that the dirty page cache is not empty when `fsfreeze -f` is called. `sync` causes existing data to flush to disk, but does not prevent new data from being written.)
+
+```
+[root@eweber-engine-test eweber]# cat /proc/meminfo | grep -i dirty; sync; cat /proc/meminfo | grep -i dirty; time fsfreeze -f /mnt/test
+Dirty:            663444 kB
+Dirty:            294852 kB
+
+real    0m1.125s
+user    0m0.000s
+sys     0m0.003s
+```
+
+`dmsetup suspend` takes an average of `3.10 s`.
+
+```
+[root@eweber-engine-test eweber]# cat /proc/meminfo | grep -i dirty; time dmsetup suspend /dev/mapper/test 
+Dirty:            663688 kB
+
+real    0m3.109s
+user    0m0.002s
+sys     0m0.003s
+```
+
+Calling `sync` before `dmsetup suspend` reduces the average time to `1.03 s`. (Note that the dirty page cache is not empty when `dmsetup suspend` is called. `sync` causes existing data to flush to disk, but does not prevent new data from being written.)
+
+```
+[root@eweber-engine-test eweber]# cat /proc/meminfo | grep -i dirty; sync; cat /proc/meminfo | grep -i dirty; time dmsetup suspend /dev/mapper/test
+Dirty:            647144 kB
+Dirty:            229332 kB
+
+real    0m0.893s
+user    0m0.001s
+sys     0m0.002s
 ```
