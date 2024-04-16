@@ -233,7 +233,7 @@ fsfreeze, xfs, Rocky   | FAIL (1x) (TODO: retry)
 fsfreeze, xfs, Ubuntu  | FAIL (1x) (TODO: retry)
 dmsetup, ext4, Rocky   | FAIL (2x)
 dmsetup, ext4, Ubuntu  | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
-dmsetup xfs, Rocky     | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
+dmsetup xfs, Rocky     | PASS (3x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
 dmsetup, xfs, Ubuntu   | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
 
 # Kernel code executed by both commands
