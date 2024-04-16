@@ -106,13 +106,13 @@ nerdctl run --privileged -v /:/host --rm --net host --name test longhornio/longh
 
 2. Create an ext4 or xfs file system on the volume.
 3. Mount the volume to `/mnt/test`.
-4. Use dd on a loop to keep up a stream of constant writes to a file on the file system. (Unnecessary in this section, but done for consistency.)
+4. Use dd on a loop to keep up a stream of constant writes to a file on the file system.
 
 ```
 while true; do dd of=/mnt/test/file if=/dev/urandom bs=16M; done
 ```
 
-5. Monitor the dirty page cache. While dd is running, there may be as much as 1 GiB of data in it.
+5. Monitor the dirty page cache. While `dd` is running, there may be as much as 1 GiB of data in it.
 
 ```
 while true; do cat /proc/meminfo | grep -i dirty; sleep 0.5; done
@@ -417,9 +417,23 @@ Device            Boot   Start      End Sectors Size Id Type
 [root@eweber-engine-test eweber]# mount /dev/mapper/test2 /mnt/partition-2
 ```
 
-6. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
+6. Use dd on a loop to keep up a stream of constant writes to a file on one of the file systems.
+
+```
+while true; do dd of=/mnt/test/file if=/dev/urandom bs=16M; done
+```
+
+7. Monitor the dirty page cache. While `dd` is running, there may be as much as 1 GiB of data in it.
+
+```
+while true; do cat /proc/meminfo | grep -i dirty; sleep 0.5; done
+```
+
+8. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
 
 ### Results
+
+#### Suspend the overall device
 
 `dmsetup suspend` does not find an active superblock to freeze. If it did, we would see a call to `freeze_super` after `get_active_super`.
 
@@ -433,6 +447,23 @@ Device            Boot   Start      End Sectors Size Id Type
            <...>-48125 [000]    0.17713285540231: funcgraph_entry:        0.216 us   |    mutex_unlock();
            <...>-48125 [000]    0.17713285540667: funcgraph_exit:       + 17.550 us  |  }
 ```
+
+`dmsetup suspend` does not empty the dirty page cache (likely because that is the responsibility of the `freeze_super` code). The device is frozen (it will accept no more I/O), but the file systems on its partitions are not consistent on disk.
+
+```
+[root@eweber-engine-test eweber]# while true; do cat /proc/meminfo | grep -i dirty; sleep 0.05; done
+Dirty:            691168 kB
+Dirty:            691168 kB
+Dirty:            691168 kB
+Dirty:            691168 kB
+...
+
+[root@eweber-engine-test eweber]# while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e sync -e touch -e freeze -e dmsetup -e " dd"; sleep 1; done
+  43717    2558   43717 root     D+    5.2 dd              ext4_da_map_blocks.constprop.0
+  46734   46682   46734 root     D+    0.0 touch           vfs_utimes
+```
+
+#### Suspend a partition of the device
 
 On the other hand, `dmsetup suspend` DOES freeze a file system if directed at that file system's partition.
 
