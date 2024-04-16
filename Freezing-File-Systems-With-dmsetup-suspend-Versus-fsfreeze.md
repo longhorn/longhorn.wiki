@@ -448,7 +448,7 @@ while true; do cat /proc/meminfo | grep -i dirty; sleep 0.5; done
            <...>-48125 [000]    0.17713285540667: funcgraph_exit:       + 17.550 us  |  }
 ```
 
-`dmsetup suspend` does not empty the dirty page cache (likely because that is the responsibility of the `freeze_super` code). The device is frozen (it will accept no more I/O), but the file systems on its partitions are not consistent on disk.
+`dmsetup suspend` does not empty the dirty page cache (likely because that is the responsibility of the `freeze_super` code). The device is frozen (it will accept no more I/O), but the file systems on its partitions are not consistent on disk. Processes using a file system on one of the partitions are stuck in different code locations than they usually are in response to a freeze.
 
 ```
 [root@eweber-engine-test eweber]# while true; do cat /proc/meminfo | grep -i dirty; sleep 0.05; done
@@ -478,4 +478,18 @@ On the other hand, `dmsetup suspend` DOES freeze a file system if directed at th
            <...>-56194 [002]    0.20142778940296: funcgraph_entry:        4.560 us   |    filemap_write_and_wait_range();
            <...>-56194 [002]    0.20142778945199: funcgraph_entry:        0.360 us   |    mutex_unlock();
            <...>-56194 [002]    0.20142778945802: funcgraph_exit:       # 41091.056 us |  }
+```
+
+`dmsetup suspend` empties the dirty page cache. Processes using a file system on the partition are stuck in the code location we have come to associate with a locked super block.
+
+```
+[root@eweber-engine-test eweber]# while true; do cat /proc/meminfo | grep -i dirty; sleep 0.05; done
+Dirty:                 0 kB
+Dirty:                 0 kB
+Dirty:                 0 kB
+Dirty:                 0 kB
+
+[root@eweber-engine-test eweber]# while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e sync -e touch -e freeze -e dmsetup -e " dd"; sleep 1; done
+  49589    2558   49589 root     D+   12.1 dd              percpu_rwsem_wait
+  50713   46682   50713 root     D+    0.0 touch           percpu_rwsem_wait
 ```
