@@ -369,6 +369,10 @@ Writing superblocks and filesystem accounting information: done
 
 No. `dmsetup suspend` only freezes a file system if it is on the "root partition". If a Longhorn volume is partitioned and `dmsetup suspend` is aimed at the volume itself (e.g. `/dev/mapper/volume` or `/dev/dm-0`), `dmsetup suspend` does not freeze file systems on the partitions.
 
+If `dmsetup suspend` targets a device that contains partitions:
+* The device is protected from any further I/O. Processes attempting to write to it or any of its partitions become stuck in uninterruptible sleep.
+* None of the file systems on its partitions are synced. No data in the dirty page cache is written down, so a backup of the device is not file-system consistent for any of the contained file systems.
+
 ### Test methodology
 
 1. Create a simple Longhorn volume with one replica and one engine inside a container.
