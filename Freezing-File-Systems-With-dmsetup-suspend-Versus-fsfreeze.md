@@ -230,7 +230,7 @@ Environment            | Result
 fsfreeze, ext4, Rocky  | FAIL (2x)
 fsfreeze, ext4, Ubuntu | PASS (2x) (`fsfreeze -f` failed with `Input/output error`, could get things unstuck)
 fsfreeze, xfs, Rocky   | FAIL (2x)
-fsfreeze, xfs, Ubuntu  | FAIL (1x) (TODO: retry)
+fsfreeze, xfs, Ubuntu  | FAIL (2x)
 dmsetup, ext4, Rocky   | FAIL (2x)
 dmsetup, ext4, Ubuntu  | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
 dmsetup xfs, Rocky     | PASS (3x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
