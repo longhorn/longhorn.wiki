@@ -381,8 +381,13 @@ docker run --privileged -v /:/host --rm --net host --name test longhornio/longho
 nerdctl run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
 ```
 
-2. Create two partitions on the volume.
-3. Create an ext4 file system on one parition and an xfs file system on the other.
+2. Create a Device Mapper linear device on top of the Longhorn volume.
+
+```
+dmsetup create test --table "0 $(blockdev --getsz /dev/longhorn/test) linear /dev/longhorn/test 0"
+```
+
+3. Create two partitions on the volume.
 
 ```
 [root@eweber-engine-test eweber]# fdisk -l /dev/mapper/test
@@ -399,14 +404,16 @@ Device            Boot   Start      End Sectors Size Id Type
 
 [root@eweber-engine-test eweber]# kpartx -a /dev/mapper/test 
 ```
-4. Mount the partitions to `/mnt/partition-1` and /mnt/partition-2`.
+
+4. Create an ext4 file system on one parition and an xfs file system on the other.
+5. Mount the partitions to `/mnt/partition-1` and /mnt/partition-2`.
 
 ```
 [root@eweber-engine-test eweber]# mount /dev/mapper/test1 /mnt/partition-1
 [root@eweber-engine-test eweber]# mount /dev/mapper/test2 /mnt/partition-2
 ```
 
-5. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
+6. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
 
 ### Results
 
