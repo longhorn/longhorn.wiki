@@ -299,9 +299,52 @@ This is a bit surprising, and we don't have a perfect answer for why. Some ideas
 
 ext4 remounts read only when I/O errors occur, but xfs does not. An `strace` shows that, in the ext4 case, `fsfreeze -u` succeeds to `
 openat(AT_FDCWD, "/mnt/test", O_RDONLY) = 3` mount point read-only and then execute the `ioctl(3, FITHAW)` system call as expected. (Whether or not this system call can succeed is the topic of the previous question.) On the other hand, in the xfs case, `fsfreeze -u` fails to execute `
-openat(AT_FDCWD, "/mnt/test", O_RDONLY)`, and never makes the system call to thaw the file system. This system call WOULD be successful (as it is when `dmsetup resume` calls the same underlying code).
+openat(AT_FDCWD, "/mnt/test", O_RDONLY)`, and never makes the system call to thaw the file system. This system call WOULD be successful, as it is when `dmsetup resume` calls the same underlying code (see the next question).
 
 https://www.diffchecker.com/4LmHO5xP/
+
+Why does xfs always succeed when dmsetup suspend is used?
+
+The `thaw_super` code has no problem unfreezing a frozen xfs file system when its block device is broken in either environment.
+
+```
+# Truncated and edited.
+[root@eweber-engine-test eweber]# trace-cmd stream -g dm_resume --max-graph-depth 7 -p function_graph dmsetup resume /dev/mapper/test
+  plugin 'function_graph'
+           <...>-30399 [002]    0.53441717859251: funcgraph_entry:                   |  dm_resume() {
+                                                                                        ...
+           <...>-30399 [002]    0.53441717897710: funcgraph_entry:                   |    thaw_bdev() {
+                                                                                          ...
+           <...>-30399 [002]    0.53441717920684: funcgraph_entry:                   |      thaw_super() {
+           <...>-30399 [002]    0.53441717920881: funcgraph_entry:                   |        down_write() {
+           <...>-30399 [002]    0.53441717921058: funcgraph_entry:        0.181 us   |          __cond_resched();
+           <...>-30399 [002]    0.53441717921532: funcgraph_exit:         0.683 us   |        }
+           <...>-30399 [002]    0.53441717921727: funcgraph_entry:                   |        thaw_super_locked() {
+           <...>-30399 [002]    0.53441717922171: funcgraph_entry:                   |          xfs_fs_unfreeze() {
+           <...>-30399 [002]    0.53441717922435: funcgraph_entry:                   |            xfs_restore_resvblks() {
+           <...>-30399 [002]    0.53441717922974: funcgraph_entry:        2.417 us   |              xfs_reserve_blocks();
+           <...>-30399 [002]    0.53441717925559: funcgraph_exit:         3.151 us   |            }
+           <...>-30399 [002]    0.53441717925891: funcgraph_entry:                   |            xfs_log_work_queue() {
+           <...>-30399 [002]    0.53441717926281: funcgraph_entry:        0.196 us   |              __msecs_to_jiffies();
+           <...>-30399 [002]    0.53441717926710: funcgraph_entry:        2.871 us   |              queue_delayed_work_on();
+           <...>-30399 [002]    0.53441717929681: funcgraph_exit:         3.835 us   |            }
+           <...>-30399 [002]    0.53441717930115: funcgraph_entry:        0.188 us   |            xfs_blockgc_start();
+           <...>-30399 [002]    0.53441717930537: funcgraph_entry:        0.206 us   |            xfs_inodegc_start();
+           <...>-30399 [002]    0.53441717930855: funcgraph_exit:         8.717 us   |          }
+           <...>-30399 [002]    0.53441717932076: funcgraph_entry:                   |          percpu_up_write()
+           <...>-30399 [002]    0.53441717958812: funcgraph_entry:                   |          percpu_up_write()
+           <...>-30399 [002]    0.53441717961854: funcgraph_entry:                   |          percpu_up_write()
+           <...>-30399 [002]    0.53441717975566: funcgraph_entry:                   |          __wake_up()
+           <...>-30399 [002]    0.53441717977372: funcgraph_entry:                   |          deactivate_locked_super()
+           <...>-30399 [002]    0.53441717978129: funcgraph_exit:       + 56.436 us  |        }
+           <...>-30399 [002]    0.53441717978369: funcgraph_exit:       + 57.736 us  |      }
+           <...>-30399 [002]    0.53441717978644: funcgraph_entry:        0.176 us   |      mutex_unlock();
+           <...>-30399 [002]    0.53441717978948: funcgraph_exit:       + 81.270 us  |    }
+           <...>-30399 [002]    0.53441717979196: funcgraph_entry:        0.205 us   |    mutex_unlock();
+           <...>-30399 [002]    0.53441717979566: funcgraph_exit:       ! 121.879 us |  }
+```
+
+The `dmsetup` userspace utility has no need to attempt to open the mount point (since it operates on the device mapper block device). So it can call the `thaw_super` code when the `fsfreeze` utility cannot (see the question above).
 
 # Kernel code executed by both commands
 
