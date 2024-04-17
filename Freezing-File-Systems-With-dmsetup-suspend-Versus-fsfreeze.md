@@ -275,7 +275,7 @@ Alternatively, Ubuntu code can be browsed online.
 
 https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/?h=Ubuntu-5.15.0-102.112
 
-### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but succeed on Ubuntu?
+### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but always succeed on Ubuntu?
 
 The Ubuntu version of `freeze_super` has [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), but the Rocky version does not: https://www.diffchecker.com/9APEhdvg/.
 
@@ -303,7 +303,128 @@ openat(AT_FDCWD, "/mnt/test", O_RDONLY)`, and never makes the system call to tha
 
 https://www.diffchecker.com/4LmHO5xP/
 
-Why does xfs always succeed when dmsetup suspend is used?
+These observations do not explain why we cannot simply unfreeze the erroneously frozen ext4 file system on Rocky. In fact, both `fsfreeze -u` and `dmsetup resume` return successfully (indicating that the file system is unfrozen).
+
+https://www.diffchecker.com/BwieIIyH/
+
+However, comparing to a `thaw_super` call for an ext4 file system with an unbroken block device, the issue becomes clear.
+
+https://www.diffchecker.com/XnfFK0Ap/
+
+`ext4_unfreeze` and `percpu_up_write` are not called in the broken block device case. The `percpu_up_write` call, specifically, is necessary to unblock workload processes in uninterruptible sleep. They are stuck in `percpu_rwsem_wait` and MUST have the thaw code release the `sb->s_writers.rw_sem` semaphore to wake up.
+
+In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), the necessary code is not called if the file system superblock is read only.
+
+Rocky jumps over the call to `sb_freeze_unlock`.
+
+```
+static int thaw_super_locked(struct super_block *sb)
+{
+	int error;
+
+	if (sb->s_writers.frozen != SB_FREEZE_COMPLETE) {
+		up_write(&sb->s_umount);
+		return -EINVAL;
+	}
+
+	if (sb_rdonly(sb)) {
+		sb->s_writers.frozen = SB_UNFROZEN;
+		goto out;
+	}
+
+	lockdep_sb_freeze_acquire(sb);
+
+	if (sb->s_op->unfreeze_fs) {
+		error = sb->s_op->unfreeze_fs(sb);
+		if (error) {
+			printk(KERN_ERR
+				"VFS:Filesystem thaw failed\n");
+			lockdep_sb_freeze_release(sb);
+			up_write(&sb->s_umount);
+			return error;
+		}
+	}
+
+	sb->s_writers.frozen = SB_UNFROZEN;
+	sb_freeze_unlock(sb);
+out:
+	wake_up(&sb->s_writers.wait_unfrozen);
+	deactivate_locked_super(sb);
+	return 0;
+}
+
+static void sb_freeze_unlock(struct super_block *sb)
+{
+	int level;
+
+	for (level = SB_FREEZE_LEVELS - 1; level >= 0; level--)
+		percpu_up_write(sb->s_writers.rw_sem + level);
+}
+```
+
+Ubuntu [does the same thing](https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/fs/super.c?h=Ubuntu-5.15.0-102.112#n1747).
+
+Master [does the same thing](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/super.c#L2116-L2158).
+
+In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), ext4 remounts itself read-only before the unfreeze call by the following mechanism:
+
+* After the two minute iSCSI timeout, I/O errors occur.
+
+```
+[Wed Apr 17 15:14:10 2024]  connection3:0: detected conn error (1020)
+[Wed Apr 17 15:16:12 2024]  session3: session recovery timed out after 120 secs
+[Wed Apr 17 15:16:12 2024] sd 3:0:0:1: rejecting I/O to offline device
+[Wed Apr 17 15:16:12 2024] blk_print_req_error: 12 callbacks suppressed
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5673984 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5694112 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5687808 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5685248 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5690368 op 0x1:(WRITE) flags 0x0 phys_seg 148 prio class 2
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 711296)
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5679104 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5701632 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5699232 op 0x1:(WRITE) flags 0x0 phys_seg 300 prio class 2
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 712591)
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5704192 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] I/O error, dev sda, sector 5682672 op 0x1:(WRITE) flags 0x4000 phys_seg 320 prio class 2
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 710654)
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 710208)
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 712404)
+[Wed Apr 17 15:16:12 2024] buffer_io_error: 4086 callbacks suppressed
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708608
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708609
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708610
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708611
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708612
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708613
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708614
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708615
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708616
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on device sda, logical block 708617
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 714624)
+[Wed Apr 17 15:16:12 2024] EXT4-fs warning (device sda): ext4_end_bio:343: I/O error 10 writing to inode 12 starting block 714637)
+[Wed Apr 17 15:16:12 2024] Aborting journal on device sda-8.
+[Wed Apr 17 15:16:12 2024] buffer_io_error: 8 callbacks suppressed
+[Wed Apr 17 15:16:12 2024] Buffer I/O error on dev sda, logical block 1081344, lost sync page write
+[Wed Apr 17 15:16:12 2024] JBD2: I/O error when updating journal superblock for sda-8.
+[Wed Apr 17 12:58:59 2024] EXT4-fs error (device dm-0): ext4_check_bdev_write_error:217: comm kworker/u8:3: Error while async write back metadata
+[Wed Apr 17 12:58:59 2024] Buffer I/O error on dev dm-0, logical block 0, lost sync page write
+[Wed Apr 17 12:58:59 2024] EXT4-fs (dm-0): I/O error while writing superblock
+[Wed Apr 17 12:58:59 2024] EXT4-fs (dm-0): Delayed block allocation failed for inode 12 at logical offset 2009088 with max blocks 2048 with error 30
+[Wed Apr 17 12:58:59 2024] EXT4-fs (dm-0): This should not happen!! Data will be lost
+
+[Wed Apr 17 12:58:59 2024] EXT4-fs error (device dm-0) in ext4_writepages:2848: Journal has aborted
+[Wed Apr 17 12:58:59 2024] Buffer I/O error on dev dm-0, logical block 0, lost sync page write
+[Wed Apr 17 12:58:59 2024] EXT4-fs (dm-0): I/O error while writing superblock
+[Wed Apr 17 12:58:59 2024] EXT4-fs error (device dm-0): ext4_journal_check_start:83: comm kworker/u8:0: Detected aborted journal
+[Wed Apr 17 12:58:59 2024] Buffer I/O error on dev dm-0, logical block 0, lost sync page write
+[Wed Apr 17 12:58:59 2024] EXT4-fs (dm-0): I/O error while writing superblock
+[Wed Apr 17 12:58:59 2024] EXT4-fs (dm-0): Remounting filesystem read-only
+```
+
+* The "Detected aborted journal" error is handled with a [call](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/ext4/ext4_jbd2.c#L84) to [ext4_abort](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/ext4/ext4.h#L3148-L3149), which calls [__ext4_error](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/ext4/super.c#L823-L846) with `force_ro == true`. This calls [ext4_handle_error](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/ext4/super.c#L708-L759) with `force_ro == true`, resulting in a read-only remount of the file system.
+
+### Why does xfs always succeed when dmsetup suspend is used?
 
 The `thaw_super` code has no problem unfreezing a frozen xfs file system when its block device is broken in either environment.
 
@@ -345,6 +466,8 @@ The `thaw_super` code has no problem unfreezing a frozen xfs file system when it
 ```
 
 The `dmsetup` userspace utility has no need to attempt to open the mount point (since it operates on the device mapper block device). So it can call the `thaw_super` code when the `fsfreeze` utility cannot (see the question above).
+
+It stands to reason that, even if `dmsetup suspend` can erroneously freeze an ext4 file system with a broken block device on Rocky, `dmsetup resume` should be able to unfreeze it.
 
 # Kernel code executed by both commands
 
