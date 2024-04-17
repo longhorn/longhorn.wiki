@@ -275,6 +275,34 @@ Alternatively, Ubuntu code can be browsed online.
 
 https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/?h=Ubuntu-5.15.0-102.112
 
+### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but succeed on Ubuntu?
+
+The Ubuntu version of `freeze_super` has [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), but the Rocky version does not: https://www.diffchecker.com/9APEhdvg/.
+
+Using `trace-cmd`, we see the following:
+* In the Rocky system, after `sync_filesystem`, `percpu_down_write` and `ext4_freeze` are called. This completes the freeze.
+* In the Ubuntu system, after `sync_filesystem`, `percpu_up_write` is called and no freeze commands. This is the work of the patch. Anything `freeze_super` did is undone and `freeze_super` returns.
+
+https://www.diffchecker.com/asMoaRPn/
+
+So both `dmsetup suspend` and `fsfreeze -f` FAIL to freeze an ext4 file system on Ubuntu when the block device is broken (leaving it unfrozen and unstuck, which is good). They both SUCCEED to freeze an ext4 file system on Rocky when the block device is broken.
+
+### Why does xfs always fail when fsfreeze is used?
+
+In both environments, `freeze_super` actually succeeds to freeze the xfs file system when the block device is gone.
+
+https://www.diffchecker.com/qGPCnkI6/
+
+This is a bit surprising, and we don't have a perfect answer for why. Some ideas:
+* Rocky is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3) and Ubuntu is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=949d88a93df5b8324d6a05bad9467d28e4b9eba6). Perhaps if either distribution had both, the behavior would be different? (TODO: Test with a maximally updated kernel.)
+* ext4 remounts read only when I/O errors occur, but xfs does not. The Rocky system already ignores `sync_filesystem` errors, but perhaps `__sync_blockdev` does not return an error here while the file system is mounted read/write?
+
+ext4 remounts read only when I/O errors occur, but xfs does not. An `strace` shows that, in the ext4 case, `fsfreeze -u` succeeds to `
+openat(AT_FDCWD, "/mnt/test", O_RDONLY) = 3` mount point read-only and then execute the `ioctl(3, FITHAW)` system call as expected. (Whether or not this system call can succeed is the topic of the previous question.) On the other hand, in the xfs case, `fsfreeze -u` fails to execute `
+openat(AT_FDCWD, "/mnt/test", O_RDONLY)`, and never makes the system call to thaw the file system. This system call WOULD be successful (as it is when `dmsetup resume` calls the same underlying code).
+
+https://www.diffchecker.com/4LmHO5xP/
+
 # Kernel code executed by both commands
 
 ## Test methodology
