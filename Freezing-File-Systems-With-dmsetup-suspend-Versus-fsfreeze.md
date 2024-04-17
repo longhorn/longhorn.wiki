@@ -311,11 +311,11 @@ However, comparing to a `thaw_super` call for an ext4 file system with an unbrok
 
 https://www.diffchecker.com/XnfFK0Ap/
 
-`ext4_unfreeze` and `percpu_up_write` are not called in the broken block device case. The `percpu_up_write` call, specifically, is necessary to unblock workload processes in uninterruptible sleep. They are stuck in `percpu_rwsem_wait` and MUST have the thaw code release the `sb->s_writers.rw_sem` semaphore to wake up.
+`ext4_unfreeze` and `percpu_up_write` are not called in the broken block device case. The `percpu_up_write` call, specifically, is necessary to unblock workload processes in uninterruptible sleep. They are stuck in `percpu_rwsem_wait` and MUST have the thaw code release the `sb->s_writers.rw_sem` semaphore to wake up. Perhaps it is a kernel bug.
 
-In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), the necessary code is not called if the file system superblock is read only.
+In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), the necessary code is not called if the file system superblock is read-only:
 
-Rocky jumps over the call to `sb_freeze_unlock`.
+* Rocky jumps over the call to `sb_freeze_unlock`.
 
 ```
 static int thaw_super_locked(struct super_block *sb)
@@ -362,9 +362,8 @@ static void sb_freeze_unlock(struct super_block *sb)
 }
 ```
 
-Ubuntu [does the same thing](https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/fs/super.c?h=Ubuntu-5.15.0-102.112#n1747).
-
-Master [does the same thing](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/super.c#L2116-L2158).
+* Ubuntu [does the same thing](https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/fs/super.c?h=Ubuntu-5.15.0-102.112#n1747).
+* Master [does the same thing](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/super.c#L2116-L2158).
 
 In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), ext4 remounts itself read-only before the unfreeze call by the following mechanism:
 
