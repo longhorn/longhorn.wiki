@@ -236,6 +236,45 @@ dmsetup, ext4, Ubuntu  | PASS (1x) (`dmsetup suspend` failed with `Input/output 
 dmsetup xfs, Rocky     | PASS (3x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
 dmsetup, xfs, Ubuntu   | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
 
+## Explanations with kernel code
+
+### How to obtain kernel code
+
+#### Rocky
+
+Execute the following on the Rocky system. There isn't a particular easy way to refer to it online.
+
+```
+yum install rpm-build
+yumdownloader --source kernel
+rpmbuild -rp kernel-5.14.0-362.24.1.el9_3.0.1.src.rpm
+rm kernel-5.14.0-362.24.1.el9_3.0.1.src.rpm
+
+# The source tree is now located in this directory.
+ls ~/rpmbuild/BUILD/kernel-5.14.0-362.24.1.el9_3/linux-5.14.0-362.24.1.el9.0.1.x86_64/
+```
+
+#### Ubuntu
+
+Execute the following on the Ubuntu system.
+
+```
+# Enable source for jammy and jammy-updates.
+# Seriously, enable source for jammy-updates. It took me forever to understand why I had outdated source code.
+vi /etc/apt.sources.list
+apt source linux-image-unsigned-$(uname -r)
+
+# The source tree is now located in this directory.
+ls linux-5.15.0
+
+# The list of changes from the base kernel are in this file.
+ls ~/linux-5.15.0/debian/changelog
+```
+
+Alternatively, Ubuntu code can be browsed online.
+
+https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/?h=Ubuntu-5.15.0-102.112
+
 # Kernel code executed by both commands
 
 ## Test methodology
