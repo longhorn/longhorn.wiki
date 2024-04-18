@@ -1,5 +1,3 @@
-# Longhorn Protobuf
-
 We collect all protobuf files in https://github.com/longhorn/types. Please using the repository to modify protobuf fields.
 
 ## Upgrade protoc version
@@ -18,5 +16,6 @@ Please follow [Proto Best Practices](https://protobuf.dev/programming-guides/dos
 
 Currently, we have some legacy package names. For example, [`imrpc.proto`](https://github.com/longhorn/types/blob/a0d8514936b83b79a037cd158edd6ae729f50590/protobuf/imrpc/imrpc.proto#L3-L6) didn't define package name, but [other protobuf files](https://github.com/longhorn/types/blob/a0d8514936b83b79a037cd158edd6ae729f50590/protobuf/imrpc/common.proto#L3) have. We can't change the package name for existent files. However, for new files, please follow the format `<service>rpc` to name a new service. For example, `imrpc` for instance manager, `bimrpc` for backing image manager, etc.
 
-1. After modifying protobuf files, run `make generate_grpc` to generate go and python files.
-2. For longhorn-engine repository, it need python generated files to run integration test, so we have to run [`make sync-grpc-py`](https://github.com/longhorn/longhorn-engine/blob/master/scripts/sync-grpc-py) in longhorn-engine repository.
+1. If there is new protobuf folder, remember to add it to [`generate_grpc`](https://github.com/longhorn/types/blob/a0d8514936b83b79a037cd158edd6ae729f50590/scripts/generate_grpc#L21).
+2. After modifying protobuf files, run `make generate_grpc` to generate go and python files.
+3. For longhorn-engine repository, it need python generated files to run integration test, so we have to run [`make sync-grpc-py`](https://github.com/longhorn/longhorn-engine/blob/master/scripts/sync-grpc-py) in longhorn-engine repository.
