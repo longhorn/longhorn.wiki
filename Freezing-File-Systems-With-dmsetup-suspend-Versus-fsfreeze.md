@@ -9,7 +9,6 @@
     * [Typical failure output](#typical-failure-output)
     * [Matrix](#matrix)
   * [Explanations with kernel code](#explanations-with-kernel-code)
-* [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
 * [Other investigation questions](#other-investigation-topics)
   * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device)
   * [Can we reduce danger by calling sync before dmsetup suspend or fsfreeze?](#Can-we-reduce-danger-by-calling-sync-before-dmsetup-suspend-or-fsfreeze)
@@ -327,6 +326,132 @@ https://www.diffchecker.com/asMoaRPn/
 
 So both `dmsetup suspend` and `fsfreeze -f` FAIL to freeze an ext4 file system on Ubuntu when the block device is broken (leaving it unfrozen and unstuck, which is good). They both SUCCEED to freeze an ext4 file system on Rocky when the block device is broken.
 
+### Do fsfreeze and dmsetup suspend call the same code?
+
+Yes. At the outset of this investigation, we assumed that `dmsetup suspend` and `fsfreeze -f` were fundamentally different operations that had similar effects (flushing I/O and ensuring no additional writes could reach the volume until reversed). However, where file system interactions are concerned, the two commands execute the same kernel code, starting with a call to the `freeze_super` function.
+
+## Test methodology
+
+1. Create a simple Longhorn volume with one replica and one engine inside a container.
+
+```
+# Use docker.
+docker run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+
+# Or, use nerdctl.
+nerdctl run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+```
+
+2. Create an ext4 or xfs file system on the volume.
+3. Mount the volume to `/mnt/test`.
+4. Use dd on a loop to keep up a stream of constant writes to a file on the file system. (Unnecessary in this section, but done for consistency.)
+
+```
+while true; do dd of=/mnt/test/file if=/dev/urandom bs=16M; done
+```
+
+5. Optional, use [strace](https://man7.org/linux/man-pages/man1/strace.1.html) to monitor system calls as either command executes.
+6. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
+
+## Evidence
+
+### dmsetup suspend
+
+In the `dmsetup` case, we must first create a Device Mapper linear device on top of the volume. Then, we mount that device to the expected location.
+
+```
+[root@eweber-engine-test eweber]# dmsetup create test --table "0 $(blockdev --getsz /dev/longhorn/test) linear /dev/longhorn/test 0"
+
+[root@eweber-engine-test eweber]# mkfs.ext4 /dev/mapper/test
+mke2fs 1.46.5 (30-Dec-2021)
+Discarding device blocks: done                            
+Creating filesystem with 2621440 4k blocks and 655360 inodes
+Filesystem UUID: 3a118df8-31b5-4f6e-8e4e-ecaa03dc5f7a
+Superblock backups stored on blocks: 
+        32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632
+
+Allocating group tables: done                            
+Writing inode tables: done                            
+Creating journal (16384 blocks): done
+Writing superblocks and filesystem accounting information: done 
+
+[root@eweber-engine-test eweber]# mount /dev/mapper/test /mnt/test
+```
+
+`dmsetup suspend` calls `freeze_super` (and the underlying file system's freeze functions).
+
+```
+           <...>-3212  [001]    0.878436227234: funcgraph_entry:                   |  dev_suspend() {
+           <...>-3212  [001]    0.878436228568: funcgraph_entry:                   |    down_read() {
+           <...>-3212  [001]    0.878436228896: funcgraph_entry:        0.253 us   |      __cond_resched();
+           <...>-3212  [001]    0.878436229565: funcgraph_exit:         1.144 us   |    }
+           <...>-3212  [001]    0.878436229859: funcgraph_entry:                   |    __find_device_hash_cell() {
+           <...>-3212  [001]    0.878436230813: funcgraph_entry:        0.635 us   |      dm_get();
+           <...>-3212  [001]    0.878436231775: funcgraph_exit:         1.948 us   |    }
+           <...>-3212  [001]    0.878436231972: funcgraph_entry:        0.187 us   |    up_read();
+           <...>-3212  [001]    0.878436232727: funcgraph_entry:        0.180 us   |    dm_suspended_md();
+           <...>-3212  [001]    0.878436233152: funcgraph_entry:                   |    dm_suspend() {
+           <...>-3212  [001]    0.878436233429: funcgraph_entry:                   |      mutex_lock() {
+           <...>-3212  [001]    0.878436233690: funcgraph_entry:        0.351 us   |        __cond_resched();
+           <...>-3212  [001]    0.878436234092: funcgraph_exit:         0.686 us   |      }
+           <...>-3212  [001]    0.878436234747: funcgraph_entry:                   |      __dm_suspend() {
+           <...>-3212  [001]    0.878436235210: funcgraph_entry:        1.030 us   |        dm_table_presuspend_targets();
+           <...>-3212  [001]    0.878436236630: funcgraph_entry:                   |        freeze_bdev() {
+           <...>-3212  [001]    0.878436236899: funcgraph_entry:                   |          mutex_lock() {
+           <...>-3212  [001]    0.878436237075: funcgraph_entry:        0.179 us   |            __cond_resched();
+           <...>-3212  [001]    0.878436237565: funcgraph_exit:         0.778 us   |          }
+           <...>-3212  [001]    0.878436237968: funcgraph_entry:                   |          get_active_super() {
+           <...>-3212  [001]    0.878436238155: funcgraph_entry:        0.193 us   |            _raw_spin_lock();
+           <...>-3212  [001]    0.878436246604: funcgraph_entry:        0.888 us   |            grab_super();
+           <...>-3212  [001]    0.878436247666: funcgraph_entry:        0.256 us   |            up_write();
+           <...>-3212  [001]    0.878436248050: funcgraph_exit:       + 10.114 us  |          }
+           <...>-3212  [001]    0.878436248783: funcgraph_entry:                   |          freeze_super() {
+           <...>-3212  [001]    0.878436249064: funcgraph_entry:        0.275 us   |            down_write();
+           <...>-3212  [001]    0.878436249586: funcgraph_entry:        0.175 us   |            up_write();
+           <...>-3212  [001]    0.878436249987: funcgraph_entry:      # 6932.678 us |            percpu_down_write();
+           <...>-3212  [001]    0.878443184838: funcgraph_entry:        0.509 us   |            down_write();
+           <...>-3212  [001]    0.878443185559: funcgraph_entry:      # 5974.983 us |            percpu_down_write();
+           <...>-3212  [001]    0.878449162587: funcgraph_entry:      + 27.267 us  |            sync_filesystem();
+           <...>-3212  [001]    0.878449190034: funcgraph_entry:      # 5981.525 us |            percpu_down_write();
+           <...>-3212  [001]    0.878455174124: funcgraph_entry:      # 10180.372 us |            ext4_freeze();
+           <...>-3212  [001]    0.878465356669: funcgraph_entry:        0.504 us   |            up_write();
+           <...>-3212  [001]    0.878465357296: funcgraph_exit:       # 29108.544 us |          }
+           <...>-3212  [001]    0.878465358018: funcgraph_entry:        0.283 us   |          deactivate_super();
+           <...>-3212  [001]    0.878465358578: funcgraph_entry:                   |          filemap_write_and_wait_range() {
+           <...>-3212  [001]    0.878465358986: funcgraph_entry:        1.162 us   |            __filemap_fdatawrite_range();
+           <...>-3212  [001]    0.878465360421: funcgraph_entry:        1.384 us   |            __filemap_fdatawait_range();
+           <...>-3212  [001]    0.878465361984: funcgraph_entry:        0.298 us   |            filemap_check_errors();
+           <...>-3212  [001]    0.878465362405: funcgraph_exit:         3.856 us   |          }
+           <...>-3212  [001]    0.878465362770: funcgraph_entry:        0.187 us   |          mutex_unlock();
+           <...>-3212  [001]    0.878465363188: funcgraph_exit:       # 29126.589 us |        }
+...
+```
+
+### fsfreeze -f
+
+`fsfreeze -f` calls `freeze_super` (and the underlying file system's freeze functions). We might expect to see [a call to ioctl_fsfreeze](https://github.com/torvalds/linux/blob/8bb7eca972ad531c9b149c0a51ab43a417385813/fs/ioctl.c#L390-L405) in this trace, but the kernel compiler appears to have inlined it (making it invisible to us).
+
+```
+[root@eweber-engine-test eweber]# trace-cmd stream -g do_vfs_ioctl --max-graph-depth 3 -p function_graph fsfreeze -f /mnt/test
+  plugin 'function_graph'
+           <...>-5086  [002]    0.1353871399735: funcgraph_entry:                   |  do_vfs_ioctl() {
+           <...>-5086  [002]    0.1353871401279: funcgraph_entry:                   |    ns_capable() {
+           <...>-5086  [002]    0.1353871401703: funcgraph_entry:        1.898 us   |      security_capable();
+           <...>-5086  [002]    0.1353871403894: funcgraph_exit:         2.704 us   |    }
+           <...>-5086  [002]    0.1353871404302: funcgraph_entry:                   |    freeze_super() {
+           <...>-5086  [002]    0.1353871404575: funcgraph_entry:        0.355 us   |      down_write();
+           <...>-5086  [002]    0.1353871405103: funcgraph_entry:        0.179 us   |      up_write();
+           <...>-5086  [002]    0.1353871405475: funcgraph_entry:      # 8157.458 us |      percpu_down_write();
+           <...>-5086  [002]    0.1353879564566: funcgraph_entry:        0.752 us   |      down_write();
+           <...>-5086  [002]    0.1353879565499: funcgraph_entry:      # 5965.246 us |      percpu_down_write();
+           <...>-5086  [002]    0.1353885532231: funcgraph_entry:      + 22.944 us  |      sync_filesystem();
+           <...>-5086  [002]    0.1353885555723: funcgraph_entry:      # 6011.502 us |      percpu_down_write();
+           <...>-5086  [002]    0.1353891569581: funcgraph_entry:      # 3429.802 us |      ext4_freeze();
+           <...>-5086  [002]    0.1353895001075: funcgraph_entry:        0.333 us   |      up_write();
+           <...>-5086  [002]    0.1353895001564: funcgraph_exit:       # 23597.295 us |    }
+           <...>-5086  [002]    0.1353895001814: funcgraph_exit:       # 23603.238 us |  }
+```
+
 ### Why does xfs always fail when fsfreeze is used?
 
 In both environments, `freeze_super` actually succeeds to freeze the xfs file system when the block device is gone.
@@ -508,130 +633,158 @@ The `dmsetup` userspace utility has no need to attempt to open the mount point (
 
 It stands to reason that, even if `dmsetup suspend` can erroneously freeze an ext4 file system with a broken block device on Rocky, `dmsetup resume` should be able to unfreeze it.
 
-# Kernel code executed by both commands
+### Why do all tests pass for Ubuntu (new)?
 
-## Test methodology
+As mentioned previously, Rocky and Ubuntu (old) are each missing different patches from https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/log/?h=return-sync-fs-errors-5.17.
 
-1. Create a simple Longhorn volume with one replica and one engine inside a container.
+* Because Rocky is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), it is not able to abort out of ANY `freeze_super` call as a result of `sync_filesystem` errors.
+* Because Ubuntu (old) is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=949d88a93df5b8324d6a05bad9467d28e4b9eba6), it is not able to report xfs-specific errors up through `sync_filesystem` to `freeze_super`. As a result, it is not able to abort out of `freeze_super` calls when these xfs-specific errors occur.
 
-```
-# Use docker.
-docker run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
-
-# Or, use nerdctl.
-nerdctl run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
-```
-
-2. Create an ext4 or xfs file system on the volume.
-3. Mount the volume to `/mnt/test`.
-4. Use dd on a loop to keep up a stream of constant writes to a file on the file system. (Unnecessary in this section, but done for consistency.)
+All four patches [hit the kernel in v5.17](https://github.com/torvalds/linux/commit/ea7b3e6d42d7afa141ff765099d6b4ea406001bc). Since Ubuntu (new) runs `v6.5.0.9-generic`, it benefits. In all four file system and command combinations we tested, `freeze_super` correctly fails during `sync_filesystem`. Actual file system freeze code is not run, and the file system remains unfrozen, allowing for cleanup.
 
 ```
-while true; do dd of=/mnt/test/file if=/dev/urandom bs=16M; done
-```
+# ext4, fsfreeze
 
-5. Optional, use [strace](https://man7.org/linux/man-pages/man1/strace.1.html) to monitor system calls as either command executes.
-6. Use [trace-cmd](https://man7.org/linux/man-pages/man1/trace-cmd.1.html) as a frontend to the kernel's builtin ftrace tracer to monitor kernel function calls as either command executes.
-
-## Similarities
-
-At the outset of this investigation, we assumed that `dmsetup suspend` and `fsfreeze -f` were fundamentally different operations that had similar effects (flushing I/O and ensuring no additional writes could reach the volume until reversed). However, where file system interactions are concerned, the two commands execute the same kernel code.
-
-### dmsetup suspend
-
-In the `dmsetup` case, we must first create a Device Mapper linear device on top of the volume. Then, we mount that device to the expected location.
-
-```
-[root@eweber-engine-test eweber]# dmsetup create test --table "0 $(blockdev --getsz /dev/longhorn/test) linear /dev/longhorn/test 0"
-
-[root@eweber-engine-test eweber]# mkfs.ext4 /dev/mapper/test
-mke2fs 1.46.5 (30-Dec-2021)
-Discarding device blocks: done                            
-Creating filesystem with 2621440 4k blocks and 655360 inodes
-Filesystem UUID: 3a118df8-31b5-4f6e-8e4e-ecaa03dc5f7a
-Superblock backups stored on blocks: 
-        32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632
-
-Allocating group tables: done                            
-Writing inode tables: done                            
-Creating journal (16384 blocks): done
-Writing superblocks and filesystem accounting information: done 
-
-[root@eweber-engine-test eweber]# mount /dev/mapper/test /mnt/test
-```
-
-`dmsetup suspend` calls `freeze_super` (and the underlying file system's freeze functions).
-
-```
-           <...>-3212  [001]    0.878436227234: funcgraph_entry:                   |  dev_suspend() {
-           <...>-3212  [001]    0.878436228568: funcgraph_entry:                   |    down_read() {
-           <...>-3212  [001]    0.878436228896: funcgraph_entry:        0.253 us   |      __cond_resched();
-           <...>-3212  [001]    0.878436229565: funcgraph_exit:         1.144 us   |    }
-           <...>-3212  [001]    0.878436229859: funcgraph_entry:                   |    __find_device_hash_cell() {
-           <...>-3212  [001]    0.878436230813: funcgraph_entry:        0.635 us   |      dm_get();
-           <...>-3212  [001]    0.878436231775: funcgraph_exit:         1.948 us   |    }
-           <...>-3212  [001]    0.878436231972: funcgraph_entry:        0.187 us   |    up_read();
-           <...>-3212  [001]    0.878436232727: funcgraph_entry:        0.180 us   |    dm_suspended_md();
-           <...>-3212  [001]    0.878436233152: funcgraph_entry:                   |    dm_suspend() {
-           <...>-3212  [001]    0.878436233429: funcgraph_entry:                   |      mutex_lock() {
-           <...>-3212  [001]    0.878436233690: funcgraph_entry:        0.351 us   |        __cond_resched();
-           <...>-3212  [001]    0.878436234092: funcgraph_exit:         0.686 us   |      }
-           <...>-3212  [001]    0.878436234747: funcgraph_entry:                   |      __dm_suspend() {
-           <...>-3212  [001]    0.878436235210: funcgraph_entry:        1.030 us   |        dm_table_presuspend_targets();
-           <...>-3212  [001]    0.878436236630: funcgraph_entry:                   |        freeze_bdev() {
-           <...>-3212  [001]    0.878436236899: funcgraph_entry:                   |          mutex_lock() {
-           <...>-3212  [001]    0.878436237075: funcgraph_entry:        0.179 us   |            __cond_resched();
-           <...>-3212  [001]    0.878436237565: funcgraph_exit:         0.778 us   |          }
-           <...>-3212  [001]    0.878436237968: funcgraph_entry:                   |          get_active_super() {
-           <...>-3212  [001]    0.878436238155: funcgraph_entry:        0.193 us   |            _raw_spin_lock();
-           <...>-3212  [001]    0.878436246604: funcgraph_entry:        0.888 us   |            grab_super();
-           <...>-3212  [001]    0.878436247666: funcgraph_entry:        0.256 us   |            up_write();
-           <...>-3212  [001]    0.878436248050: funcgraph_exit:       + 10.114 us  |          }
-           <...>-3212  [001]    0.878436248783: funcgraph_entry:                   |          freeze_super() {
-           <...>-3212  [001]    0.878436249064: funcgraph_entry:        0.275 us   |            down_write();
-           <...>-3212  [001]    0.878436249586: funcgraph_entry:        0.175 us   |            up_write();
-           <...>-3212  [001]    0.878436249987: funcgraph_entry:      # 6932.678 us |            percpu_down_write();
-           <...>-3212  [001]    0.878443184838: funcgraph_entry:        0.509 us   |            down_write();
-           <...>-3212  [001]    0.878443185559: funcgraph_entry:      # 5974.983 us |            percpu_down_write();
-           <...>-3212  [001]    0.878449162587: funcgraph_entry:      + 27.267 us  |            sync_filesystem();
-           <...>-3212  [001]    0.878449190034: funcgraph_entry:      # 5981.525 us |            percpu_down_write();
-           <...>-3212  [001]    0.878455174124: funcgraph_entry:      # 10180.372 us |            ext4_freeze();
-           <...>-3212  [001]    0.878465356669: funcgraph_entry:        0.504 us   |            up_write();
-           <...>-3212  [001]    0.878465357296: funcgraph_exit:       # 29108.544 us |          }
-           <...>-3212  [001]    0.878465358018: funcgraph_entry:        0.283 us   |          deactivate_super();
-           <...>-3212  [001]    0.878465358578: funcgraph_entry:                   |          filemap_write_and_wait_range() {
-           <...>-3212  [001]    0.878465358986: funcgraph_entry:        1.162 us   |            __filemap_fdatawrite_range();
-           <...>-3212  [001]    0.878465360421: funcgraph_entry:        1.384 us   |            __filemap_fdatawait_range();
-           <...>-3212  [001]    0.878465361984: funcgraph_entry:        0.298 us   |            filemap_check_errors();
-           <...>-3212  [001]    0.878465362405: funcgraph_exit:         3.856 us   |          }
-           <...>-3212  [001]    0.878465362770: funcgraph_entry:        0.187 us   |          mutex_unlock();
-           <...>-3212  [001]    0.878465363188: funcgraph_exit:       # 29126.589 us |        }
-...
-```
-
-### fsfreeze -f
-
-`fsfreeze -f` calls `freeze_super` (and the underlying file system's freeze functions). We might expect to see [a call to ioctl_fsfreeze](https://github.com/torvalds/linux/blob/8bb7eca972ad531c9b149c0a51ab43a417385813/fs/ioctl.c#L390-L405) in this trace, but the kernel compiler appears to have inlined it (making it invisible to us).
-
-```
-[root@eweber-engine-test eweber]# trace-cmd stream -g do_vfs_ioctl --max-graph-depth 3 -p function_graph fsfreeze -f /mnt/test
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# trace-cmd record -g freeze_super --max-graph-depth 4 -p function_graph -F fsfreeze -f /mnt/test
   plugin 'function_graph'
-           <...>-5086  [002]    0.1353871399735: funcgraph_entry:                   |  do_vfs_ioctl() {
-           <...>-5086  [002]    0.1353871401279: funcgraph_entry:                   |    ns_capable() {
-           <...>-5086  [002]    0.1353871401703: funcgraph_entry:        1.898 us   |      security_capable();
-           <...>-5086  [002]    0.1353871403894: funcgraph_exit:         2.704 us   |    }
-           <...>-5086  [002]    0.1353871404302: funcgraph_entry:                   |    freeze_super() {
-           <...>-5086  [002]    0.1353871404575: funcgraph_entry:        0.355 us   |      down_write();
-           <...>-5086  [002]    0.1353871405103: funcgraph_entry:        0.179 us   |      up_write();
-           <...>-5086  [002]    0.1353871405475: funcgraph_entry:      # 8157.458 us |      percpu_down_write();
-           <...>-5086  [002]    0.1353879564566: funcgraph_entry:        0.752 us   |      down_write();
-           <...>-5086  [002]    0.1353879565499: funcgraph_entry:      # 5965.246 us |      percpu_down_write();
-           <...>-5086  [002]    0.1353885532231: funcgraph_entry:      + 22.944 us  |      sync_filesystem();
-           <...>-5086  [002]    0.1353885555723: funcgraph_entry:      # 6011.502 us |      percpu_down_write();
-           <...>-5086  [002]    0.1353891569581: funcgraph_entry:      # 3429.802 us |      ext4_freeze();
-           <...>-5086  [002]    0.1353895001075: funcgraph_entry:        0.333 us   |      up_write();
-           <...>-5086  [002]    0.1353895001564: funcgraph_exit:       # 23597.295 us |    }
-           <...>-5086  [002]    0.1353895001814: funcgraph_exit:       # 23603.238 us |  }
+fsfreeze: /mnt/test: freeze failed: Input/output error
+
+        fsfreeze-27697 [002]  2199.131288: funcgraph_entry:                   |      sync_blockdev() {
+        fsfreeze-27697 [002]  2199.131288: funcgraph_entry:        3.780 us   |        filemap_write_and_wait_range();
+        fsfreeze-27697 [002]  2199.131292: funcgraph_exit:         4.545 us   |      }
+        fsfreeze-27697 [002]  2199.131293: funcgraph_exit:       $ 124998814 us |    }
+
+# sync_blockdev fails, so the `percpu_sem` is released instead of freeze code being executed.
+
+        fsfreeze-27697 [002]  2199.131293: funcgraph_entry:                   |    percpu_up_write() {
+        fsfreeze-27697 [002]  2199.131294: funcgraph_entry:                   |      __wake_up() {
+        fsfreeze-27697 [002]  2199.131294: funcgraph_entry:        0.816 us   |        __wake_up_common_lock();
+        fsfreeze-27697 [002]  2199.131295: funcgraph_exit:         1.509 us   |      }
+        fsfreeze-27697 [002]  2199.131296: funcgraph_entry:                   |      rcu_sync_exit() {
+        fsfreeze-27697 [002]  2199.131296: funcgraph_entry:        0.372 us   |        _raw_spin_lock_irq();
+        fsfreeze-27697 [002]  2199.131297: funcgraph_entry:        1.554 us   |        call_rcu();
+        fsfreeze-27697 [002]  2199.131299: funcgraph_entry:        0.355 us   |        _raw_spin_unlock_irq();
+        fsfreeze-27697 [002]  2199.131300: funcgraph_exit:         3.610 us   |      }
+        fsfreeze-27697 [002]  2199.131300: funcgraph_exit:         6.381 us   |    }
+        fsfreeze-27697 [002]  2199.131300: funcgraph_entry:                   |    percpu_up_write() {
+        fsfreeze-27697 [002]  2199.131301: funcgraph_entry:                   |      __wake_up() {
+        fsfreeze-27697 [002]  2199.131301: funcgraph_entry:      + 15.984 us  |        __wake_up_common_lock();
+        fsfreeze-27697 [002]  2199.131318: funcgraph_exit:       + 16.704 us  |      }
+        fsfreeze-27697 [002]  2199.131318: funcgraph_entry:                   |      rcu_sync_exit() {
+        fsfreeze-27697 [002]  2199.131318: funcgraph_entry:        0.377 us   |        _raw_spin_lock_irq();
+        fsfreeze-27697 [002]  2199.131319: funcgraph_entry:        0.743 us   |        call_rcu();
+        fsfreeze-27697 [002]  2199.131320: funcgraph_entry:        0.335 us   |        _raw_spin_unlock_irq();
+        fsfreeze-27697 [002]  2199.131321: funcgraph_exit:         2.684 us   |      }
+        fsfreeze-27697 [002]  2199.131321: funcgraph_exit:       + 20.554 us  |    }
+```
+
+```
+# xfs, fsfreeze
+
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# trace-cmd record -g freeze_super --max-graph-depth 4 -p function_graph -F fsfreeze -f /mnt/test
+  plugin 'function_graph'
+fsfreeze: /mnt/test: freeze failed: Input/output error
+
+        fsfreeze-34581 [001]  2555.782108: funcgraph_entry:                   |      xfs_fs_sync_fs() {
+        fsfreeze-34581 [001]  2555.782109: funcgraph_entry:        6.537 us   |        xfs_log_force();
+        fsfreeze-34581 [001]  2555.782116: funcgraph_exit:         7.497 us   |      }
+        fsfreeze-34581 [001]  2555.782116: funcgraph_exit:       $ 125695011 us |    }
+
+# xfs_fs_sync_fs fails, so the `percpu_sem` is released instead of freeze code being executed.
+
+        fsfreeze-34581 [001]  2555.782117: funcgraph_entry:                   |    percpu_up_write() {
+        fsfreeze-34581 [001]  2555.782117: funcgraph_entry:                   |      __wake_up() {
+        fsfreeze-34581 [001]  2555.782117: funcgraph_entry:        1.053 us   |        __wake_up_common_lock();
+        fsfreeze-34581 [001]  2555.782119: funcgraph_exit:         1.629 us   |      }
+        fsfreeze-34581 [001]  2555.782119: funcgraph_entry:                   |      rcu_sync_exit() {
+        fsfreeze-34581 [001]  2555.782120: funcgraph_entry:        0.287 us   |        _raw_spin_lock_irq();
+        fsfreeze-34581 [001]  2555.782121: funcgraph_entry:        1.246 us   |        call_rcu();
+        fsfreeze-34581 [001]  2555.782122: funcgraph_entry:        0.399 us   |        _raw_spin_unlock_irq();
+        fsfreeze-34581 [001]  2555.782123: funcgraph_exit:         3.402 us   |      }
+        fsfreeze-34581 [001]  2555.782123: funcgraph_exit:         6.315 us   |    }
+        fsfreeze-34581 [001]  2555.782123: funcgraph_entry:                   |    percpu_up_write() {
+        fsfreeze-34581 [001]  2555.782124: funcgraph_entry:                   |      __wake_up() {
+        fsfreeze-34581 [001]  2555.782124: funcgraph_entry:      + 17.528 us  |        __wake_up_common_lock();
+        fsfreeze-34581 [001]  2555.782142: funcgraph_exit:       + 18.121 us  |      }
+        fsfreeze-34581 [001]  2555.782142: funcgraph_entry:                   |      rcu_sync_exit() {
+        fsfreeze-34581 [001]  2555.782142: funcgraph_entry:        0.246 us   |        _raw_spin_lock_irq();
+        fsfreeze-34581 [001]  2555.782143: funcgraph_entry:        0.497 us   |        call_rcu();
+        fsfreeze-34581 [001]  2555.782143: funcgraph_entry:        0.227 us   |        _raw_spin_unlock_irq();
+        fsfreeze-34581 [001]  2555.782144: funcgraph_exit:         1.779 us   |      }
+        fsfreeze-34581 [001]  2555.782144: funcgraph_exit:       + 20.760 us  |    }
+```
+
+```
+# ext4, dmsetup suspend
+
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# trace-cmd record -g dm_suspend --max-graph-depth 7 -p function_graph -F dmsetup suspend /dev/mapper/test
+  plugin 'function_graph'
+device-mapper: suspend ioctl on test  failed: Input/output error
+Command failed.
+
+         dmsetup-649130 [000]  4374.119724: funcgraph_entry:                   |            sync_blockdev() {
+         dmsetup-649130 [000]  4374.119724: funcgraph_entry:        3.833 us   |              filemap_write_and_wait_range();
+         dmsetup-649130 [000]  4374.119728: funcgraph_exit:         4.496 us   |            }
+         dmsetup-649130 [000]  4374.119728: funcgraph_exit:       $ 122709683 us |          }
+
+# sync_blockdev fails, so the `percpu_sem` is released instead of freeze code being executed.
+
+         dmsetup-649130 [000]  4374.119729: funcgraph_entry:                   |          percpu_up_write() {
+         dmsetup-649130 [000]  4374.119730: funcgraph_entry:                   |            __wake_up() {
+         dmsetup-649130 [000]  4374.119730: funcgraph_entry:        1.086 us   |              __wake_up_common_lock();
+         dmsetup-649130 [000]  4374.119731: funcgraph_exit:         1.721 us   |            }
+         dmsetup-649130 [000]  4374.119732: funcgraph_entry:                   |            rcu_sync_exit() {
+         dmsetup-649130 [000]  4374.119732: funcgraph_entry:        0.383 us   |              _raw_spin_lock_irq();
+         dmsetup-649130 [000]  4374.119733: funcgraph_entry:        1.585 us   |              call_rcu();
+         dmsetup-649130 [000]  4374.119735: funcgraph_entry:        0.362 us   |              _raw_spin_unlock_irq();
+         dmsetup-649130 [000]  4374.119735: funcgraph_exit:         3.793 us   |            }
+         dmsetup-649130 [000]  4374.119736: funcgraph_exit:         6.728 us   |          }
+         dmsetup-649130 [000]  4374.119736: funcgraph_entry:                   |          percpu_up_write() {
+         dmsetup-649130 [000]  4374.119737: funcgraph_entry:                   |            __wake_up() {
+         dmsetup-649130 [000]  4374.119737: funcgraph_entry:      + 10.881 us  |              __wake_up_common_lock();
+         dmsetup-649130 [000]  4374.119748: funcgraph_exit:       + 11.660 us  |            }
+         dmsetup-649130 [000]  4374.119749: funcgraph_entry:                   |            rcu_sync_exit() {
+         dmsetup-649130 [000]  4374.119749: funcgraph_entry:        0.748 us   |              _raw_spin_lock_irq();
+         dmsetup-649130 [000]  4374.119750: funcgraph_entry:        0.719 us   |              call_rcu();
+         dmsetup-649130 [000]  4374.119751: funcgraph_entry:        0.311 us   |              _raw_spin_unlock_irq();
+         dmsetup-649130 [000]  4374.119752: funcgraph_exit:         3.053 us   |            }
+         dmsetup-649130 [000]  4374.119752: funcgraph_exit:       + 15.741 us  |          }
+```
+
+```
+# xfs, dmsetup suspend
+
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# trace-cmd record -g dm_suspend --max-graph-depth 7 -p function_graph -F dmsetup suspend /dev/mapper/test
+  plugin 'function_graph'
+device-mapper: suspend ioctl on test  failed: Input/output error
+
+         dmsetup-1231464 [002] 69949.597824: funcgraph_entry:                   |            xfs_fs_sync_fs() {
+         dmsetup-1231464 [002] 69949.597825: funcgraph_entry:        7.674 us   |              xfs_log_force();
+         dmsetup-1231464 [002] 69949.597833: funcgraph_exit:         8.694 us   |            }
+         dmsetup-1231464 [002] 69949.597833: funcgraph_exit:       $ 131845458 us |          }
+
+# xfs_fs_sync_fs fails, so the `percpu_sem` is released instead of freeze code being executed.
+
+         dmsetup-1231464 [002] 69949.597834: funcgraph_entry:                   |          percpu_up_write() {
+         dmsetup-1231464 [002] 69949.597835: funcgraph_entry:                   |            __wake_up() {
+         dmsetup-1231464 [002] 69949.597835: funcgraph_entry:        0.762 us   |              __wake_up_common_lock();
+         dmsetup-1231464 [002] 69949.597836: funcgraph_exit:         1.258 us   |            }
+         dmsetup-1231464 [002] 69949.597836: funcgraph_entry:                   |            rcu_sync_exit() {
+         dmsetup-1231464 [002] 69949.597837: funcgraph_entry:        0.284 us   |              _raw_spin_lock_irq();
+         dmsetup-1231464 [002] 69949.597838: funcgraph_entry:        1.711 us   |              call_rcu();
+         dmsetup-1231464 [002] 69949.597840: funcgraph_entry:        0.275 us   |              _raw_spin_unlock_irq();
+         dmsetup-1231464 [002] 69949.597840: funcgraph_exit:         3.813 us   |            }
+         dmsetup-1231464 [002] 69949.597840: funcgraph_exit:         6.184 us   |          }
+         dmsetup-1231464 [002] 69949.597841: funcgraph_entry:                   |          percpu_up_write() {
+         dmsetup-1231464 [002] 69949.597841: funcgraph_entry:                   |            __wake_up() {
+         dmsetup-1231464 [002] 69949.597841: funcgraph_entry:      + 14.798 us  |              __wake_up_common_lock();
+         dmsetup-1231464 [002] 69949.597856: funcgraph_exit:       + 15.344 us  |            }
+         dmsetup-1231464 [002] 69949.597857: funcgraph_entry:                   |            rcu_sync_exit() {
+         dmsetup-1231464 [002] 69949.597857: funcgraph_entry:        0.271 us   |              _raw_spin_lock_irq();
+         dmsetup-1231464 [002] 69949.597858: funcgraph_entry:        0.557 us   |              call_rcu();
+         dmsetup-1231464 [002] 69949.597858: funcgraph_entry:        0.268 us   |              _raw_spin_unlock_irq();
+         dmsetup-1231464 [002] 69949.597859: funcgraph_exit:         2.166 us   |            }
+         dmsetup-1231464 [002] 69949.597859: funcgraph_exit:       + 18.497 us  |          }
 ```
 
 # Other investigation questions
