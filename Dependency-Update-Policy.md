@@ -14,7 +14,8 @@ For each feature release, need to update the following dependencies.
 
 > 1. When updating versions, it is necessary to ensure that there will be no breaking changes causing incompatibility.
 > 2. DISALLOW updating the dependencies with major or minor version changes, as they could cause breaking changes.
-> 3. To resolve vulnerability issues, update the dependencies with minor version changes, ensure compatibility, and run complete end-to-end tests.
+> 3. To resolve vulnerability issues, update the dependencies with the patch version only to ensure compatibility.
+> 4. If need to update minor versions of dependencies for inevitable reasons, need to ensure compatibility and run complete end-to-end tests.
 
 - Component container base image
 - Kubernetes libs
