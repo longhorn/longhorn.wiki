@@ -6,6 +6,7 @@
   * [Tested environments](#tested-environments)
   * [Test methodology](#test-methodology)
   * [Results](#results)
+    * [Typical failure output](#typical-failure-output)
     * [Matrix](#matrix)
   * [Explanations with kernel code](#explanations-with-kernel-code)
 * [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
@@ -99,8 +100,6 @@ root@eweber-v126-worker-9c1451b4-kgxdq:~# uname -r
 
 ## Test methodology
 
-### Typical failure scenario
-
 1. Create a simple Longhorn volume with one replica and one engine inside a container.
 
 ```
@@ -155,7 +154,7 @@ while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e freez
 
 ## Results
 
-### Typical failure scenario
+### Typical failure output
 
 These results are for an ext4 file system in the Ubuntu environment with `fsfreeze -f`.
 
