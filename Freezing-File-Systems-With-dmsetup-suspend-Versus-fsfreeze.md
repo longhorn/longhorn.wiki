@@ -6,7 +6,7 @@
   * [Tested environments](#tested-environments)
   * [Test methodology](#test-methodology)
   * [Results](#results)
-    * Matrix(#matrix)
+    * [Matrix](#matrix)
   * [Explanations with kernel code](#explanations-with-kernel-code)
 * [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
 * [Other investigation questions](#other-investigation-topics)
