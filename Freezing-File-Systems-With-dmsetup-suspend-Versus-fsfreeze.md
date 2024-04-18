@@ -319,23 +319,11 @@ Alternatively, Ubuntu code can be browsed online.
 
 https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/?h=Ubuntu-5.15.0-102.112
 
-### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but always succeed on Ubuntu (old)?
-
-The Ubuntu (old) version of `freeze_super` has [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), but the Rocky version does not: https://www.diffchecker.com/9APEhdvg/.
-
-Using `trace-cmd`, we see the following:
-* In the Rocky system, after `sync_filesystem`, `percpu_down_write` and `ext4_freeze` are called. This completes the freeze.
-* In the Ubuntu (old) system, after `sync_filesystem`, `percpu_up_write` is called and no freeze commands. This is the work of the patch. Anything `freeze_super` did is undone and `freeze_super` returns.
-
-https://www.diffchecker.com/asMoaRPn/
-
-So both `dmsetup suspend` and `fsfreeze -f` FAIL to freeze an ext4 file system on Ubuntu when the block device is broken (leaving it unfrozen and unstuck, which is good). They both SUCCEED to freeze an ext4 file system on Rocky when the block device is broken.
-
 ### Do fsfreeze and dmsetup suspend call the same code?
 
 Yes. At the outset of this investigation, we assumed that `dmsetup suspend` and `fsfreeze -f` were fundamentally different operations that had similar effects (flushing I/O and ensuring no additional writes could reach the volume until reversed). However, where file system interactions are concerned, the two commands execute the same kernel code, starting with a call to the `freeze_super` function.
 
-## Test methodology
+## Investigation methodology
 
 1. Create a simple Longhorn volume with one replica and one engine inside a container.
 
@@ -456,6 +444,18 @@ Writing superblocks and filesystem accounting information: done
            <...>-5086  [002]    0.1353895001564: funcgraph_exit:       # 23597.295 us |    }
            <...>-5086  [002]    0.1353895001814: funcgraph_exit:       # 23603.238 us |  }
 ```
+
+### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but always succeed on Ubuntu (old)?
+
+The Ubuntu (old) version of `freeze_super` has [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), but the Rocky version does not: https://www.diffchecker.com/9APEhdvg/.
+
+Using `trace-cmd`, we see the following:
+* In the Rocky system, after `sync_filesystem`, `percpu_down_write` and `ext4_freeze` are called. This completes the freeze.
+* In the Ubuntu (old) system, after `sync_filesystem`, `percpu_up_write` is called and no freeze commands. This is the work of the patch. Anything `freeze_super` did is undone and `freeze_super` returns.
+
+https://www.diffchecker.com/asMoaRPn/
+
+So both `dmsetup suspend` and `fsfreeze -f` FAIL to freeze an ext4 file system on Ubuntu when the block device is broken (leaving it unfrozen and unstuck, which is good). They both SUCCEED to freeze an ext4 file system on Rocky when the block device is broken.
 
 ### Why does xfs always fail when fsfreeze is used?
 
