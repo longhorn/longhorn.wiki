@@ -1,6 +1,7 @@
 # Contents
 
 * [Purpose](#purpose)
+* [Resolution summary](#resolution-summary)
 * [Failing test case](#failing-test-case)
   * [Overview](#overview)
   * [Tested environments](#tested-environments)
@@ -22,6 +23,10 @@ The goal of https://github.com/longhorn/longhorn/issues/2187 is to find a safe w
 The decision was made to pursue the `fsfreeze` in the short term if it could be done safely. While implementing it, we discovered a test case in which an instance-manager crashing at the wrong time could strand workload processes in an uninterruptible sleep state. The only resolution to this situation is a full (potentially hard) node reboot. Further investigation also showed that this was possible in the `dmsetup suspend` case as well.
 
 This page serves as a location to document the ongoing investigation into this potential issue.
+
+# Resolution summary
+
+For reasons discussed in-depth below, kernels < `v5.17` are vulnerable to the issue under investigation. Depending on the particular backports they include, these kernels may exhibit different behaviors when running ext4 vs xfs file systems. Kernels >= `v5.17` are not vulnerable for ext4 and xfs. Other file systems were not tested.
 
 # Failing test case
 
