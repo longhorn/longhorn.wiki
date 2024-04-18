@@ -2,6 +2,12 @@
 
 * [Purpose](#purpose)
 * [Failing test case](#failing-test-case)
+  * [Overview](#overview)
+  * [Tested environments](#tested-environments)
+  * [Test methodology](#test-methodology)
+  * [Results](#results)
+    * Matrix(#matrix)
+  * [Explanations with kernel code](#explanations-with-kernel-code)
 * [Kernel code executed by both commands](#kernel-code-executed-by-both-commands)
 * [Other investigation questions](#other-investigation-topics)
   * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device)
