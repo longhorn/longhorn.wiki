@@ -34,6 +34,8 @@ In certain environments, with certain file systems, if the instance-manager cras
 * The mounted file system cannot be unmounted (due to the stuck workload process). The CSI flow cannot make progress.
 * The dirty page cache on the node remains as full as it was when the instance-manager crashed. The file system cannot be unmounted, and the pages cannot be written out (or apparently discarded).
 
+After the testing and discussion below, we have determined that kernels >= `5.17.0` or kernels with ALL of the top four patches from [this branch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/log/?h=return-sync-fs-errors-5.17) do NOT fail in this way.
+
 ## Tested environments
 
 We tested both ext4 and xfs file systems in the following environments:
@@ -71,7 +73,7 @@ fsfreeze from util-linux 2.37.4
 5.14.0-362.24.1.el9_3.0.1.x86_64
 ```
 
-### Ubuntu
+### Ubuntu (old)
 
 ```
 PRETTY_NAME="Ubuntu 22.04.2 LTS"
@@ -96,6 +98,35 @@ fsfreeze from util-linux 2.37.2
 
 root@eweber-v126-worker-9c1451b4-kgxdq:~# uname -r
 5.15.0-102-generic
+```
+
+### Ubuntu (new)
+
+```
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# cat /etc/os-release
+PRETTY_NAME="Ubuntu 23.10"
+NAME="Ubuntu"
+VERSION_ID="23.10"
+VERSION="23.10 (Mantic Minotaur)"
+VERSION_CODENAME=mantic
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=mantic
+LOGO=ubuntu-logo
+
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# dmsetup version
+Library version:   1.02.185 (2022-05-18)
+Driver version:    4.48.0
+
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# fsfreeze -V
+fsfreeze from util-linux 2.39.1
+
+root@ubuntu-s-4vcpu-8gb-sfo3-01:~# uname -r
+6.5.0-9-generic
 ```
 
 ## Test methodology
@@ -156,7 +187,7 @@ while true; do ps -eo pid,ppid,pgid,user,stat,pcpu,comm,wchan:32 | grep -e freez
 
 ### Typical failure output
 
-These results are for an ext4 file system in the Ubuntu environment with `fsfreeze -f`.
+These results are for an ext4 file system in the Ubuntu (old) environment with `fsfreeze -f`.
 
 Some numbers from the dirty page cache monitor before `fsfreeze -f`:
 
@@ -230,16 +261,20 @@ umount: /mnt/test: target is busy.
 
 ### Matrix
 
-Environment            | Result
------------            | ------
-fsfreeze, ext4, Rocky  | FAIL (2x)
-fsfreeze, ext4, Ubuntu | PASS (2x) (`fsfreeze -f` failed with `Input/output error`, could get things unstuck)
-fsfreeze, xfs, Rocky   | FAIL (2x) (`fsfreeze: cannot open /mnt/test: Input/output error` when trying to unfreeze)
-fsfreeze, xfs, Ubuntu  | FAIL (2x) (`fsfreeze: cannot open /mnt/test: Input/output error` when trying to unfreeze)
-dmsetup, ext4, Rocky   | FAIL (2x)
-dmsetup, ext4, Ubuntu  | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
-dmsetup xfs, Rocky     | PASS (3x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
-dmsetup, xfs, Ubuntu   | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
+Environment                  | Result
+-----------                  | ------
+fsfreeze, ext4, Rocky        | FAIL (2x)
+fsfreeze, ext4, Ubuntu (old) | PASS (2x) (`fsfreeze -f` failed with `Input/output error`, could get things unstuck)
+fsfreeze, xfs, Rocky         | FAIL (2x) (`fsfreeze: cannot open /mnt/test: Input/output error` when trying to unfreeze)
+fsfreeze, xfs, Ubuntu (old)  | FAIL (2x) (`fsfreeze: cannot open /mnt/test: Input/output error` when trying to unfreeze)
+dmsetup, ext4, Rocky         | FAIL (2x)
+dmsetup, ext4, Ubuntu (old)  | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
+dmsetup xfs, Rocky           | PASS (3x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
+dmsetup, xfs, Ubuntu (old)   | PASS (2x) (`dmsetup suspend` succeeded, but a `dmsetup resume` could get things unstuck)
+fsfreeze, ext4, Ubuntu (old) | PASS (1x) (`fsfreeze -f` failed with `Input/output error`, could get things unstuck)
+fsfreeze, xfs, Ubuntu (old)  | PASS (1x) (`fsfreeze -f` failed with `Input/output error`, could get things unstuck)
+dmsetup, ext4, Ubuntu (old)  | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
+dmsetup, xfs, Ubuntu (old)   | PASS (1x) (`dmsetup suspend` failed with `Input/output error`, could get things unstuck)
 
 ## Explanations with kernel code
 
@@ -280,13 +315,13 @@ Alternatively, Ubuntu code can be browsed online.
 
 https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/?h=Ubuntu-5.15.0-102.112
 
-### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but always succeed on Ubuntu?
+### Why does ext4 always fail on Rocky (with both dmsetup suspend and fsfreeze) but always succeed on Ubuntu (old)?
 
-The Ubuntu version of `freeze_super` has [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), but the Rocky version does not: https://www.diffchecker.com/9APEhdvg/.
+The Ubuntu (old) version of `freeze_super` has [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3), but the Rocky version does not: https://www.diffchecker.com/9APEhdvg/.
 
 Using `trace-cmd`, we see the following:
 * In the Rocky system, after `sync_filesystem`, `percpu_down_write` and `ext4_freeze` are called. This completes the freeze.
-* In the Ubuntu system, after `sync_filesystem`, `percpu_up_write` is called and no freeze commands. This is the work of the patch. Anything `freeze_super` did is undone and `freeze_super` returns.
+* In the Ubuntu (old) system, after `sync_filesystem`, `percpu_up_write` is called and no freeze commands. This is the work of the patch. Anything `freeze_super` did is undone and `freeze_super` returns.
 
 https://www.diffchecker.com/asMoaRPn/
 
@@ -299,7 +334,7 @@ In both environments, `freeze_super` actually succeeds to freeze the xfs file sy
 https://www.diffchecker.com/qGPCnkI6/
 
 This is a bit surprising, and we don't have a perfect answer for why. Some ideas:
-* Rocky is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3) and Ubuntu is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=949d88a93df5b8324d6a05bad9467d28e4b9eba6). Perhaps if either distribution had both, the behavior would be different? (TODO: Test with a maximally updated kernel.)
+* Rocky is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=5167901a34efc2ef7ee8c4abd66024fb608118a3) and Ubuntu (old) is missing [this patch](https://git.kernel.org/pub/scm/linux/kernel/git/djwong/xfs-linux.git/commit/?h=return-sync-fs-errors-5.17&id=949d88a93df5b8324d6a05bad9467d28e4b9eba6). Perhaps if either distribution had both, the behavior would be different? (TODO: Test with a maximally updated kernel.)
 * ext4 remounts read only when I/O errors occur, but xfs does not. The Rocky system already ignores `sync_filesystem` errors, but perhaps `__sync_blockdev` does not return an error here while the file system is mounted read/write?
 
 ext4 remounts read only when I/O errors occur, but xfs does not. An `strace` shows that, in the ext4 case, `fsfreeze -u` succeeds to `
@@ -318,7 +353,7 @@ https://www.diffchecker.com/XnfFK0Ap/
 
 `ext4_unfreeze` and `percpu_up_write` are not called in the broken block device case. The `percpu_up_write` call, specifically, is necessary to unblock workload processes in uninterruptible sleep. They are stuck in `percpu_rwsem_wait` and MUST have the thaw code release the `sb->s_writers.rw_sem` semaphore to wake up. Perhaps it is a kernel bug.
 
-In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), the necessary code is not called if the file system superblock is read-only:
+In all relevant versions of the kernel (Rocky, Ubuntu old, and the kernel master branch), the necessary code is not called if the file system superblock is read-only:
 
 * Rocky jumps over the call to `sb_freeze_unlock`.
 
@@ -367,10 +402,10 @@ static void sb_freeze_unlock(struct super_block *sb)
 }
 ```
 
-* Ubuntu [does the same thing](https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/fs/super.c?h=Ubuntu-5.15.0-102.112#n1747).
+* Ubuntu (old) [does the same thing](https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy/tree/fs/super.c?h=Ubuntu-5.15.0-102.112#n1747).
 * Master [does the same thing](https://github.com/torvalds/linux/blob/96fca68c4fbf77a8185eb10f7557e23352732ea2/fs/super.c#L2116-L2158).
 
-In all relevant versions of the kernel (Rocky, Ubuntu, and the kernel master branch), ext4 remounts itself read-only before the unfreeze call by the following mechanism:
+In all relevant versions of the kernel (Rocky, Ubuntu old, and the kernel master branch), ext4 remounts itself read-only before the unfreeze call by the following mechanism:
 
 * After the two minute iSCSI timeout, I/O errors occur.
 
