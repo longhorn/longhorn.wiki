@@ -12,7 +12,8 @@
   * [Explanations with kernel code](#explanations-with-kernel-code)
 * [Other investigation questions](#other-investigation-topics)
   * [Does dmsetup suspend freeze all file systems on a block device?](#does-dmsetup-suspend-freeze-all-file-systems-on-a-block-device)
-  * [Can we reduce danger by calling sync before dmsetup suspend or fsfreeze?](#Can-we-reduce-danger-by-calling-sync-before-dmsetup-suspend-or-fsfreeze)
+  * [Can we reduce danger by calling sync before dmsetup suspend or fsfreeze?](#can-we-reduce-danger-by-calling-sync-before-dmsetup-suspend-or-fsfreeze)
+  * [How do these methods impact block mode volumes?](#how-do-these-methods-impact-block-mode-volumes)
 
 # Purpose
 
@@ -984,4 +985,179 @@ Dirty:            229332 kB
 real    0m0.893s
 user    0m0.001s
 sys     0m0.002s
+```
+
+## How do these methods impact block mode volumes?
+
+### fsfreeze
+
+#### Quick answer
+
+`fsfreeze -f` does NOT affect block volumes. The longhorn-engine runs in an instance-manager container (and thus, in an instance-manager container's namespace). If a workload consumes a Longhorn volume in block mode and decides to mount a file system it contains, the file system is mounted in the workload pod's mount namespace. The mount cannot be seen from the instance-manager's mount namespace. It can also not be seen from the host's mount namespace. This prevents longhorn-engine from finding a mount point to run `fsfreeze -f` against.
+
+#### Evidence
+
+Modify the block_volume.yaml example to include a privileged security context and deploy it in a cluster running Longhorn `master-head`.
+
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: longhorn-block-vol
+  namespace: default
+spec:
+  accessModes:
+    - ReadWriteOnce
+  volumeMode: Block
+  storageClassName: longhorn
+  resources:
+    requests:
+      storage: 2Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: block-volume-test
+  namespace: default
+spec:
+  containers:
+    - name: block-volume-test
+      image: nginx:stable-alpine
+      imagePullPolicy: IfNotPresent
+      volumeDevices:
+        - devicePath: /dev/longhorn/testblk
+          name: block-vol
+      ports:
+        - containerPort: 80
+      securityContext:
+        privileged: true
+  volumes:
+    - name: block-vol
+      persistentVolumeClaim:
+        claimName: longhorn-block-vol
+```
+
+Mount the block volume to a mount point inside its container.
+
+```
+eweber@laptop:~/longhorn> k exec block-volume-test -- mkdir /mnt/testblk
+
+eweber@laptop:~/longhorn> k exec block-volume-test -- apk add e2fsprogs
+(1/4) Installing libblkid (2.38.1-r1)
+(2/4) Installing libcom_err (1.46.6-r0)
+(3/4) Installing e2fsprogs-libs (1.46.6-r0)
+(4/4) Installing e2fsprogs (1.46.6-r0)
+Executing busybox-1.35.0-r29.trigger
+OK: 45 MiB in 66 packages
+
+eweber@laptop:~/longhorn> k exec block-volume-test -- mkfs.ext4 /dev/longhorn/testblk
+mke2fs 1.46.6 (1-Feb-2023)
+Discarding device blocks: done                            
+Creating filesystem with 524288 4k blocks and 131072 inodes
+Filesystem UUID: d9264251-08cc-4bef-98ad-9f687a189c40
+Superblock backups stored on blocks: 
+        32768, 98304, 163840, 229376, 294912
+
+Allocating group tables: done                            
+Writing inode tables: done                            
+Creating journal (16384 blocks): done
+Writing superblocks and filesystem accounting information: done 
+
+eweber@laptop:~/longhorn> k exec block-volume-test -- mount /dev/longhorn/testblk /mnt/testblk
+
+eweber@laptop:~/longhorn> k exec block-volume-test -- touch /mnt/testblk/file
+# Successful.
+
+eweber@laptop:~/longhorn> k exec block-volume-test -- mount | grep test
+/dev/longhorn/testblk on /mnt/testblk type ext4 (rw,relatime)
+```
+
+Try to see the mount from the instance-manager container and the host. It is not possible.
+
+```
+eweber@laptop:~/longhorn> kl exec instance-manager-699da83c0e9d22726e667344227e096b -- mount | grep test
+# No result.
+
+eweber@laptop:~/longhorn> ssh root@143.198.232.225 mount | grep test
+# No result.
+```
+
+### dmsetup suspend
+
+#### Quick answer
+
+`dmsetup suspend` DOES affect block volumes. The DM_SUSPEND ioctl looks for file system superblocks in kernel space. It can successfully find and freeze the file system on a Longhorn block volume even if that file system is mounted in some other mount namespace (assuming the file system is on the root partition).
+
+#### Evidence
+
+We cannot currently do this with Longhorn in Kubernetes because we must create the Device Mapper linear device manually and expose it to the container.
+
+Run a simple Longhorn volume with Docker.
+
+```
+docker run --privileged -v /:/host --rm --net host --name test longhornio/longhorn-engine:master-head launch-simple-longhorn test 10g tgt-blockdev
+```
+
+Create a Device Mapper linear device and bind mount it into a workload container.
+
+```
+[root@eweber-engine-test longhorn-engine]# dmsetup create test --table "0 $(blockdev --getsz /dev/longhorn/test) linear /dev/longhorn/test 0"
+[root@eweber-engine-test longhorn-engine]# docker run -it -v /dev/mapper/test:/dev/longhorn/test --privileged --rm --name fake-vm ubuntu
+```
+
+Inside the workload container, create and mount a volume.
+
+```
+root@a53f8945a38c:/# mkfs.ext4 /dev/longhorn/test 
+mke2fs 1.46.5 (30-Dec-2021)
+Discarding device blocks: done                            
+Creating filesystem with 2621440 4k blocks and 655360 inodes
+Filesystem UUID: 4f676067-17d2-48ca-b59c-55c195e66e2e
+Superblock backups stored on blocks: 
+        32768, 98304, 163840, 229376, 294912, 819200, 884736, 1605632
+
+Allocating group tables: done                            
+Writing inode tables: done                            
+Creating journal (16384 blocks): done
+Writing superblocks and filesystem accounting information: done 
+
+root@a53f8945a38c:/# mkdir /mnt/test
+
+root@a53f8945a38c:/# mount /dev/longhorn/test /mnt/test
+
+root@a53f8945a38c:/# touch /mnt/test/file
+# Successful.
+```
+
+Use `trace-cmd` to run `dmsetup suspend` on the host. Notice that it finds an ext4 file system and freezes it.
+
+```
+[root@eweber-engine-test longhorn-engine]# trace-cmd stream -g dm_suspend --max-graph-depth 7 -p function_graph -F dmsetup suspend /dev
+/mapper/test
+  plugin 'function_graph'
+           ...
+           <...>-326357 [001]    0.95164195440664: funcgraph_entry:                   |            sync_filesystem() {
+           <...>-326357 [001]    0.95164195441236: funcgraph_entry:        1.422 us   |              writeback_inodes_sb();
+           <...>-326357 [001]    0.95164195443559: funcgraph_entry:        5.755 us   |              ext4_sync_fs();
+           <...>-326357 [001]    0.95164195449713: funcgraph_entry:        2.117 us   |              sync_blockdev_nowait();
+           <...>-326357 [001]    0.95164195452089: funcgraph_entry:        3.872 us   |              sync_inodes_sb();
+           <...>-326357 [001]    0.95164195456225: funcgraph_entry:        8.699 us   |              ext4_sync_fs();
+           <...>-326357 [001]    0.95164195465172: funcgraph_entry:        2.199 us   |              sync_blockdev();
+           <...>-326357 [001]    0.95164195467599: funcgraph_exit:       + 26.951 us  |            }
+           ...
+           <...>-326357 [001]    0.95164205439711: funcgraph_entry:                   |            ext4_freeze() {
+           <...>-326357 [001]    0.95164205440158: funcgraph_entry:        0.959 us   |              jbd2_journal_lock_updates();
+           <...>-326357 [001]    0.95164205441577: funcgraph_entry:      # 5745.082 us |              jbd2_journal_flush();
+           <...>-326357 [001]    0.95164211189715: funcgraph_entry:        0.429 us   |              ext4_orphan_file_empty();
+           <...>-326357 [001]    0.95164211190195: funcgraph_entry:      # 1674.269 us |              ext4_commit_super();
+           <...>-326357 [001]    0.95164212865624: funcgraph_entry:        1.410 us   |              jbd2_journal_unlock_updates();
+           <...>-326357 [001]    0.95164212867121: funcgraph_exit:       # 7427.433 us |            }
+           ...
+```
+
+The file system cannot be written to on the host. This isn't a very good test, though. Even if the file system weren't frozen, `touch` would still fail because I/O to the underlying block device is frozen. (Perhaps we should have looked to see if the touch was stuck in `percpu_rwsem_wait`.)
+
+```
+root@a53f8945a38c:/# touch /mnt/test/file
+# Stuck.
 ```
