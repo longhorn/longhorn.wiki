@@ -11,7 +11,7 @@
     - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
-1. System Managed Component Image Pre-pulling
+1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
@@ -38,7 +38,7 @@
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
 1. Distro Support (SLE Micro, Talos, OKD)
-
+1. [Longhorn Commandline Tool](https://github.com/longhorn/longhorn/issues/7927)
 
 ## Longhorn v1.9 (March 2025)
 
