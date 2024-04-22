@@ -6,9 +6,9 @@
     - [Online replica rebuilding](https://github.com/longhorn/longhorn/issues/7199)
     - Delta rebuilding with snapshot checksum
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
-    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
+    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
