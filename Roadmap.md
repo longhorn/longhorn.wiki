@@ -5,7 +5,7 @@
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
     - [Online replica rebuilding (delta rebuilding)](https://github.com/longhorn/longhorn/issues/7199)
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
-    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/8030)
+    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
     - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
