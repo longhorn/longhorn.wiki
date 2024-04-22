@@ -10,7 +10,6 @@
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
-1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
@@ -38,11 +37,13 @@
 1. Third-party Backup via Webhook HTTP/2
 1. Distro Support (SLE Micro, Talos, OKD)
 
+
 ## Longhorn v1.9 (March 2025)
 
 1. Longhorn Engine v2 Sharding - Experimental
 1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
+1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 
 # Previous releases
 
