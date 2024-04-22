@@ -19,7 +19,7 @@
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) (*This depended on the status of backup library refactoring)
-1. Longhorn CLI
+1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)
 
 # Planned Releases
 
