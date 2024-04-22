@@ -3,7 +3,8 @@
 ## Longhorn v1.7 (July 2024)
 
 1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
-    - [Online replica rebuilding (delta rebuilding)](https://github.com/longhorn/longhorn/issues/7199)
+    - [Online replica rebuilding](https://github.com/longhorn/longhorn/issues/7199)
+    - Delta rebuilding with snapshot checksum
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
     - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
     - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
