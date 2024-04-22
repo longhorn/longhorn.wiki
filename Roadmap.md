@@ -6,7 +6,6 @@
     - [Online replica rebuilding](https://github.com/longhorn/longhorn/issues/7199)
     - Delta rebuilding with snapshot checksum
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
-    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
     - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
@@ -26,9 +25,10 @@
 ## Longhorn v1.8 (November 2024)
 
 1. Longhorn Engine v2 - GA (* release cadence changes from 6 to 4 months and this could be uncertain)
-   - Encryption
+   - Volume Encryption
    - Disaster Recovery Volume
    - Zero-copy Clone (* behavior could be different from v1)
+   - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
 1. Longhorn Engine v2 - Sharding - *Experimental
 1. RWX Share Manager HA - GA
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
