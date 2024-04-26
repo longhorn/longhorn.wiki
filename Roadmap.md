@@ -20,6 +20,7 @@
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) (*This depended on the status of backup library refactoring)
 1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)
+1. v1 Data Engine General Performance Improvement
 
 # Planned Releases
 
@@ -33,12 +34,11 @@
 1. Longhorn Engine v2 - Sharding - *Experimental
 1. RWX Share Manager HA - GA
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-1. [Longhorn Engine v1 - Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
+1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
-1. Distro Support (SLE Micro, Talos, OKD)
-1. [Longhorn Commandline Tool](https://github.com/longhorn/longhorn/issues/7927)
+1. Offline Replica Rebuilding
 
 ## Longhorn v1.9 (March 2025)
 
