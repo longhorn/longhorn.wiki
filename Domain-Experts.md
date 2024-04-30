@@ -3,7 +3,7 @@
 ## Primary Domains
 
 * Install & Upgrade & Component Deployment - All
-* Kubernetes related & Node Status Change (drain, node down, kubelet, etc) - _**Phan, Eric, Jack, James Lu**_
+* Kubernetes Cluster/Node operations (drain, node down, kubelet, etc) - _**Phan, Eric, Jack, James Lu**_
 * Volume Core Functions
   * v1 data engine - All (primary: _**Phan, Eric, Chinya, Jack**_)
   * v2 data engine - _**Derek, Shuo, Damiano**_, James M.
