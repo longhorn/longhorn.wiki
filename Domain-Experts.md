@@ -13,7 +13,7 @@
 * System Backup & Restore - _**Chinya**_
 * Backing image - _**Jack**_, Shuo
 * Monitoring: _**Chinya, Phan**_
-* Platforms: _**Chinya**_
+* Platform Support: _**Chinya**_
 * Support: All (primary: _**Phan, Eric, James M. Derek, Shuo, James Lu, Jack Lin**_)
 * Security - _**Chinya**_
 * Community Contribution - _**James Lu**_
@@ -48,6 +48,7 @@
 - https://github.com/longhorn/go-common-libs
 - https://github.com/longhorn/backupstore
 - https://github.com/longhorn/sparse-tools
+- https://github.com/longhorn/types
 
 ## 3rd-party Dependencies (local)
 
