@@ -39,11 +39,11 @@
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
+1. [Local Volume Passthrough, LVM](https://github.com/longhorn/longhorn/issues/4935)
 
 ## Longhorn v1.9 (March 2025)
 
 1. Longhorn Engine v2 Sharding - Experimental
-1. [Local Volume Passthrough](https://github.com/longhorn/longhorn/issues/4935)
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 
