@@ -8,7 +8,6 @@
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
-    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
 1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)
@@ -31,6 +30,7 @@
    - Disaster Recovery Volume
    - Zero-copy Clone (* behavior could be different from v1)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
+   - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
 1. Longhorn Engine v2 - Sharding - *Experimental
 1. RWX Share Manager HA - GA
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
