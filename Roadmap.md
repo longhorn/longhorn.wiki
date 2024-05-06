@@ -31,7 +31,6 @@
    - Zero-copy Clone (* behavior could be different from v1)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
-1. Longhorn Engine v2 - Sharding - *Experimental
 1. RWX Share Manager HA - GA
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
@@ -46,6 +45,7 @@
 1. Longhorn Engine v2 Sharding - Experimental
 1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. Longhorn Engine v2 - Sharding - *Experimental
 
 # Previous releases
 
