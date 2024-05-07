@@ -4,20 +4,20 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.6.1](https://github.com/longhorn/longhorn/releases/tag/v1.6.1)
 
-[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.2)
+[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.1)
 
 # [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
 
-[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.1)
+[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.6.0)
 
 
 # [v1.5.5](https://github.com/longhorn/longhorn/releases/tag/v1.5.5)
 
-TBU
+[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.5.5)
 
 # [v1.5.4](https://github.com/longhorn/longhorn/releases/tag/v1.5.4)
 
-N/A
+[Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+milestone%3Av1.5.4)
 
 # [v1.5.3](https://github.com/longhorn/longhorn/releases/tag/v1.5.3)
 
