@@ -4,7 +4,7 @@
 - ### [Release Schedule & Support](https://github.com/longhorn/longhorn/wiki/Release-Schedule-&-Support)
 - ### [Release Test Plans](https://github.com/longhorn/longhorn/wiki/Release-Test-Plans)
 - ### [Release Regular Tasks](https://github.com/longhorn/longhorn/wiki/Release-Regular-Tasks)
-- ### [Release Flow](https://github.com/longhorn/longhorn/wiki/Release-Regular-Tasks)
+- ### [Release Flow](https://github.com/longhorn/longhorn/wiki/Release-Flow)
 - ------------
 - ### [Branch Strategy](https://github.com/longhorn/longhorn/wiki/Branch-Strategy)
 - ### [Backporting Policy](https://github.com/longhorn/longhorn/wiki/Backporting-Policy)
