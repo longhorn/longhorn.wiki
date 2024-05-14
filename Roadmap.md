@@ -32,21 +32,30 @@
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
 1. RWX Share Manager HA - GA
+1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
-1. [Local Volume Passthrough, ex: LVM](https://github.com/longhorn/longhorn/issues/4935)
 
 ## Longhorn v1.9 (March 2025)
 
 1. Longhorn Engine v2 Sharding - Experimental
-1. [Local Volume with Snapshot Disabling](https://github.com/longhorn/longhorn/issues/6353)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
-1. Longhorn Engine v2 - Sharding - *Experimental
 
+## Longhorn v1.10 (June 2025)
+
+TBU
+
+## Longhorn v1.11 (October 2025)
+
+TBU
+
+## Longhorn v1.12 (February 2026)
+
+TBU
 # Previous releases
 
 ## Longhorn v1.6 (February 2024)
