@@ -2,14 +2,14 @@
 
 ## Longhorn v1.7 (July 2024)
 
-1. [Longhorn Engine v2 - Experimental](https://github.com/longhorn/longhorn/issues/6229)
+1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Experimental)
     - [Online replica rebuilding](https://github.com/longhorn/longhorn/issues/7199)
     - Delta rebuilding with snapshot checksum
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
     - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
-1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) - *Experimental
+1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (*Experimental)
 1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
@@ -42,7 +42,7 @@
 
 ## Longhorn v1.9 (March 2025)
 
-1. Longhorn Engine v2 Sharding - Experimental
+1. Longhorn Engine v2 Sharding (Experimental)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 
 ## Longhorn v1.10 (June 2025)
@@ -93,7 +93,7 @@ TBU
 1. Reclaim/Trim volume space
 1. Longhorn system backup & restore
     - Support rollback due to e.g. upgrade failure
-    - Support reinstall Longhorn system without deleting data on disk.
+    - Support reinstalling Longhorn system without deleting data on disk.
 1. Replica snapshot rebuilding speedup
    - Rebuild with ahead-of checksum
    - Improve rebuild sensitivity due to intermittent timeout
