@@ -7,17 +7,13 @@
     - Delta rebuilding with snapshot checksum
     - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/6001)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
-    - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
-1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (*Experimental)
+1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)
 1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
-   - Application consistent backup and restore
-   - Soft/Hard anti-affinity option for the volume group
 1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
-1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) (*This depended on the status of backup library refactoring)
+1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)
 1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)
 
@@ -25,23 +21,28 @@
 
 ## Longhorn v1.8 (November 2024)
 
-1. Longhorn Engine v2 - GA (* release cadence changes from 6 to 4 months and this could be uncertain)
+1. Longhorn Engine v2 - Experimental
    - Volume Encryption
    - Disaster Recovery Volume
    - Zero-copy Clone (* behavior could be different from v1)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
+   - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. RWX Share Manager HA - GA
 1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
-1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group
 
 ## Longhorn v1.9 (March 2025)
 
+1. Longhorn Engine v2 (GA) 
+1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. Longhorn Engine v2 Sharding (Experimental)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 
