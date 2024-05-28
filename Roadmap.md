@@ -33,8 +33,6 @@
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol
-1. Third-party Backup via Webhook HTTP/2
-1. Offline Replica Rebuilding
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
@@ -45,6 +43,8 @@
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. Longhorn Engine v2 Sharding (Experimental)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. Third-party Backup via Webhook HTTP/2
+1. Offline Replica Rebuilding
 
 ## Longhorn v1.10 (June 2025)
 
