@@ -21,14 +21,14 @@
 
 ## Longhorn v1.8 (November 2024)
 
-1. Longhorn Engine v2 - Experimental
+1. Longhorn Engine v2 (Experimental)
    - Volume Encryption
    - Disaster Recovery Volume
    - Zero-copy Clone (* behavior could be different from v1)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
    - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
-1. RWX Share Manager HA - GA
+1. RWX Share Manager HA (GA)
 1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
