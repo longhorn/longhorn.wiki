@@ -3,4 +3,4 @@
 * [Code Convention](https://github.com/longhorn/longhorn/wiki/coding-convention)
 * [Generate Test mTLS Certificates](https://github.com/longhorn/longhorn/wiki/Generate-Test-mTLS-Certificates)
 * [Investigations](https://github.com/longhorn/longhorn/wiki/Investigations)
-* [Suppot Bundle Issue Signatures])(https://github.com/longhorn/longhorn/wiki/Support-Bundle-Issue-Signatures)
+* [Support Bundle Issue Signatures](https://github.com/longhorn/longhorn/wiki/Support-Bundle-Issue-Signatures)
