@@ -5,6 +5,6 @@ We are working on some tooling that can automatically identify known issues by l
 # List of "signatures"
 
 * https://github.com/longhorn/longhorn/issues/7994
-  * `setting/current-longhorn-version.value` >= `1.5.0`
+  * `setting/current-longhorn-version.value` >= `v1.5.0`
   * `volume/VOLUME_NAME.status.pendingNodeID` != `""`
   * `volume/VOLUME_NAME` likely cannot attach.
