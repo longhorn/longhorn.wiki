@@ -1,6 +1,10 @@
 This page is used for tracking outstanding regression issues found in the official feature releases (major/minor). 
-- Those issues of each release will be planned to fix in the upcoming patch release. 
+- Those issues of each release will be planned to be fixed in the upcoming patch release. 
 - The workaround for each issue will be provided in the issue comment if possible.
+
+# [v1.6.2](https://github.com/longhorn/longhorn/releases/tag/v1.6.2)
+
+TBU
 
 # [v1.6.1](https://github.com/longhorn/longhorn/releases/tag/v1.6.1)
 
