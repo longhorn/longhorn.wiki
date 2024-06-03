@@ -25,7 +25,7 @@
    - Volume Encryption
    - Disaster Recovery Volume
    - Zero-copy Clone (* behavior could be different from v1)
-   - [Volume Live Upgrade - Control Plane]
+   - Volume Live Upgrade
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
    - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
