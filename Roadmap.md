@@ -3,8 +3,8 @@
 ## Longhorn v1.7 (July 2024)
 
 1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Experimental)
-    - [Online replica rebuilding](https://github.com/longhorn/longhorn/issues/7199)
-    - Delta rebuilding with [snapshot checksum](https://github.com/longhorn/longhorn/issues/8666)
+    - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)
+    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573) with [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
     - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
