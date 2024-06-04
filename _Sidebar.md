@@ -8,7 +8,7 @@
 - ------------
 - ### [Branch Strategy](https://github.com/longhorn/longhorn/wiki/Branch-Strategy)
 - ### [Backporting Policy](https://github.com/longhorn/longhorn/wiki/Backporting-Policy)
-- ### [Community Issue Coordiantion](https://github.com/longhorn/longhorn/wiki/Community-Issue-Coordination)
+- ### [Community Issue Coordination](https://github.com/longhorn/longhorn/wiki/Community-Issue-Coordination)
 - ### [CVE Resolution](https://github.com/longhorn/longhorn/wiki/CVE-Security-Vulnerability-Resolution)
 - ### [Dependency Update Policy](https://github.com/longhorn/longhorn/wiki/Dependency-Update-Policy)
 - ### [Deprecation Policy](https://github.com/longhorn/longhorn/wiki/Deprecation-Policy)
