@@ -31,7 +31,6 @@
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
    - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. RWX Share Manager HA (GA)
-1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol
@@ -47,6 +46,7 @@
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
+1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 
 ## Longhorn v1.10 (June 2025)
 
