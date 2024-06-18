@@ -7,3 +7,10 @@
 2. For Preview Release, the workflow will create a draft release on longhorn repo, and PRs to longhorn and charts repos will be automatically merged. We only need to mark the draft release to preview release on longhorn repo.
 
 ## Release
+
+
+
+## Post-Release
+### Vulnerable Scan 
+1. When a version is marked as stable, update https://github.com/longhorn/longhorn/blob/master/support-versions.txt. This file will be used by the security team to help us scan vulnerable issues and report to the SUSE vulnerable database.
+2. When versions are out of support, remove them from https://github.com/longhorn/longhorn/blob/master/support-versions.txt.
