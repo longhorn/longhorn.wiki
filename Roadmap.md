@@ -11,9 +11,7 @@
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)
 1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)
 1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)
-1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
-1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)
 1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)
 
@@ -34,9 +32,8 @@
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
-   - Application consistent backup and restore
-   - Soft/Hard anti-affinity option for the volume group
+1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
+1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
 ## Longhorn v1.9 (March 2025)
 
@@ -47,6 +44,10 @@
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
 1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
+
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group
 
 ## Longhorn v1.10 (June 2025)
 
