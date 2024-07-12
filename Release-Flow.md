@@ -1,10 +1,12 @@
 ## Preview Release (RC)
 
+1. (optional) For each major release such as v1.7.0, create a v1.7.x branch in each Longhorn component repo by using the [Create Longhorn Repository branches](https://github.com/longhorn/release/actions/workflows/create-repo-branches.yml) workflow.
+
 1. Trigger Preview Release build workflow
 
    Navigate to [longhorn/release/Actions](https://github.com/longhorn/release/actions/workflows/release-preview.yml) > Preview Release > Run Workflow.
 
-2. For Preview Release, the workflow will create a draft release on longhorn repo, and PRs to longhorn and charts repos will be automatically merged. We only need to mark the draft release to preview release on longhorn repo.
+1. For Preview Release, the workflow will create a draft release on longhorn repo, and PRs to longhorn and charts repos will be automatically merged. We only need to mark the draft release to preview release on longhorn repo.
 
 ## Release
 
