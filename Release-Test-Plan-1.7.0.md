@@ -1,0 +1,11 @@
+Issues targeted for this release - [List of Github issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.7.0)
+
+Contributor is testing: Chris, Yang, Roger, Khushboo
+
+# Testing Version: v1.7.0 - rc1
+
+**Test plan is being done and tracked on QASE, below is the Link to access the live report**
+
+### Test with v1.7.0-rc1 : https://app.qase.io/public/report/f470af2774b9d63e6c3d4891dd6fb95c7d048838
+
+### Test with v1.7.0-rc2 : 
