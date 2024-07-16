@@ -4,7 +4,6 @@
 
 1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Preview)
     - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)
-    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
     - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
@@ -20,20 +19,20 @@
 ## Longhorn v1.8 (November 2024)
 
 1. Longhorn Engine v2 (Experimental)
+   - Volume Live Upgrade - Control Plane
    - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
-   - Volume Encryption
-   - Disaster Recovery Volume
-   - Zero-copy Clone (* behavior could be different from v1)
-   - Volume Live Upgrade
+   - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
+   - Zero-copy Clone (* behavior could be different from v1)
+   - Volume Encryption
+   - Disaster Recovery Volume
    - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
-1. RWX Share Manager HA (GA)
+1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
-   - New engine/replica-replica protocol
-1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
-1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
+   - New engine/replica-replica protocol1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. RWX Share Manager HA (GA)
 
 ## Longhorn v1.9 (March 2025)
 
