@@ -9,11 +9,11 @@
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)
-1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)
-1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)
-1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)
-1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)
-1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)
+1. [System Managed Component Image Pre-pulling](https://github.com/longhorn/longhorn/issues/8376)✅
+1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)✅
+1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)✅
+1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)✅
+1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)✅
 
 # Planned Releases
 
