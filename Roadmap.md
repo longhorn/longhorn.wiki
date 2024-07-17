@@ -9,7 +9,7 @@
 
 1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Preview)
     - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)
-    - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)
+    - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)✅
     - [TRIM](https://github.com/longhorn/longhorn/issues/7534)✅
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)
