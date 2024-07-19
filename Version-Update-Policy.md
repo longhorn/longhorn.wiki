@@ -26,5 +26,5 @@
   * Oracle Linux
   * Rocky Linux
   * Talos Linux
-* To ensure efficient testing, we will be focusing on verifying the recent major/minor version (9) as our top priority. For instance, for Longhorn 1.6, we will prioritize testing RHEL 9.3 instead of 8.9 in v1.6. If there are requests to verify other versions in the future, we will address them as they come.
+* To ensure efficient testing, we will be focusing on verifying the recent major/minor LTS version (9) as our top priority. For instance, for Longhorn 1.6, we will prioritize testing RHEL 9.3 instead of 8.9 in v1.6. If there are requests to verify other versions in the future, we will address them as they come.
 - The distros listed in the doc just mean they have been verified but doesn't mean we only support them. For the current verification design, we will base on internal testing capacity, so only keep SLES & SLE Micro up-to-date for actively supported release branches. However, for other non-SUSE distros, we will bump each distro to the latest version like what we did for [1.5](https://longhorn.io/docs/1.5.0/best-practices/#operating-system) when doing a feature release (minor or major, dot 0 release). We will do the same for 1.6.
