@@ -28,10 +28,10 @@
    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
-   - Zero-copy Clone (* behavior could be different from v1)
+   - Volume Cloning
    - Volume Encryption
+   - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
    - Disaster Recovery Volume
-   - [Expansion](https://github.com/longhorn/longhorn/issues/8022)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
