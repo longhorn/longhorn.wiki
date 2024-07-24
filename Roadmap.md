@@ -47,7 +47,6 @@
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
 1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
-
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
