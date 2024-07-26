@@ -20,7 +20,7 @@
 
 # Planned Releases
 
-## Longhorn v1.8 (November 2024)
+## Longhorn v1.8 (January 2025)
 
 1. Longhorn Engine v2 (Experimental)
    - Volume Live Upgrade - Control Plane
@@ -38,7 +38,7 @@
    - New engine/replica-replica protocol1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. RWX Share Manager HA (GA)
 
-## Longhorn v1.9 (March 2025)
+## Longhorn v1.9 (May 2025)
 
 1. Longhorn Engine v2 (GA) 
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
@@ -51,7 +51,7 @@
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 
-## Longhorn v1.10 (June 2025)
+## Longhorn v1.10 (September 2025)
 
 TBU
 
