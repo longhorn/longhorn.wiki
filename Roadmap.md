@@ -42,18 +42,17 @@
 
 1. Longhorn Engine v2 (GA) 
 1. [Longhorn Engine v2 Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
-1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
-1. Third-party Backup via Webhook HTTP/2
+1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. Offline Replica Rebuilding
-1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 
 ## Longhorn v1.10 (September 2025)
 
-TBU
+1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. Third-party Backup via Webhook HTTP/2
+1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 
 ## Longhorn v1.11 (October 2025)
 
