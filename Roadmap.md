@@ -41,8 +41,8 @@
 ## Longhorn v1.9 (May 2025)
 
 1. Longhorn Engine v2 (GA) 
+1. [Longhorn Engine v2 Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
 1. [Offline Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-1. Longhorn Engine v2 Sharding (Experimental)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. Third-party Backup via Webhook HTTP/2
 1. Offline Replica Rebuilding
