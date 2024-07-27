@@ -36,11 +36,11 @@
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - New frontend protocol
    - New engine/replica-replica protocol1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. RWX Share Manager HA (GA)
 
 ## Longhorn v1.9 (May 2025)
 
 1. Longhorn Engine v2 (GA) 
+1. RWX Share Manager HA (GA)
 1. [Longhorn Engine v2 Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. Offline Replica Rebuilding
