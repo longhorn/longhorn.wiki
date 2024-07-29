@@ -27,7 +27,7 @@
    - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
-   - [Backing image volume](https://github.com/longhorn/longhorn/issues/8048)
+   - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
    - Volume Cloning
    - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
