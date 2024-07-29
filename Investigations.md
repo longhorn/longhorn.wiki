@@ -1,1 +1,2 @@
 * [Freezing File Systems with dmsetup suspend Versus fsfreeze](https://github.com/longhorn/longhorn/wiki/Freezing-File-Systems-With-dmsetup-suspend-Versus-fsfreeze)
+* [TCP and gRPC Timeouts in Longhorn Engine](https://github.com/longhorn/longhorn/wiki/TCP-and-gRPC-Timeouts-in-Longhorn-Engine#dial-timeouts-grpc)
