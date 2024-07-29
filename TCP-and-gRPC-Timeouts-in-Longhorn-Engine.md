@@ -1,7 +1,7 @@
 # Contents
 
 * [Overview and scope](#overview-and-scope)
-* [# Application protocol dependent behavior](#application-protocol-dependent-behavior)
+* [Application protocol dependent behavior](#application-protocol-dependent-behavior)
   * [TCP keepalives](#tcp-keepalives)
     * [longhorn-engine dataconn](#longhorn-engine-dataconn)
     * [gRPC](#tcp-keepalives-grpc)
