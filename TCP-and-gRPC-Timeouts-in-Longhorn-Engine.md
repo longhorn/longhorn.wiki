@@ -1,3 +1,13 @@
+# Contents
+
+* [Overview and scope](#overview-and-scope)
+* [# Application protocol dependent behavior](#application-protocol-dependent-behavior)
+  * [TCP keepalives](#tcp-keepalives)
+    * [longhorn-engine dataconn](#longhorn-engine-dataconn)
+    * [gRPC](#tcp-keepalives-grpc)
+  * [Dial timeouts](#dial-timeouts)
+    * [gRPC](#dial-timeouts-grpc)
+
 # Overview and scope
 
 Longhorn v1 components use a number of different application layer protocols to communicate with each other. These application layer protocols generally operate on top of TCP at the transport layer. Almost all userspace code for these connections is implemented in Go standard or custom libraries.
@@ -96,7 +106,7 @@ Netid        State        Recv-Q        Send-Q               Local Address:Port 
 
 Note: Without the engine ping mechanism, this doesn't actually lead to replica failure. The replica isn't marked as failed until an I/O is attempted.
 
-### gRPC
+### gRPC <a name="tcp-keepalives-grpc">
 
 The grpc-go maintainers intentionally disabled TCP keepalives by default.
 
@@ -110,7 +120,7 @@ https://medium.com/@avocadi/tcp-syn-retries-f30756ec7c55
 
 The number of times a TCP client can retry handshake initiation with a server is governed by /proc/sys/net/ipv4/tcp_syn_retries. In many OS distributions, it is set to 6. Each attempt waits double the time of the previous attempt before failing. Experimentally, the first attempt waits 1 s. This behavior appears to be governed by https://github.com/torvalds/linux/blob/dc1c8034e31b14a2e5e212104ec508aec44ce1b9/include/net/tcp.h#L152. This means a connection attempt COULD take 1 s + 2 s + 4 s + 8 s + 16 s + 32 s = 63 s to fail.
 
-### gRPC
+### gRPC <a name="dial-timeouts-grpc">
 
 The default grpc-go dialer does NOT wait 63 s to return a failure when dialing. There is a connection backoff mechanism that is a bit difficult (so far) to understand.
 
