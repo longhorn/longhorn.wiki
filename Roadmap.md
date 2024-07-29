@@ -23,7 +23,7 @@
 ## Longhorn v1.8 (January 2025)
 
 1. Longhorn Engine v2 (Experimental)
-   - Volume Live Upgrade - Control Plane
+   - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
