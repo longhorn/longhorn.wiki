@@ -28,7 +28,7 @@
    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
-   - Volume Cloning
+   - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
    - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
