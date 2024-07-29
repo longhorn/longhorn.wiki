@@ -51,6 +51,51 @@ newTCPConn(fd, ln.lc.KeepAlive, nil), nil
 Defaults to 15 s for TCP_KEEPINTVL and TCP_KEEPIDLE.
 https://github.com/golang/go/blob/355711821eea51c6456a31ab61d0dc2e9db034f7/src/net/tcpsock.go#L289-L308  
 
+#### Experimental verification
+
+1. Completely disable the engine ping mechanism as in https://github.com/ejweber/longhorn-engine/tree/8711-remove-ping to prevent failed pings from crashing replicas/engines.
+1. Within the instance-manager of an engine, monitor TCP connections with the instance-manager o replf a replica.
+1. Within the instance-manager of an engine, drop all only outgoing traffic to the replica's dataconn port.
+1. Check behavior.
+
+```
+instance-manager-ea5f8778d6c99e747289ff09c322d75a:/ # while true; date; do ss -no dst 10.42.4.194; sleep 1; done
+Tue Jul 16 20:00:31 UTC 2024
+Netid     State     Recv-Q      Send-Q           Local Address:Port            Peer Address:Port      Process                        
+tcp       ESTAB     0           0                  10.42.3.210:52560            10.42.4.194:10001      timer:(keepalive,14sec,0)     
+tcp       ESTAB     0           0                  10.42.3.210:52554            10.42.4.194:10001      timer:(keepalive,14sec,0)
+...
+
+instance-manager-ea5f8778d6c99e747289ff09c322d75a:/ # date; iptables -A OUTPUT -p tcp -d 10.42.4.194 --dport 10001 -j DROP
+Tue Jul 16 20:00:32 UTC 2024
+
+instance-manager-ea5f8778d6c99e747289ff09c322d75a:/ # while true; date; do ss -no dst 10.42.4.194; sleep 1; done
+...
+Tue Jul 16 20:00:46 UTC 2024
+Netid     State     Recv-Q      Send-Q           Local Address:Port            Peer Address:Port      Process                        
+tcp       ESTAB     0           0                  10.42.3.210:52560            10.42.4.194:10001      timer:(keepalive,14sec,1)     
+tcp       ESTAB     0           0                  10.42.3.210:52554            10.42.4.194:10001      timer:(keepalive,14sec,1)
+...
+Tue Jul 16 20:01:01 UTC 2024
+Netid     State     Recv-Q      Send-Q           Local Address:Port            Peer Address:Port      Process                        
+tcp       ESTAB     0           0                  10.42.3.210:52560            10.42.4.194:10001      timer:(keepalive,14sec,2)     
+tcp       ESTAB     0           0                  10.42.3.210:52554            10.42.4.194:10001      timer:(keepalive,14sec,2)
+...
+Tue Jul 16 20:03:01 UTC 2024
+Netid     State     Recv-Q      Send-Q           Local Address:Port            Peer Address:Port      Process                        
+tcp       ESTAB     0           0                  10.42.3.210:52560            10.42.4.194:10001      timer:(keepalive,248ms,9)     
+tcp       ESTAB     0           0                  10.42.3.210:52554            10.42.4.194:10001      timer:(keepalive,248ms,9)     
+Tue Jul 16 20:03:02 UTC 2024
+Netid        State        Recv-Q        Send-Q               Local Address:Port               Peer Address:Port       Process
+```
+
+- At 20:00:32, the traffic starts to be dropped.
+- At 20:00:46, the first TCP keepalive is sent.
+- At 20:03:01, the last TCP keepalive is sent.
+- At 20:03:02, the connection is closed. A total of 150 s passed between the connection disruption and the connection timeout.
+
+Note: Without the engine ping mechanism, this doesn't actually lead to replica failure. The replica isn't marked as failed until an I/O is attempted.
+
 ### gRPC
 
 The grpc-go maintainers intentionally disabled TCP keepalives by default.
@@ -78,8 +123,8 @@ https://github.com/longhorn/longhorn-engine/blob/8d600a74f8718869cc6c9dcd30fca62
 #### Experimental verification
 
 1. Completely disable the engine ping mechanism as in https://github.com/ejweber/longhorn-engine/tree/8711-remove-ping to prevent failed pings from crashing replicas/engines.
-1. Within the instance-manager of an engine, monitor TCP connections with the instance-manager of a replica.
-1. Drop all outgoing traffic to the replica.
+1. Within the instance-manager of an engine, monitor TCP connections with the instance-manager o replf a replica.
+1. Within the instance-manager of an engine, drop all outgoing traffic to the replica.
 1. Check behavior.
 
 ```
@@ -132,3 +177,19 @@ tcp       CLOSE-WAIT     0          0                10.42.3.210:49174          
 - At 20:15:02, we see the last evidence of that connection. Note that is still has 11 s left on the fifth attempt. The OS connection timeout is not the reason for the failure.
 - At 20:15:03, a connection attempt begins from the engine to the replica's sync service gRPC port (10002).
 - At 20:15:02, we see the last evidence of that connection. Note that is still has 12 s left on the fifth attempt. The OS connection timeout is not the reason for the failure.
+
+The first connection attempt actually originates in longhorn-manager. The engine monitor there syncs every five seconds. When it does, it kicks off the following chain:
+
+engine controller refresh -> SnapshotList -> instance manager GetSnapshotsInfo -> getNonBackingDisks -> GetReplica -> replica ReplicaGet (cannot establish a connection in 20 s)
+
+This failure only results in an `engine.Status.SnapshotsError` being set on the engine CR: https://github.com/longhorn/longhorn-manager/blob/7e0957a220c4718c3280ac3ee67dd22a9a8dcd1b/controller/engine_controller.go#L969.
+
+The second connection attempt also originates in longhorn-manager. Later in the engine monitor sync, a different chain is kicked off:
+
+engine controller refresh -> SnapshotPurgeStatus -> instance manager SnapshotPurgeStatus -> PurgeSnapshotStatus -> replica SnapshotPurgeStatus (cannot establish a connection in 20 s)
+
+This failure results in the `engine.Status.PurgeStatus[replica].Error` being set. Eventually, this leads to the volume controller setting the replica to failed.
+
+* https://github.com/longhorn/longhorn-manager/blob/7e0957a220c4718c3280ac3ee67dd22a9a8dcd1b/controller/engine_controller.go#L1074
+* https://github.com/longhorn/longhorn-manager/blob/7e0957a220c4718c3280ac3ee67dd22a9a8dcd1b/controller/volume_controller.go#L727-L729
+
