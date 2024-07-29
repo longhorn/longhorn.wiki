@@ -34,7 +34,7 @@
    - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
-   - New frontend protocol
+   - [New frontend protocol](https://github.com/longhorn/longhorn/issues/5159)
    - New engine/replica-replica protocol1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
 ## Longhorn v1.9 (May 2025)
