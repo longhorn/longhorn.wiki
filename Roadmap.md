@@ -32,6 +32,7 @@
    - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
    - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
+   - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - [New frontend protocol](https://github.com/longhorn/longhorn/issues/5159)
