@@ -26,6 +26,7 @@
    - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
+   - Online Rebuild Improvement
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
