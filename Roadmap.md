@@ -29,7 +29,6 @@
    - Online Rebuild Improvement
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
-   - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
    - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
@@ -44,6 +43,7 @@
 ## Longhorn v1.9 (May 2025)
 
 1. Longhorn Engine v2 (GA) 
+   - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. [Longhorn Engine v2 Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
