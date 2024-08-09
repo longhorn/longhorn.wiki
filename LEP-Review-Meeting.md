@@ -1,2 +1,2 @@
 * 2024/08/09
-  - feat(backup): delete backup in the backupstore asynchronously ([link](https://github.com/longhorn/longhorn/pull/9152), recording)
+  - feat(backup): delete backup in the backupstore asynchronously ([link](https://github.com/longhorn/longhorn/pull/9152), [recording](https://drive.google.com/file/d/1FkpN88OO28MdZjIptdH555oXvyBtLpTq/view?usp=sharing))
