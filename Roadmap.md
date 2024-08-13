@@ -18,9 +18,9 @@
 1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)✅
 1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)✅
 1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)✅
-1. [Support Periodic and On-Demand Full Backups to Enhance Backup Reliability](https://github.com/longhorn/longhorn/issues/7070)
-1. [Volume Cloning Enhancement](https://github.com/longhorn/longhorn/issues/2907)
-1. [Use `fsfreeze` Instead of `sync` Before Snapshot](https://github.com/longhorn/longhorn/issues/2187)
+1. [Support Periodic and On-Demand Full Backups to Enhance Backup Reliability](https://github.com/longhorn/longhorn/issues/7070)✅
+1. [Volume Cloning Enhancement](https://github.com/longhorn/longhorn/issues/2907)✅
+1. [Use `fsfreeze` Instead of `sync` Before Snapshot](https://github.com/longhorn/longhorn/issues/2187)✅
 
 # Planned Releases
 
