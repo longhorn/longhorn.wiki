@@ -4,7 +4,7 @@ There are a number of configurable (and unconfigurable) timeouts in the Longhorn
 
 # Overview
 
-Diagram in progress.
+![Timeouts](https://github.com/user-attachments/assets/9b29b86e-0afb-480a-8797-b9ae7fe61d3b)
 
 # Longhorn-managed timeouts
 
@@ -24,7 +24,7 @@ https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/storage
 
 It is probably possible for us to hit this timeout when the disk or network is slow. Even if SOME I/Os are completing (and thus the lower layer timeouts aren't being breached), a PARTICULAR I/O might take too long.
 
-## iSCSIAbortTimeout / abort_timeout
+## iscsiAbortTimeout / abort_timeout
 
 Not configurable. Defaults to fifteen seconds.
 
