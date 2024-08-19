@@ -5,7 +5,7 @@
 
 # Upcoming Releases
 
-## Longhorn v1.7 (July 2024)
+## Longhorn v1.7 (August 2024)
 
 1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Preview)
     - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)✅
@@ -62,11 +62,11 @@
 1. Third-party Backup via Webhook HTTP/2
 1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 
-## Longhorn v1.11 (October 2025)
+## Longhorn v1.11 (January 2026)
 
 TBU
 
-## Longhorn v1.12 (February 2026)
+## Longhorn v1.12 (May 2026)
 
 TBU
 # Previous releases
