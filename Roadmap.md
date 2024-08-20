@@ -11,7 +11,7 @@
     - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)✅
     - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)✅
     - [Volume Trim](https://github.com/longhorn/longhorn/issues/7534)✅
-    - [Block-type Disk Supports SPDK AIO, NVMe and VirtIO Bdev Drivers](https://github.com/longhorn/longhorn/issues/7672)
+    - [Block-type Disk Supports SPDK AIO, NVMe and VirtIO Bdev Drivers](https://github.com/longhorn/longhorn/issues/7672)✅
 1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)✅
 1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)✅
