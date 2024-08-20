@@ -10,7 +10,17 @@
 
 ## Release
 
+Trigger Preview Release build workflow
 
+1. Navigate to [longhorn/release/Actions](https://github.com/longhorn/release/actions/workflows/release-preview.yml) > Preview Release > Run Workflow.
+
+2. Run core testing (install, upgrade) for the GA build (QA Captain)
+
+3. Verify longhorn chart PR to ensure all artifacts are ready for GA 
+
+4. Prepare release note (longhorn/longhorn) PR
+
+5. Prepare official document (longhorn/website) update PR
 
 ## Post-Release
 ### Vulnerable Scan 
