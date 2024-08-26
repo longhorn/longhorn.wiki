@@ -31,13 +31,14 @@
    - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
    - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - Online Rebuild Improvement
+   - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
+   - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
    - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
    - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
    - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
-   - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
    - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
-   - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
+
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
