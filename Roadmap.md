@@ -27,18 +27,23 @@
 ## Longhorn v1.8 (January 2025)
 
 1. Longhorn Engine v2 (Experimental)
-   - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
-   - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
-   - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
-   - Online Rebuild Improvement
-   - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
-   - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
-   - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
-   - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
-   - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
-   - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
-   - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
-
+   - Performance
+     - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835)
+     - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
+   - Upgrade
+     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
+   - Rebuilding
+     - Online Rebuild Improvement
+     - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
+     - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
+   - Misc
+     - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
+     - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
+     - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
+     - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
+     - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
+     - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
+   
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
