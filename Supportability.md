@@ -1,0 +1,1 @@
+# Log messages for common issues
