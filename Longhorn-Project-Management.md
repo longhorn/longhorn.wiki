@@ -1,1 +1,0 @@
-This page will describe how we manage Longhorn development via the Zenhub dashboard from issue creation to issue close after QA verification. 
