@@ -23,3 +23,25 @@ Characteristic message:
 Issues:
 - https://github.com/longhorn/longhorn/issues/7425 for older versions of Longhorn
 - Not seen recently
+
+---
+
+Longhorn version(s): <v1.5.2, <v1.6.0  
+Component: instance-manager  
+Characteristic message:
+```
+<time> time="<time>" level=error msg="failed to prune <snapshot>.img based on <snapshot>.img: file sizes are not
+equal and the parent file is larger than the child file"
+
+```
+Component: longhorn-manager:
+```
+E<date> <time> 1 engine_controller.go:731] failed to update status for engine <engine>: BUG: The expected size
+<small_size> of engine <engine> should not be smaller than the current size <large_size>
+```
+Issues:
+- https://longhorn.io/kb/troubleshooting-unexpected-expansion-leads-to-degradation-or-attach-failure/
+- https://github.com/longhorn/longhorn/issues/5709
+- https://github.com/longhorn/longhorn/issues/6078
+- https://github.com/longhorn/longhorn/issues/6217
+- https://github.com/longhorn/longhorn/issues/5845
