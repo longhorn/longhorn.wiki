@@ -34,7 +34,8 @@ Characteristic message:
 equal and the parent file is larger than the child file"
 
 ```
-Component: longhorn-manager:
+Component: longhorn-manager  
+Characteristic message:
 ```
 E<date> <time> 1 engine_controller.go:731] failed to update status for engine <engine>: BUG: The expected size
 <small_size> of engine <engine> should not be smaller than the current size <large_size>
