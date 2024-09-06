@@ -14,7 +14,7 @@ Issues:
 
 ---
 
-Longhorn version(s): potentially any but more prevalent in <v1.5.4 and <v1.6.1 
+Longhorn version(s): potentially any but more prevalent in <v1.5.4 and <v1.6.1  
 Component: longhorn-manager  
 Characteristic message:
 ```
