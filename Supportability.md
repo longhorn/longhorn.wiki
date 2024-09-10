@@ -1,3 +1,9 @@
+# Contents
+
+- [Troubleshooting flow diagrams](#troubleshooting-flow-diagrams)
+- [Troubleshooting an individual Longhorn volume](#troubleshooting-an-individual-longhorn-volume)
+- [Log messages for common issues](#log-messages-for-common-issues)
+
 # Troubleshooting a Longhorn volume
 
 ## Overview
@@ -136,7 +142,7 @@ Find the names of a volume's replicas by:
 * `kubectl get replica -n longhorn-system | grep <volume_name>`
 * Search `bundle/yamls/namespaced/longhorn-system/longhorn.io/v1beta2/replicas.yaml` for `<volume-name>-r-`.
 
-```
+```yaml
 kind: Replica
 metadata:
   # How soon after the volume's creation was this replica created?
@@ -183,7 +189,7 @@ Find the name of a volume's engine by:
 * `kubectl get engine -n longhorn-system | grep <volume_name>`
 * Search `bundle/yamls/namespaced/longhorn-system/longhorn.io/v1beta2/engines.yaml` for `<volume-name>-e-`.
 
-```
+```yaml
 kind: Engine
 metadata:
   name:
@@ -209,6 +215,58 @@ status:
   # RW replicas are healthy.
   # WO replicas are being rebuilt.
   replicaModeMap:
+```
+
+### Attachments
+
+There may be a disagreement between the desired and actual state of Longhorn volumes as Kubernetes sees them versus as Longhorn sees them. It can be quite useful to understand what both components are trying to do (in terms of volume attachments) at any given moment.
+
+#### Kubernetes VolumeAttachments
+
+Find the name of any relevant Kubernetes volume attachments by:
+* `kubectl get volumeattachment | grep <volume_name>`
+* Search `bundle/yamls/cluster/storage.k8s.io/v1/volumeattachments.yaml` for `<volume-name>-e-`.
+
+If there is no VolumeAttachment referencing a volume, Kubernetes does not think the volume is attached and is not attempting to attach the volume. For normal RWX or migratable volumes, multiple VolumeAttachments may exist.
+
+```yaml
+kind: VolumeAttachment
+metadata:
+  # When did Kubernetes start trying to attach the volume to the node?
+  creationTimestamp:
+  name:
+spec:
+  # This is the node Kubernetes wants to attach the volume to.
+  nodeName:
+  source:
+    # This is the name of the volume.
+    persistentVolumeName:
+status:
+  # Does Kubernetes think the volume is attached?
+  attached:
+```
+
+#### Longhorn VolumeAttachments
+
+In Longhorn `v1.5.x+`, Longhorn also maintains its own set of VolumeAttachment custom resources. Every volume has a Longhorn VolumeAttachment, even if Kubernetes doesn't want it attached. If Kubernetes (or some other component) DOES want a volume attached, Longhorn adds attachment tickets.
+
+```yaml
+apiVersion: longhorn.io/v1beta2
+kind: VolumeAttachment
+metadata:
+  name:
+spec:
+  # Every reason Longhorn wants a volume attached results in a ticket.
+  # Reasons include:
+  # - There is a Kubernetes attachment ticket.
+  # - The UI has requested attachment.
+  # - A snapshot or backup is being taken.
+  # - Etc.
+  # Longhorn chooses a ticket to act on based on priority.
+  attachmentTickets:
+status:
+  # Is each ticket from the spec fulfilled?
+  attachmentTicketStatuses:
 ```
 
 # Log messages for common issues
