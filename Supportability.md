@@ -310,8 +310,7 @@ Component: instance-manager
 Characteristic message:
 ```
 <time> time="<time>" level=error msg="failed to prune <snapshot>.img based on <snapshot>.img: file sizes are not
-equal and the parent file is larger than the child file"
-
+equal and the parent file is larger than the child file"\
 ```
 Component: longhorn-manager  
 Characteristic message:
