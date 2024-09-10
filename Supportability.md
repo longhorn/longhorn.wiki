@@ -48,7 +48,7 @@ Whether you are troubleshooting your own cluster or are receiving a support bund
 6. Check GitHub for issues with relevant symptoms.
 7. Return to step 3, but this time take care to put together an understanding of exactly what happened to the volume (and its components) before and after the issue was observed. Analysis like this is sometimes required, but it is quite time consuming!
 
-## Useful field for troubleshooting
+## Useful fields for troubleshooting
 
 It is often quite useful to compile a subset of the fields from a volume CR (and related CRs) while building context about an issue. Many Longhorn CR fields are internal implementation details. They can be useful for troubleshooting in very specific contexts, but are more likely to provide extra noise that makes understanding more difficult. This is a list of fields that are likely to be relevant while troubleshooting with some context for WHY they might be relevant.
 
@@ -67,6 +67,8 @@ metadata:
 spec:
   # "Normal" RWX volumes have share-managers, rely on NFS traffic, etc.
   accessMode:
+  # It is probably best to browse for v2 specific issues for v2 volumes.
+  backendStoreDriver:
   # Unencrypted volumes are more common.
   # Encrypted volumes may see issues during mount/unmount.
   encrypted:
@@ -121,6 +123,92 @@ spec:
 status:
   # The actual size may be too big for scheduling.
   actualSize:
+  # It's relatively rare for a condition to reveal the reason for an issue.
+  # If any are "bad", it's a great clue.
+  conditions:
+```
+
+### Replica fields
+
+Many volume issues either cause or are caused by failing replicas. It is usually a good idea to gather information about a volume's replicas early in the troubleshooting process.
+
+Find the names of a volume's replicas by:
+* `kubectl get replica -n longhorn-system | grep <volume_name>`
+* Search `bundle/yamls/namespaced/longhorn-system/longhorn.io/v1beta2/replicas.yaml` for `<volume-name>-r-`.
+
+```
+kind: Replica
+metadata:
+  # How soon after the volume's creation was this replica created?
+  # Is is an original? Has it been created more recently to replace an original?
+  creationTimestamp:
+  name:
+spec:
+  # Is Longhorn trying to run the replica?
+  desireState:
+  # A replica may be on an older version than the Longhorn installation.
+  image / engineImage:
+  # When set, the replica is currently failed. It must be rebuilt to be used.
+  # A rebuilding/rebuilt replica no longer has failedAt set.
+  # When did the replica fail? There may be useful logs at that time.
+  failedAt:
+  # When set, the replica is currently healthy.
+  # An actively rebuilding replica no longer has healthyAt set.
+  # When was the replica last successfully rebuilt?
+  healthyAt:
+  # Records the last time the replica failed, even if it is currently healthy.
+  # Never cleared.
+  # When did the replica fail? There may be useful logs at that time.
+  lastFailedAt:
+  # Records the last time the replica was actively used by the engine.
+  # Never cleared.
+  lastHealthyAt:
+  # This is the node that contains the replica's data. It must run here.
+  nodeID:
+status:
+  # It's relatively rare for a condition to reveal the reason for an issue.
+  # If any are "bad", it's a great clue.
+  conditions:
+  # Is the replica running?
+  currentState:
+  # Replica issues are often diagnosed by checking instance-manager logs.
+  # This is a good place to get the name of the right instance-manager for a running replica.
+  # Empty if the replica is not running.
+  instanceManagerName:
+```
+
+### Engine fields
+
+Find the name of a volume's engine by:
+* `kubectl get engine -n longhorn-system | grep <volume_name>`
+* Search `bundle/yamls/namespaced/longhorn-system/longhorn.io/v1beta2/engines.yaml` for `<volume-name>-e-`.
+
+```
+kind: Engine
+metadata:
+  name:
+spec:
+  # Is Longhorn trying to run the engine?
+  desireState:
+  # An engine may be on an older version than the Longhorn installation.
+  image / engineImage:
+  # This is the node currently trying to run the engine.
+  nodeID:
+  # These are the replicas longhorn-manager wants the engine to use.
+  replicaAddressMap:
+status:
+  # These are the replicas the engine is trying to use.
+  currentReplicaAddressMap:
+  # Is the engine running?
+  currentState:
+  # Engine issues are often diagnosed by checking instance-manager logs.
+  # This is a good place to get the name of the right instance-manager for a running engine.
+  # Empty if the engine is not running.
+  instanceManagerName:
+  # These are the replicas the engine is currently using.
+  # RW replicas are healthy.
+  # WO replicas are being rebuilt.
+  replicaModeMap:
 ```
 
 # Log messages for common issues
