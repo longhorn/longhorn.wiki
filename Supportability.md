@@ -16,7 +16,7 @@
 
 ## Overview
 
-While volume management in Longhorn is generally straightforward and intuitive, the inner workings are actually quite complex and involve many components. When there is some issue with a single Longhorn volume, there are two places to look for useful debugging information:
+While volume management in Longhorn is generally straightforward and intuitive, the inner workings are actually quite complex and involve many components. When there is some issue with a single Longhorn volume, there are two places to look for useful troubleshooting information:
 * The logs of the various Longhorn component pods
 * Kubernetes objects and Longhorn custom resource objects stored in the cluster
 
@@ -41,7 +41,7 @@ Checking Kubernetes objects or Longhorn custom resource objects
   * Only a relevant subset of namespaces are available in a support bundle.
 
 Getting host/node information
-* In a live cluster, it is generally necessary to SSH to a host/node to get kubelet, kernel, or journal logs. Often these are quite useful when debugging a volume.
+* In a live cluster, it is generally necessary to SSH to a host/node to get kubelet, kernel, or journal logs. Often these are quite useful when troubleshooting a volume.
 * In an unzipped support bundle, information like this is available in `bundle/nodes/<node_name>/`.
 
 ## General troubleshooting flow
@@ -57,7 +57,7 @@ Whether you are troubleshooting your own cluster or are receiving a support bund
    * What was going on in the cluster (or infrastructure) when the issue was triggered?
 2. If the Longhorn installation seems to be generally unstable, try walking through [Unstable or Broken Installation Flow Chart](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
 3. If the issue is with a particular volume, it can be helpful to briefly search all Longhorn logs for repeated errors using the name of the volume. This works best on an unzipped support bundle. Usually, thousands of (not useful) logs are returned containing many false leads, so don't spend too much time on this at first. (Return to it later if necessary).
-4. If the issue is with a particular volume, check that volume's CR (and related CRs) for the fields highlighted in [Useful fields for troubleshooting](#useful-fields-for-debugging). This information is useful in the next step and it provides necessary context for the issue.
+4. If the issue is with a particular volume, check that volume's CR (and related CRs) for the fields highlighted in [Useful fields for troubleshooting](#useful-fields-for-troubleshooting). This information is useful in the next step and it provides necessary context for the issue.
 5. If the issue is with a particular volume, try walking through [Unstable or Broken Installation Flow Chart](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
 6. Check GitHub for issues with relevant symptoms.
 7. Return to step 3, but this time take care to put together an understanding of exactly what happened to the volume (and its components) before and after the issue was observed. Analysis like this is sometimes required, but it is quite time consuming!
