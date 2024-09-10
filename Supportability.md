@@ -16,7 +16,7 @@
 
 These diagrams attempt to capture a general flow for investigating Longhorn issues. Longhorn is a complex system, so there is no way for one (or even many) diagrams to lay out a path to diagnosing every possible problem. The emphasis here is on identifying logs or objects that might be useful to look at and a general order in which to look at them.
 
-Currently, these diagrams are implemented in LucidChart, but it may be a good idea to move them to a different tool (e.g. https://mermaid.js.org) that "compiles" them from source that is tracked in .git per https://github.com/longhorn/longhorn/issues/7410.
+Currently, these diagrams are implemented in LucidChart, but it may be a good idea to move them to a different tool (e.g. https://mermaid.js.org) that "compiles" them from source that is tracked in git per https://github.com/longhorn/longhorn/issues/7410.
 
 - [Longhorn Overall Installation Troubleshooting](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view)
 - [Longhorn Workload Pod Pending Troubleshooting](https://lucid.app/lucidchart/6a62381e-9357-457d-9ec3-8e11939acf4d/view)
