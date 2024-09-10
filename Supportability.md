@@ -2,9 +2,17 @@
 
 - [Troubleshooting flow diagrams](#troubleshooting-flow-diagrams)
 - [Troubleshooting an individual Longhorn volume](#troubleshooting-an-individual-longhorn-volume)
+  - [Overview](#overview)
+  - [Obtaining troubleshooting information](#obtaining-troubleshooting-information)
+  - [General troubleshooting flow](#general-troubleshooting-flow)
+  - [Useful fields for troubleshooting](#useful-fields-for-troubleshooting)
+    - [Volume fields](#volume-fields)
+    - [Engine fields](#engine-fields)
+    - [Replica fields](#replica-fields)
+    - [Attachment fields](#attachment-fields)
 - [Log messages for common issues](#log-messages-for-common-issues)
 
-# Troubleshooting a Longhorn volume
+# Troubleshooting an indivdual Longhorn volume
 
 ## Overview
 
@@ -14,9 +22,9 @@ While volume management in Longhorn is generally straightforward and intuitive, 
 
 The goal of this section is to provide some tips that can help narrow down the search for immediate issues and the root causes of those issues.
 
-## Obtaining debugging information
+## Obtaining troubleshooting information
 
-Debugging information usually comes from one of two sources:
+Troubleshooting information usually comes from one of two sources:
 * `kubectl` (and potentially SSH) interactions with a live (or [simulated](https://github.com/rancher/support-bundle-kit)) cluster
 * An unzipped support bundle
 
@@ -217,7 +225,7 @@ status:
   replicaModeMap:
 ```
 
-### Attachments
+### Attachment fields
 
 There may be a disagreement between the desired and actual state of Longhorn volumes as Kubernetes sees them versus as Longhorn sees them. It can be quite useful to understand what both components are trying to do (in terms of volume attachments) at any given moment.
 
