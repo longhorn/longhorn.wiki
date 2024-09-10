@@ -1,3 +1,128 @@
+# Troubleshooting a Longhorn volume
+
+## Overview
+
+While volume management in Longhorn is generally straightforward and intuitive, the inner workings are actually quite complex and involve many components. When there is some issue with a single Longhorn volume, there are two places to look for useful debugging information:
+* The logs of the various Longhorn component pods
+* Kubernetes objects and Longhorn custom resource objects stored in the cluster
+
+The goal of this section is to provide some tips that can help narrow down the search for immediate issues and the root causes of those issues.
+
+## Obtaining debugging information
+
+Debugging information usually comes from one of two sources:
+* `kubectl` (and potentially SSH) interactions with a live (or [simulated](https://github.com/rancher/support-bundle-kit)) cluster
+* An unzipped support bundle
+
+It is generally possible to obtain the same types of information from a live/simulated clusters and an unzipped support bundle.
+
+Obtaining logs
+* In a live cluster, obtain logs for a Longhorn pod by executing `kubectl logs -n longhorn-system <pod_name>. More generically, obtain logs for any pod by executing `kubectl logs -n <namespace> <pod_name>.
+* In an unzipped support bundle, obtain logs for a Longhorn pod by opening `bundle/logs/longhorn-system/<pod_name>/<pod_name>.log`. More generically, obtain logs for any pod by opening `bundle/logs/<namespace>/<pod_name>/<pod_name>.log`. Only a relevant subset of namespaces are available in a support bundle.
+
+Checking Kubernetes objects or Longhorn custom resource objects
+* In a live cluster, get the full details from a Longhorn custom resource object by executing `kubectl get -n longhorn-system -oyaml <object_kind> <object_name>. More generically, get the full details from any Kubernetes object by executing `kubectl get -n <namespace> -oyaml <object_kind> <object_name>`.
+* In an unzipped support bundle, get the full details from a Longhorn custom resource object by opening `bundle/yamls/namespaced/longhorn-system/longhorn.io/v1beta2/<object_kind>.yaml`. More generically, get the full details from any Kubernetes object by opening `bundle/yamls/namespaced/<namespace>/<object_group>/<object_version>/<object_kind>.yaml`.
+  * Many relevant Kubernetes objects exist in the `longhorn-system` namespace but are NOT Longhorn custom resource objects. For example, Longhorn pods can be found in `bundle/yamls/namespaced/longhorn-system/v1/pods.yaml`.
+  * Only a relevant subset of namespaces are available in a support bundle.
+
+Getting host/node information
+* In a live cluster, it is generally necessary to SSH to a host/node to get kubelet, kernel, or journal logs. Often these are quite useful when debugging a volume.
+* In an unzipped support bundle, information like this is available in `bundle/nodes/<node_name>/`.
+
+## General troubleshooting flow
+
+Whether you are troubleshooting your own cluster or are receiving a support bundle from an external source, the following are the general steps required to narrow down the problem and find a solution. Steps need not be executed in this exact order, and those with more Longhorn experience may be able to skip steps altogether for many problem descriptions.
+
+1. Obtain as much information about the problem symptoms as possible. Context from questions like the following can be very valuable. Issues can often look quite confusing from the perspective of a support bundle alone until the user provides additional context.
+   * Is the issue limited to a particular volume or the whole cluster? If a particular volume, which one?
+   * Has Longhorn (or the particular component or volume) ever worked as expected? (In other words, is the issue new?)
+   * When exactly was the issue first observed?
+   * Is the issue ongoing?
+   * What was the user doing with/in Longhorn when the issue was triggered?
+   * What was going on in the cluster (or infrastructure) when the issue was triggered?
+2. If the Longhorn installation seems to be generally unstable, try walking through [Unstable or Broken Installation Flow Chart](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
+3. If the issue is with a particular volume, it can be helpful to briefly search all Longhorn logs for repeated errors using the name of the volume. This works best on an unzipped support bundle. Usually, thousands of (not useful) logs are returned containing many false leads, so don't spend too much time on this at first. (Return to it later if necessary).
+4. If the issue is with a particular volume, check that volume's CR (and related CRs) for the fields highlighted in [Useful fields for debugging](#useful-fields-for-debugging). This information is useful in the next step and it provides necessary context for the issue.
+5. If the issue is with a particular volume, try walking through [Unstable or Broken Installation Flow Chart](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
+6. Check GitHub for issues with relevant symptoms.
+7. Return to step 3, but this time take care to put together an understanding of exactly what happened to the volume (and its components) before and after the issue was observed. Analysis like this is sometimes required, but it is quite time consuming!
+
+## Useful field for troubleshooting
+
+It is often quite useful to compile a subset of the fields from a volume CR (and related CRs) while building context about an issue. Many Longhorn CR fields are internal implementation details. They can be useful for troubleshooting in very specific contexts, but are more likely to provide extra noise that makes understanding more difficult. This is a list of fields that are likely to be relevant while troubleshooting with some context for WHY they might be relevant.
+
+### Volume fields
+
+The volume should generally be the first object checked.
+
+```yaml
+kind: Volume
+metadata:
+  # Is the volume new?
+  # How soon after the volume's creation did the issue occur?
+  creationTimestamp:
+  # Most related objects are prefixed by this name.
+  name:
+spec:
+  # "Normal" RWX volumes have share-managers, rely on NFS traffic, etc.
+  accessMode:
+  # Unencrypted volumes are more common.
+  # Encrypted volumes may see issues during mount/unmount.
+  encrypted:
+  # A volume may be on an older version than the Longhorn installation.
+  image / engineImage:
+  # This is the node the volume is attached/attaching to.
+  nodeID:
+  # Does the volume have the expected number of replicas?
+  numberOfReplicas:
+status:
+  # It's relatively rare for a condition to reveal the reason for an issue.
+  # If any are "bad", it's a great clue.
+  conditions:
+  # When browsing a support bundle, this is a great place to get names to search logs for.
+  # pvcName, podName, etc. may appear in relevant logs.
+  kubernetesStatus:
+  # If a volume was autosalvaged, this timestamp gives a good idea of when.
+  remountRequestedAt:
+  # Unknown is expected for a detached volume. Healthy is expected for an attached volume.
+  # Volumes with issues may be faulted instead.
+  robustness:
+  # Many past issues have resulted in an "attach/detach" loop.
+  # In this loop, the volume transitions from detached -> attached -> detached repeatedly.
+  state:
+```
+
+#### Additional useful fields for Harvester
+
+```yaml
+spec:
+  # This is the node the volume is trying to migrate to.
+  migrationNodeID:
+status:
+  # This is node the running the "new" engine for the migration.
+  currentMigrationNodeID:
+  # This is the node running the "old" engine for the migration.
+  currentNodeID:
+```
+
+#### Additional useful fields for scheduling issues
+
+```yaml
+spec:
+  # Many scheduling issues are related to data locality.
+  dataLocality:
+  # These fields limit nodes replicas can schedule to.
+  replicaSoftAntiAffinity:
+  replicaDiskSoftAntiAffinity:
+  replicaZoneSoftAntiAffinity:
+  # The spec size may be too big for scheduling.
+  size:
+status:
+  # The actual size may be too big for scheduling.
+  actualSize:
+```
+
 # Log messages for common issues
 
 Kubernetes version(s): unpatched versions of Kubernetes v1.26-v1.29  
