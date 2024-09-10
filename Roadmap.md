@@ -5,25 +5,6 @@
 
 # Upcoming Releases
 
-## Longhorn v1.7 (August 2024)
-
-1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Preview)
-    - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)✅
-    - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)✅
-    - [Volume Trim](https://github.com/longhorn/longhorn/issues/7534)✅
-    - [Block-type Disk Supports SPDK AIO, NVMe and VirtIO Bdev Drivers](https://github.com/longhorn/longhorn/issues/7672)✅
-1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
-1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)✅
-1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)✅
-1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)✅
-1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)✅
-1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)✅
-1. [Support Periodic and On-Demand Full Backups to Enhance Backup Reliability](https://github.com/longhorn/longhorn/issues/7070)✅
-1. [Volume Cloning Enhancement](https://github.com/longhorn/longhorn/issues/2907)✅
-1. [Use `fsfreeze` Instead of `sync` Before Snapshot](https://github.com/longhorn/longhorn/issues/2187)✅
-
-# Planned Releases
-
 ## Longhorn v1.8 (January 2025)
 
 1. Longhorn Engine v2 (Experimental)
@@ -43,12 +24,9 @@
      - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
      - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
      - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
-   
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
-1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
-   - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
-   - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
-1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
+
+# Planned Releases
 
 ## Longhorn v1.9 (May 2025)
 
@@ -61,6 +39,10 @@
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
+1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
+   - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
+   - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
 
 ## Longhorn v1.10 (September 2025)
 
@@ -75,7 +57,25 @@ TBU
 ## Longhorn v1.12 (May 2026)
 
 TBU
+
 # Previous releases
+
+## Longhorn v1.7 (August 2024)
+
+1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Preview)
+    - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)✅
+    - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)✅
+    - [Volume Trim](https://github.com/longhorn/longhorn/issues/7534)✅
+    - [Block-type Disk Supports SPDK AIO, NVMe and VirtIO Bdev Drivers](https://github.com/longhorn/longhorn/issues/7672)✅
+1. [Container-Optimized OS Support](https://github.com/longhorn/longhorn/issues/6165)✅
+1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/6205) (Experimental)✅
+1. [Backing Image-based Volume Encryption](https://github.com/longhorn/longhorn/issues/7051)✅
+1. [Disk-based Replica Auto Rebalancing](https://github.com/longhorn/longhorn/issues/4105)✅
+1. [Longhorn CLI](https://github.com/longhorn/longhorn/issues/7927)✅
+1. [v1 Data Engine General Performance Improvement](https://github.com/longhorn/longhorn/issues/8436)✅
+1. [Support Periodic and On-Demand Full Backups to Enhance Backup Reliability](https://github.com/longhorn/longhorn/issues/7070)✅
+1. [Volume Cloning Enhancement](https://github.com/longhorn/longhorn/issues/2907)✅
+1. [Use `fsfreeze` Instead of `sync` Before Snapshot](https://github.com/longhorn/longhorn/issues/2187)✅
 
 ## Longhorn v1.6 (February 2024)
 
