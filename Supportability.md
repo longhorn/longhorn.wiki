@@ -12,7 +12,16 @@
     - [Attachment fields](#attachment-fields)
 - [Log messages for common issues](#log-messages-for-common-issues)
 
-# Troubleshooting an indivdual Longhorn volume
+# Troubleshooting flow diagrams
+
+These diagrams attempt to capture a general flow for investigating Longhorn issues. Longhorn is a complex system, so there is no way for one (or even many) diagrams to lay out a path to diagnosing every possible problem. The emphasis here is on identifying logs or objects that might be useful to look at and a general order in which to look at them.
+
+Currently, these diagrams are implemented in LucidChart, but it may be a good idea to move them to a different tool (e.g. https://mermaid.js.org) that "compiles" them from source that is tracked in .git per https://github.com/longhorn/longhorn/issues/7410.
+
+- [Longhorn Overall Installation Troubleshooting](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view)
+- [Longhorn Workload Pod Pending Troubleshooting)(https://lucid.app/lucidchart/6a62381e-9357-457d-9ec3-8e11939acf4d/view)
+
+# Troubleshooting an individual Longhorn volume
 
 ## Overview
 
@@ -55,10 +64,10 @@ Whether you are troubleshooting your own cluster or are receiving a support bund
    * Is the issue ongoing?
    * What was the user doing with/in Longhorn when the issue was triggered?
    * What was going on in the cluster (or infrastructure) when the issue was triggered?
-2. If the Longhorn installation seems to be generally unstable, try walking through [Unstable or Broken Installation Flow Chart](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
+2. If the Longhorn installation seems to be generally unstable, try walking through [Longhorn Overall Installation Troubleshooting](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
 3. If the issue is with a particular volume, it can be helpful to briefly search all Longhorn logs for repeated errors using the name of the volume. This works best on an unzipped support bundle. Usually, thousands of (not useful) logs are returned containing many false leads, so don't spend too much time on this at first. (Return to it later if necessary).
 4. If the issue is with a particular volume, check that volume's CR (and related CRs) for the fields highlighted in [Useful fields for troubleshooting](#useful-fields-for-troubleshooting). This information is useful in the next step and it provides necessary context for the issue.
-5. If the issue is with a particular volume, try walking through [Unstable or Broken Installation Flow Chart](https://lucid.app/lucidchart/6768fff7-4813-453a-b3ea-8366365c6635/view) (TODO: move or provide a better link).
+5. If the issue is with a particular volume, try walking through [Longhorn Workload Pod Pending Troubleshooting](https://lucid.app/lucidchart/6a62381e-9357-457d-9ec3-8e11939acf4d/view) (TODO: move or provide a better link).
 6. Check GitHub for issues with relevant symptoms.
 7. Return to step 3, but this time take care to put together an understanding of exactly what happened to the volume (and its components) before and after the issue was observed. Analysis like this is sometimes required, but it is quite time consuming!
 
