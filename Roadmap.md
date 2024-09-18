@@ -8,8 +8,8 @@
 ## Longhorn v1.8 (January 2025)
 
 1. Longhorn Engine v2 (Experimental)
-   - Performance
-     - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835)
+   - Performance 
+     - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835) ✅
      - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
@@ -19,11 +19,11 @@
      - [Delta Replica Rebuilding](https://github.com/longhorn/longhorn/issues/5573)
    - Misc
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
-     - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613)
+     - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
      - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
      - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
      - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
-     - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022)
+     - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 
 # Planned Releases
@@ -163,3 +163,4 @@ TBU
 1. Support the `Data Locality` option always to keep a replica local to the engine
 1. Improvement performance via removing the revision counter
 1. ARM support (experimental).
+✅
