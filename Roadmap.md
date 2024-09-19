@@ -16,8 +16,8 @@
    - Rebuilding
      - Online Rebuild Improvement
      - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
-     - [Delta Replica Rebuilding: SPDK part](https://github.com/longhorn/longhorn/issues/5573)
-     - Delta Replica Rebuilding: Control plane part
+     - [Delta Replica Rebuilding: SPDK](https://github.com/longhorn/longhorn/issues/5573)
+     - [Delta Replica Rebuilding: Control and Data Planes](https://github.com/longhorn/longhorn/issues/9488)
    - Misc
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
