@@ -18,9 +18,10 @@
      - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
      - [Delta Replica Rebuilding: SPDK](https://github.com/longhorn/longhorn/issues/5573)
      - [Delta Replica Rebuilding: Control and Data Planes](https://github.com/longhorn/longhorn/issues/9488)
-   - Misc
+   - Data Recovery
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
+   - Misc
      - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
      - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
      - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
