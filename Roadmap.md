@@ -33,6 +33,7 @@
 
 1. Longhorn Engine v2 (GA) 
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
+   - v1/v2 compatibility support
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. [Longhorn Engine v2 Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
