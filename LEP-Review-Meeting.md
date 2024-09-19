@@ -13,3 +13,11 @@
     - If we want to adopt the first solution, we can combine the snapshot checksum for speeding up the rebuilding without data transfer. However, the system-generated snapshot is currently not hashed because of the inconsistent checksum issue found in #[4531](http://github.com/longhorn/longhorn/issues/4513). We decided to reopen the issue and see if there is any new thought and solution.
     - The third, heuristic. solution is also in our radar if hashing system-generated snapshot is infeasible.
 Thanks for raising the issue and joining the discussion.
+
+* 2024/09/13
+  - Topic: [FEATURE] Multiple backup stores support  #[5411](https://github.com/longhorn/longhorn/issues/5411)
+  - Ticket owner: 
+[@James Lu](https://suse.slack.com/team/U03D8ULT201)
+  - Conclusion:
+    - One BackupVolume CR for one volume from a backup target.
+    - A volume can only be backed up to a remote backup target at a time.
