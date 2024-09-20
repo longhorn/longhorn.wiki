@@ -21,3 +21,6 @@ Thanks for raising the issue and joining the discussion.
   - Conclusion:
     - One BackupVolume CR for one volume from a backup target.
     - A volume can only be backed up to a remote backup target at a time.
+
+* 2024/09/20
+    - feat(lep): auto-salvage support for v2 volumes #9486 ([link](https://github.com/longhorn/longhorn/pull/9486), [recording](https://drive.google.com/file/d/1FkpN88OO28MdZjIptdH555oXvyBtLpTq/view))
