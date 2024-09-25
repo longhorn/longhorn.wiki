@@ -1,8 +1,3 @@
-# Environment
-- Cloud provider: Equinix
-- Nodes: 3 (each node is a master and also a worker)
-- Storage: 1 SSD (Micron_5300_MTFD)
-
 # Benchmarking Tools
 - Use [kbench](https://github.com/yasker/kbench) as the benchmarking tool.
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
@@ -10,6 +5,15 @@
 # Result
 
 ## v1.7.0
+
+### Environment
+|                |         |
+| -------------- | ------- |
+| Cloud provider | Equinix |
+| Machine | m3.small.x86 |
+| OS | Rocky Linux 9 (5.14.0-427.24.1.el9_4.x86_64) |
+| Nodes | 3 |
+| Storage | 1 SSD (Micron_5300_MTFD) |
 
 ### FIO Parameters
 
