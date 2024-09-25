@@ -18,6 +18,23 @@
 
 ## v1.7.0
 
+### FIO Parameters
+
+| Metric    | Parameters |
+| --------- | ---------- |
+| IOPS      | bs=4K, iodepth=128, numjobs=8, norandommap=1 |
+| Bandwidth | bs=128K, iodepth=16, numjobs=4 |
+| Latency   | bs=4k, iodepth=1 |
+
+### V2 Volume
+
+The spdk_tgt is currently running on a single CPU core, which restricts its I/O performance.
+
+#### Result
+
+![image](https://github.com/user-attachments/assets/780752b7-4697-4809-9cca-c79ad27a4ec7)
+
+
 ***
 
 ## v1.6.0
