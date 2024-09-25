@@ -35,15 +35,18 @@
 > 
 #### IOPS
 
+** Higher is better
 ![image](https://github.com/user-attachments/assets/a9753887-7a09-44c1-99d4-d2e82937fde3)
 
 #### Bandwidth
 
+** Higher is better
 ![image](https://github.com/user-attachments/assets/5767370a-40ae-4b21-b994-dafa9b5e837c)
 
 
 #### Latency
 
+** Lower is better
 ![image](https://github.com/user-attachments/assets/dc360a56-fc80-4400-8262-78f75eba3735)
 
 
