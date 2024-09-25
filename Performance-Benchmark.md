@@ -26,9 +26,21 @@
 > The `spdk_tgt` for the v2 data engine is currently running on a **single CPU core**, which is responsible for managing multiple I/O queues, leading to limited I/O performance compared to the v1 data engine as outlined in this report. Longhorn v1.8 will introduce two features aimed at optimizing computing resource usage for `spdk_tgt` to enhance I/O performance:
 > - [Adjustable number of CPU cores for `spdk_tgt`](https://github.com/longhorn/longhorn/issues/8835)
 > - [Dynamic Scheduler for `spdk_tgt`](https://github.com/longhorn/longhorn/issues/7064)
+>
+> The preliminary I/O performance results with 2 CPU cores are illustrated in the following figures.
+> 
+#### IOPS
+
+![image](https://github.com/user-attachments/assets/a9753887-7a09-44c1-99d4-d2e82937fde3)
+
+#### Bandwidth
+
+![image](https://github.com/user-attachments/assets/5767370a-40ae-4b21-b994-dafa9b5e837c)
 
 
-![image](https://github.com/user-attachments/assets/780752b7-4697-4809-9cca-c79ad27a4ec7)
+#### Latency
+
+![image](https://github.com/user-attachments/assets/dc360a56-fc80-4400-8262-78f75eba3735)
 
 
 ***
