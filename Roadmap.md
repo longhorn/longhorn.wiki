@@ -7,7 +7,7 @@
 
 ## Longhorn v1.8 (January 2025)
 
-1. Longhorn Engine v2 (Experimental)
+1. V2 Data Engine (Experimental)
    - Performance 
      - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835) ✅
      - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
@@ -34,30 +34,31 @@
 
 ## Longhorn v1.9 (May 2025)
 
-1. Longhorn Engine v2 (GA) 
+1. V2 Data Engine (GA) 
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
-   - v1/v2 compatibility support
+   - V1 Data Engine feature parity
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-1. [Longhorn Engine v2 Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
+1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Preview)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
+
+## Longhorn v1.10 (September 2025)
+
+1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
 1. Offline Replica Rebuilding
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
-1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [v1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
+1. [V1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
    - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
-
-## Longhorn v1.10 (September 2025)
-
+1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
-1. Third-party Backup via Webhook HTTP/2
-1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 
 ## Longhorn v1.11 (January 2026)
 
-TBU
+1. V2 Data Engine Sharding (GA)
+1. Third-party Backup via Webhook HTTP/2
+1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 
 ## Longhorn v1.12 (May 2026)
 
