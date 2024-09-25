@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 # Environment
 - Cloud provider: Equinix
 - Nodes: 3 (each node is a master and also a worker)
@@ -26,13 +19,14 @@
 | Bandwidth | bs=128K, iodepth=16, numjobs=4 |
 | Latency   | bs=4k, iodepth=1 |
 
-### V2 Volume
-
-The `spdk_tgt` for the v2 data engine is currently running on a **single CPU core**, which is responsible for managing multiple I/O queues, leading to limited I/O performance compared to the v1 data engine as outlined in this report. Longhorn v1.8 will introduce two features aimed at optimizing computing resource usage for `spdk_tgt` to enhance I/O performance:
-- [Adjustable number of CPU cores for `spdk_tgt`](https://github.com/longhorn/longhorn/issues/8835)
-- [Dynamic Scheduler for `spdk_tgt`](https://github.com/longhorn/longhorn/issues/7064)
 
 ### Result
+
+> [!Important]
+> For v2 data engine, the `spdk_tgt` for the v2 data engine is currently running on a **single CPU core**, which is responsible for managing multiple I/O queues, leading to limited I/O performance compared to the v1 data engine as outlined in this report. Longhorn v1.8 will introduce two features aimed at optimizing computing resource usage for `spdk_tgt` to enhance I/O performance:
+> - [Adjustable number of CPU cores for `spdk_tgt`](https://github.com/longhorn/longhorn/issues/8835)
+> - [Dynamic Scheduler for `spdk_tgt`](https://github.com/longhorn/longhorn/issues/7064)
+
 
 ![image](https://github.com/user-attachments/assets/780752b7-4697-4809-9cca-c79ad27a4ec7)
 
