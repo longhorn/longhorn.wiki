@@ -30,7 +30,7 @@
 
 The spdk_tgt is currently running on a single CPU core, which restricts its I/O performance.
 
-#### Result
+### Result
 
 ![image](https://github.com/user-attachments/assets/780752b7-4697-4809-9cca-c79ad27a4ec7)
 
