@@ -12,7 +12,7 @@
 | Cloud provider | Equinix |
 | Machine | m3.small.x86 |
 | OS | Rocky Linux 9 (5.14.0-427.24.1.el9_4.x86_64) |
-| Nodes | 3 |
+| Number of Nodes | 3 |
 | Storage | 1 SATA SSD (Micron_5300_MTFD) |
 
 ### FIO Parameters
