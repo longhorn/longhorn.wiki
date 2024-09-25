@@ -14,7 +14,7 @@
 - Use [kbench](https://github.com/yasker/kbench) as the benchmarking tool.
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
 
-# Results
+# Result
 
 ## v1.7.0
 
