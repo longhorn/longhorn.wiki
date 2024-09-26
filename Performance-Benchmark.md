@@ -13,7 +13,7 @@
 | Machine | m3.small.x86 |
 | OS | Rocky Linux 9 (5.14.0-427.24.1.el9_4.x86_64) |
 | Number of Nodes | 3 |
-| Storage | 1 SATA SSD (Micron_5300_MTFD) |
+| Storage | 1 SATA SSD ([Micron_5300_MTFD](https://www.micron.com/products/storage/ssd/data-center-ssd/5400-sata-ssd)) |
 
 ### FIO Parameters
 
