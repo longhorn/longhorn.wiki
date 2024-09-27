@@ -24,3 +24,6 @@ Thanks for raising the issue and joining the discussion.
 
 * 2024/09/20
     - feat(lep): auto-salvage support for v2 volumes #9486 ([link](https://github.com/longhorn/longhorn/pull/9486), [recording](https://drive.google.com/file/d/1FkpN88OO28MdZjIptdH555oXvyBtLpTq/view))
+
+* 2024/09/27
+    - community issues discussion ([recording](https://drive.google.com/file/d/1FkpN88OO28MdZjIptdH555oXvyBtLpTq/view?usp=drive_web&authuser=1))
