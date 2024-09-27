@@ -41,8 +41,7 @@
 #### Bandwidth
 
 ** Higher is better
-![image](https://github.com/user-attachments/assets/9da598d8-181e-4a39-acfe-bf19c1dd1639)
-
+![image](https://github.com/user-attachments/assets/7de61b06-34ce-41cd-afc5-941e41dfcd87)
 
 
 #### Latency
