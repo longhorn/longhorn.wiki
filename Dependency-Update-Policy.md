@@ -18,10 +18,15 @@ For each feature release, need to update the following dependencies.
 > 4. If need to update minor versions of dependencies for inevitable reasons such as fixing CVE issues, need to ensure compatibility and run complete end-to-end tests.
 
 - Component container base image
+- Go version
+- Patch and Digest dependent libraries
 - Kubernetes libs
 - CSI side car components
-- Go version
-- Patch and Digest dependent libraries.
+
+  > According to [Kubernetes CSI Developer Documentation](https://kubernetes-csi.github.io/docs/project-policies.html#versioning), a minor version release won't break backwards compatibility. Thus,
+  >  - if a minor version has already fixed the CVE issues, update the minor version
+  >  - if upstream hasn't fixed the CVE issues in the minor or patch version yet, backport the fixes in the major release to our forked repos or fix the issues by ourselves. Then, build the image by the [Build CSI Sidecar Images](https://github.com/longhorn/external-image-builder/actions)
+
 
 # References
 
