@@ -6,43 +6,43 @@ This page is used for tracking outstanding regression issues found in the offici
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.7.2+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.7.2+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.7.2+)
 
 # [v1.7.0](https://github.com/longhorn/longhorn/releases/tag/v1.7.0)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.7.1+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.7.1+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.7.1+)
 
 # [v1.6.2](https://github.com/longhorn/longhorn/releases/tag/v1.6.2)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.6.3+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.3+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.3+)
 
 # [v1.6.1](https://github.com/longhorn/longhorn/releases/tag/v1.6.1)
 
 [Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.6.2+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.2+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.2+)
 
 # [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.6.1+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.1+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.1+)
 
 # [v1.5.5](https://github.com/longhorn/longhorn/releases/tag/v1.5.5)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.5.6+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.5.6+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.5.6+)
 
 # [v1.5.4](https://github.com/longhorn/longhorn/releases/tag/v1.5.4)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.5.5+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.5.5+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.5.5+)
 
 # [v1.5.3](https://github.com/longhorn/longhorn/releases/tag/v1.5.3)
 
