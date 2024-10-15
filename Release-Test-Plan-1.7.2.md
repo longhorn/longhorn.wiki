@@ -2,7 +2,7 @@ Issues targeted for this release - [List of Github issues](https://github.com/lo
 
 Contributor is testing: Chris, Yang, Roger, Khushboo
 
-# Testing Version: v1.7.2 - rc1
+# Testing Version: v1.7.2 - rc2
 
 **Test plan is being done and tracked on QASE, below is the Link to access the live report**
 
