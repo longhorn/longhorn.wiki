@@ -6,6 +6,8 @@ This page is used for tracking outstanding regression issues found in the offici
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.7.3+)
 
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.7.3+)
+
 # [v1.7.1](https://github.com/longhorn/longhorn/releases/tag/v1.7.1)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.7.2+)
