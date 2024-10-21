@@ -15,7 +15,6 @@ We will have a dedicated member for each sprint to help with issues or feedback 
 * Chinya
 * Damiano
 * Derek
-* Eric
 * Jack
 * James Lu
 * James Munson
@@ -49,15 +48,28 @@ For all resolved issues, just add to Backlog milestone. For urgent issues needed
 
 For GitHub discussions, the goal is to provide answers to questions and, when necessary, convert them into bug or feature requests.
 
+- Process Flow
+
+  ![image](https://github.com/user-attachments/assets/ce9cde99-2893-4309-8f95-58dd97edf738)
+
 ## Slack channels
 
 In Slack, actively monitor and participate in discussions in the following channels:
 - Discuss/prod related channels in SUSE namespace.
+  - [#discuss-longhorn](https://suse.slack.com/archives/C02CLV7D2KH)
+  - [#prod-ranchersupport-longhorn](https://suse.slack.com/archives/C02BW9KEJHG)
+  - [proj-longhorn-cross-teams](https://suse.slack.com/archives/C02H3HKNZJ6)
 - The #longhorn channel in the CNCF namespace.
+  - [#longhorn](https://cloud-native.slack.com/archives/CNVPEL9U3)
+  - [#longhorn-dev](https://cloud-native.slack.com/archives/C016BP7J742)
 - The #longhorn channel in the Rancher Users namespace.
+  - [#longhorn-dev](https://rancher-users.slack.com/archives/CMLPKMYDC)
+  - [#longhorn-storage](https://rancher-users.slack.com/archives/CC2UQM49Y)
+
 
 Respond to user questions, and if a discussion seems to revolve around an existing bug or feature request, encourage the user to create a GitHub issue or create one for the user.
 
 ## Forums
 
 Participate in discussions on the [Rancher forum](https://forums.rancher.com/c/longhorn/).
+
