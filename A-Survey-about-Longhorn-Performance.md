@@ -31,6 +31,7 @@ We use [kbench](https://github.com/longhorn/kbench) tool with a few customized p
 | runtime  | 20s   | 60s   | Make the result number more stable |
 |group_reporting| empty | 1 | Run the fio with multiple jobs to push the disk to its max limit. Need this parameter to group the result of the jobs |
 | test size  | 10GiB   | 200GiB   | To avoid caching effect |
+| bandwidth queue depth  | 64   | 16   | It seems to peak at 16 queue depth for NVMe-oF front end. We don't understand why yet |
 
 Besides these parameters, we are going to adjust the following parameters dynamically for each candidate to find the max performance of the candidate:
 * `numjobs`: can vary from 1 to 40. This will be mentioned in each test case
