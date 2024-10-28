@@ -27,9 +27,8 @@ The metrics that we will compare are:
 We use [kbench](https://github.com/longhorn/kbench) tool with a few customized parameters:
 | Parameter| Default value | Customized value | Reason |
 |---------------|----------------|----------------|----------------|
-| ramp_time  | 5s   | 10s   | Make the result number more stable|
-| runtime  | 20s   | 30s   | Make the result number more stable|
-| runtime  | 20s   | 30s   | Make the result number more stable|
+| ramp_time  | 5s   | 10s   | Make the result number more stable |
+| runtime  | 20s   | 30s   | Make the result number more stable |
 |group_reporting| empty | 1 | Run the fio with multiple jobs to push the disk to its max limit. Need this parameter to group the result of the jobs |
 | test size  | 10GiB   | 200GiB   | To avoid caching effect |
 
