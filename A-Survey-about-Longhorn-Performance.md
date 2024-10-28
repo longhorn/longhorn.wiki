@@ -28,7 +28,7 @@ We use [kbench](https://github.com/longhorn/kbench) tool with a few customized p
 | Parameter| Default value | Customized value | Reason |
 |---------------|----------------|----------------|----------------|
 | ramp_time  | 5s   | 10s   | Make the result number more stable |
-| runtime  | 20s   | 30s   | Make the result number more stable |
+| runtime  | 20s   | 60s   | Make the result number more stable |
 |group_reporting| empty | 1 | Run the fio with multiple jobs to push the disk to its max limit. Need this parameter to group the result of the jobs |
 | test size  | 10GiB   | 200GiB   | To avoid caching effect |
 
@@ -36,7 +36,7 @@ Besides these parameters, we are going to adjust the following parameters dynami
 * `numjobs`: can vary from 1 to 40. This will be mentioned in each test case
 * `cpus_allowed`: specify which CPUs fio jobs are allowed to run on. This will be mentioned when turned on in a test case
 
-Finally, we are testing fio directly on the block device to bypass possible filesystem effect.
+Finally, we are testing fio directly on the block device to bypass possible filesystem effects.
 
 ## IO Performance
 
