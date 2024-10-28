@@ -37,7 +37,7 @@ Besides these parameters, we are going to adjust the following parameters dynami
 * `numjobs`: can vary from 1 to 40. This will be mentioned in each test case
 * `cpus_allowed`: specify which CPUs fio jobs are allowed to run on. This will be mentioned when turned on in a test case
 
-Finally, we are testing fio directly on the block device to by bypass possible filesystem effect.
+Finally, we are testing fio directly on the block device to bypass possible filesystem effect.
 
 ## IO Performance
 
