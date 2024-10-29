@@ -40,6 +40,19 @@ Besides these parameters, we are going to adjust the following parameters dynami
 Finally, we are testing fio directly on the block device to bypass possible filesystem effects. The block device is prefilled with data to avoid the spare file initial write penalty. For example, prefilling with this command `sudo dd if=/dev/zero of=/dev/sdc bs=1M count=256000`
 
 ## IO Performance
+![Screenshot from 2024-10-28 18-37-53](https://github.com/user-attachments/assets/3bc613a7-240d-4227-bf38-a628ab4fa7cd)
+
+**Comments:**
+1. There is a big performance increase from `ISCSI + v1 volume` to `UBLK + v1 engine`:
+   * 4x IOPs
+   * 3x sequential read bandwidth 
+   * 13x sequential write bandwidth 
+   * Latency cut by around 80 us
+1. There is a big performance increase from `UBLK + v1 volume` to `NVMe-oF + v2 engine` except for the bandwidth:
+   * The write bandwidth reaches the native disk capability so it is expected that there is little difference
+   * The read bandwidth of `NVMe-oF + v2 engine` is capped around 2321 MiB/s might be due to the potential bottleneck explained in below section. TOTO insert link here
+1. Generally, `UBLK + v2 engine` has better performance than `NVMe-oF + v2 engine` by up to 37% in some metrics
+
 
 ## CPU/RAM Consumption
 ## Suitable Real-world Use-case
