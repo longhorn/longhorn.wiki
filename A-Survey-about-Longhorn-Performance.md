@@ -6,7 +6,7 @@ The survey is a comparison report between 4 candidates:
 
 The metrics that we will compare are:
 1. IO Performance
-2. CPU/RAM consumption consumption
+2. CPU/RAM consumption
 3. Suitable real-world use-case (e.g., small machine/big machine, new kernel/popular kernel)
 4. The possible bottleneck of each candidate
 
