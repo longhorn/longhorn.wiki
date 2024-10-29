@@ -53,8 +53,17 @@ Finally, we are testing fio directly on the block device to bypass possible file
    * The read bandwidth of `NVMe-oF + v2 engine` is capped around 2321 MiB/s might be due to the potential bottleneck explained in below section. TOTO insert link here
 1. Generally, `UBLK + v2 engine` has better performance than `NVMe-oF + v2 engine` by up to 37% in some metrics
 
-
 ## CPU/RAM Consumption
+
+![image](https://github.com/user-attachments/assets/4dbf845a-3134-4de8-b9b5-e509f6bb38c7)
+
+**Comments:**
+1. There is a big performance increase from `ISCSI + v1 volume` to `UBLK + v1 engine`:
+   * 
+1. There is a big performance increase from `UBLK + v1 volume` to `NVMe-oF + v2 engine` except for the bandwidth:
+   * section. TOTO insert link here
+1. Generally, `UBLK + v2 engine` has better performance than `NVMe-oF + v2 engine` by up to 37% in some metrics
+
 ## Suitable Real-world Use-case
 ## Possible Bottleneck
 
