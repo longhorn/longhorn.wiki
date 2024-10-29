@@ -87,7 +87,7 @@ We did an experiment increasing the number of NVMe-oF layers to verify this theo
 * [Setup D1-3](https://github.com/PhanLe1010/workspace/blob/master/longhorn-v2-perf/test-setup/setup-d1-3.sh): 4 layers
 * [Setup D1-4](https://github.com/PhanLe1010/workspace/blob/master/longhorn-v2-perf/test-setup/setup-d1-4.sh): 10 layers
 
-![image](https://github.com/user-attachments/assets/6f0a3e25-4d33-4b12-922b-f69a3fab1c3f)
+![image](https://github.com/user-attachments/assets/33ddecb7-e1e2-4745-acf0-1ff711c18a43)
 
 The data agrees with our theory that NVMe-oF layers introduce perf drop. More specifically:
 * Each additional NVMe-oF layer introduces 30% IOPs/Bandwidth drop
