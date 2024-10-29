@@ -55,14 +55,19 @@ Finally, we are testing fio directly on the block device to bypass possible file
 
 ## CPU/RAM Consumption
 
-![image](https://github.com/user-attachments/assets/4dbf845a-3134-4de8-b9b5-e509f6bb38c7)
+![image](https://github.com/user-attachments/assets/6764b409-ad4a-43f0-90bd-7d3b188752a0)
 
 **Comments:**
-1. There is a big performance increase from `ISCSI + v1 volume` to `UBLK + v1 engine`:
-   * 
-1. There is a big performance increase from `UBLK + v1 volume` to `NVMe-oF + v2 engine` except for the bandwidth:
-   * section. TOTO insert link here
-1. Generally, `UBLK + v2 engine` has better performance than `NVMe-oF + v2 engine` by up to 37% in some metrics
+1. `UBLK + v1 engine` is more CPU efficient than `ISCSI + v1 volume`
+   * RAM consumption are about the same
+   * CPU per IO of `ISCSI + v1 volume` is 2x of `UBLK + v1 engine`
+   * CPU per write MiB/s of `ISCSI + v1 volume` is 2x of `UBLK + v1 engine`
+   * CPU per read MiB/s of `ISCSI + v1 volume` is 4x of `UBLK + v1 engine`
+1. `v2 engine` candidates use more RAM than `v1 engine` due to a requirement of fixed initial allocated memory.
+1. `v2 engine` candidates always consume 4 CPUs even if there is no IOs due to the fact that we set CPU mask `0x0F` 
+1. When pushing Longhorn volumes to their maximum capability, `v2 engine` candidates have much cheaper CPU per IO and cheaper CPU per MiB/s bandwidth 
+1. `UBLK + v2 engine` candidate uses slightly less RAM than `NVMe-oF + v2 engine` candidate
+ 
 
 ## Suitable Real-world Use-case
 ## Possible Bottleneck
