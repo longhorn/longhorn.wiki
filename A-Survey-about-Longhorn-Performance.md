@@ -1,7 +1,7 @@
 The survey is a comparison report between 4 candidates:
 1. ISCSI + v1 volume
 2. UBLK + v1 engine
-3. Nvme-oF + v2 engine
+3. NVMe-oF + v2 engine
 4. UBLK + v2 engine
 
 The metrics that we will compare are:
