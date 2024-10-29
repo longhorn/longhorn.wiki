@@ -119,4 +119,4 @@ We did some further tests to test the capability of `NVMe-oF` front end vs `UBLK
 ![image](https://github.com/user-attachments/assets/47e02eff-34b7-48e5-a91b-1438d36fe70b)
 
 **Comments:**
-`UBLK` front end blows the `NVMe-oF` front end out of the water. Perf increases by upto 500% in some metrics reaching 5.5 million IOPs and 75.9 GiB/s bandwidth
+* `UBLK` front end blows the `NVMe-oF` front end out of the water. Perf increases by upto 500% in some metrics reaching 5.5 million IOPs and 75.9 GiB/s bandwidth
