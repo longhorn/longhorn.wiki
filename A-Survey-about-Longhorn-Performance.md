@@ -7,8 +7,8 @@ The survey is a comparison report between 4 candidates:
 The metrics that we will compare are:
 1. [IO Performance](#IO-Performance)
 2. [CPU and RAM consumption](#CPU-and-RAM-consumption)
-3. The possible bottleneck of each candidate
-4. Suitable real-world use-case (e.g., small machine/big machine, new kernel/popular kernel)
+3. [The possible bottleneck of each candidate](#Possible-Bottleneck)
+4. [Suitable real-world use-case](#Suitable-Real-world-Use-case) (e.g., small machine/big machine, new kernel/popular kernel)
 
 ## Cluster Setup
 * Longhorn version `v1.7.1`
