@@ -77,7 +77,24 @@ Finally, we are testing fio directly on the block device to bypass possible file
 * Looks like the bottleneck is in the engine process. It is doing too many memory copies and buffer allocation. We should investigate how to reduce these operations
 
 ### v2 engine
+The bottleneck seems to be the NVMe-oF layer inside Longhorn `v2 engine` stack. When exporting a `bdev` target and connecting to it on the same spdk server. It seems that the NVME initiator and target are competing for the same CPU pool which leads to performance drop. Ref https://github.com/spdk/spdk/issues/3540#issuecomment-2377639576
 
+We did an experiment increasing the number of NVMe-oF layers to verify this theory:
+* [Setup D1](https://github.com/PhanLe1010/workspace/blob/master/longhorn-v2-perf/test-setup/setup-d1.sh) : 2 layers
+* [Setup D1-2](https://github.com/PhanLe1010/workspace/blob/master/longhorn-v2-perf/test-setup/setup-d1-2.sh): 3 layers
+* [Setup D1-3](https://github.com/PhanLe1010/workspace/blob/master/longhorn-v2-perf/test-setup/setup-d1-3.sh): 4 layers
+* [Setup D1-4](https://github.com/PhanLe1010/workspace/blob/master/longhorn-v2-perf/test-setup/setup-d1-4.sh): 10 layers
+
+![image](https://github.com/user-attachments/assets/6f0a3e25-4d33-4b12-922b-f69a3fab1c3f)
+
+The data agrees with our theory that NVMe-oF layers introduce perf drop. More specifically:
+* Each additional NVMe-oF layer introduces 30% IOPs/Bandwidth drop
+* Each additional NVMe-oF layer introduces 30us more latency
+
+Another experiment on `null bdev` also agree with this theory 
+![image](https://github.com/user-attachments/assets/20456d5c-41ab-47f9-89a1-503313594803)
+* The behavior is pretty similar to the real disk case: It agrees with our theory that NVMe-oF layers introduce perf drop
+Notice that the actual number on `null bdev` is pretty close to the actual number on the real disk tests when the number of NVMe-oF layers are the same. Because `null bdev` cannot be the bottleneck of the flow, it must be the NVMe-oF layer
 
 ## Suitable Real-world Use-case
 ### ISCSI + v1 volume
