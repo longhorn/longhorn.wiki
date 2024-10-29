@@ -69,6 +69,14 @@ Finally, we are testing fio directly on the block device to bypass possible file
 1. `UBLK + v2 engine` candidate uses slightly less RAM than `NVMe-oF + v2 engine` candidate
 
 ## Possible Bottleneck 
+### ISCSI + v1 volume
+* The ISCSI + TGTD frontend has severe bottleneck for IOPs and write bandwidth. See more details at https://github.com/longhorn/longhorn/issues/3037#issuecomment-2221946094
+
+### UBLK + v1 volume
+* Looks like the bottleneck is in the engine process. It is doing too many memory copies and buffer allocation. We should investigate how to reduce these operations
+
+### v2 engine
+
 
 ## Suitable Real-world Use-case
 ### ISCSI + v1 volume
