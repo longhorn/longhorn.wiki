@@ -70,6 +70,24 @@ Finally, we are testing fio directly on the block device to bypass possible file
  
 
 ## Suitable Real-world Use-case
+### ISCSI + v1 volume
+* Seems to be suitable for edge use-case in which the machines don't have a lot of cores to play with because by default it consume minimal CPU and RAM when there is no IO or small IO load
+* Old kernel/OS version due to the popularity of ISCSI stack
+
+### UBLK + v1 volume
+* Seems to be suitable for edge use-case in which the machines don't have a lot of cores to play with because by default it consume minimal CPU and RAM when there is no IO or small IO load
+* Require kernel >= 6.0 which limits the possible environments 
+
+### NVMe-oF + v2 engine
+* Suitable for fast machines with more CPUs and fast SSDs
+
+
+### UBLK + v2 engine
+* Best candidate if users want to achieve maximum IO performance
+* Suitable for fast machines with more CPUs and fast SSDs
+* Require kernel >= 6.0 which limits the possible environments 
+
+
 ## Possible Bottleneck
 
 ## Conclusion
