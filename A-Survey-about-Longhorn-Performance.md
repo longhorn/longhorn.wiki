@@ -7,8 +7,8 @@ The survey is a comparison report between 4 candidates:
 The metrics that we will compare are:
 1. IO Performance
 2. CPU/RAM consumption
-3. Suitable real-world use-case (e.g., small machine/big machine, new kernel/popular kernel)
-4. The possible bottleneck of each candidate
+3. The possible bottleneck of each candidate
+4. Suitable real-world use-case (e.g., small machine/big machine, new kernel/popular kernel)
 
 ## Cluster Setup
 * Longhorn version `v1.7.1`
@@ -67,7 +67,8 @@ Finally, we are testing fio directly on the block device to bypass possible file
 1. `v2 engine` candidates always consume 4 CPUs even if there is no IOs due to polling design and the fact that we set CPU mask `0x0F` 
 1. When pushing Longhorn volumes to their maximum capability, `v2 engine` candidates have much cheaper CPU per IO and cheaper CPU per MiB/s bandwidth 
 1. `UBLK + v2 engine` candidate uses slightly less RAM than `NVMe-oF + v2 engine` candidate
- 
+
+## Possible Bottleneck 
 
 ## Suitable Real-world Use-case
 ### ISCSI + v1 volume
@@ -87,7 +88,3 @@ Finally, we are testing fio directly on the block device to bypass possible file
 * Suitable for fast machines with more CPUs and fast SSDs
 * Require kernel >= 6.0 which limits the possible environments 
 
-
-## Possible Bottleneck
-
-## Conclusion
