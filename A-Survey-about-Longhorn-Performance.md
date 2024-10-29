@@ -6,7 +6,7 @@ The survey is a comparison report between 4 candidates:
 
 The metrics that we will compare are:
 1. [IO Performance](#IO-Performance)
-2. [CPU/RAM consumption](#CPU\/RAM-consumption)
+2. [CPU and RAM consumption](#CPU-and-RAM-consumption)
 3. The possible bottleneck of each candidate
 4. Suitable real-world use-case (e.g., small machine/big machine, new kernel/popular kernel)
 
@@ -53,7 +53,7 @@ Finally, we are testing fio directly on the block device to bypass possible file
    * The read bandwidth of `NVMe-oF + v2 engine` is capped around 2321 MiB/s might be due to the potential bottleneck explained in below section. TOTO insert link here
 1. Generally, `UBLK + v2 engine` has better performance than `NVMe-oF + v2 engine` by up to 37% in some metrics
 
-## CPU/RAM Consumption
+## CPU and RAM Consumption
 
 ![image](https://github.com/user-attachments/assets/6764b409-ad4a-43f0-90bd-7d3b188752a0)
 
