@@ -115,7 +115,7 @@ Another experiment on `null bdev` also agree with this theory
 * Require kernel >= 6.0 which limits the possible environments 
 
 ## Additional Tests
-We did some further tests to test the capability of `NVMe-oF` front end vs `UBLK` front on top of the `null bdev`
+We did some further tests to test the capability of `NVMe-oF` front end vs `UBLK` front end on top of the `null bdev`
 ![image](https://github.com/user-attachments/assets/47e02eff-34b7-48e5-a91b-1438d36fe70b)
 
 **Comments:**
