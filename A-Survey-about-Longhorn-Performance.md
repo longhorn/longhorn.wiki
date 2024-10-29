@@ -64,7 +64,7 @@ Finally, we are testing fio directly on the block device to bypass possible file
    * CPU per write MiB/s of `ISCSI + v1 volume` is 2x of `UBLK + v1 engine`
    * CPU per read MiB/s of `ISCSI + v1 volume` is 4x of `UBLK + v1 engine`
 1. `v2 engine` candidates use more RAM than `v1 engine` due to a requirement of fixed initial allocated memory.
-1. `v2 engine` candidates always consume 4 CPUs even if there is no IOs due to the fact that we set CPU mask `0x0F` 
+1. `v2 engine` candidates always consume 4 CPUs even if there is no IOs due to polling design and the fact that we set CPU mask `0x0F` 
 1. When pushing Longhorn volumes to their maximum capability, `v2 engine` candidates have much cheaper CPU per IO and cheaper CPU per MiB/s bandwidth 
 1. `UBLK + v2 engine` candidate uses slightly less RAM than `NVMe-oF + v2 engine` candidate
  
