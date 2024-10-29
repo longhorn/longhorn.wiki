@@ -57,7 +57,7 @@ Finally, we are testing fio directly on the block device to bypass possible file
 
 ## CPU and RAM Consumption
 
-![image](https://github.com/user-attachments/assets/6764b409-ad4a-43f0-90bd-7d3b188752a0)
+![image](https://github.com/user-attachments/assets/ee547242-bd19-4309-9f80-f8deb0e07860)
 
 **Comments:**
 1. `UBLK + v1 engine` is more CPU efficient than `ISCSI + v1 volume`
