@@ -94,7 +94,7 @@ The data agrees with our theory that NVMe-oF layers introduce perf drop. More sp
 Another experiment on `null bdev` also agree with this theory 
 ![image](https://github.com/user-attachments/assets/20456d5c-41ab-47f9-89a1-503313594803)
 * The behavior is pretty similar to the real disk case: It agrees with our theory that NVMe-oF layers introduce perf drop
-Notice that the actual number on `null bdev` is pretty close to the actual number on the real disk tests when the number of NVMe-oF layers are the same. Because `null bdev` cannot be the bottleneck of the flow, it must be the NVMe-oF layer
+* Notice that the actual number on `null bdev` is pretty close to the actual number on the real disk tests when the number of NVMe-oF layers are the same. Because `null bdev` cannot be the bottleneck of the flow, it must be the NVMe-oF layer
 
 ## Suitable Real-world Use-case
 ### ISCSI + v1 volume
