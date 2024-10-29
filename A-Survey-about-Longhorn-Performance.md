@@ -71,6 +71,7 @@ Finally, we are testing fio directly on the block device to bypass possible file
 ## Possible Bottleneck 
 ### ISCSI + v1 volume
 * The ISCSI + TGTD frontend has severe bottleneck for IOPs and write bandwidth. See more details at https://github.com/longhorn/longhorn/issues/3037#issuecomment-2221946094
+* TODO: enable `scsi-mq` to enable multi-block queue for SCSI system to see if this can improve anything
 
 ### UBLK + v1 volume
 * Looks like the bottleneck is in the engine process. It is doing too many memory copies and buffer allocation. We should investigate how to reduce these operations
