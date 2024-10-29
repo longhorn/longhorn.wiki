@@ -10,6 +10,8 @@ The metrics that we will compare are:
 3. [The possible bottleneck of each candidate](#Possible-Bottleneck)
 4. [Suitable real-world use-case](#Suitable-Real-world-Use-case) (e.g., small machine/big machine, new kernel/popular kernel)
 
+Related GitHub ticket https://github.com/longhorn/longhorn/issues/9552#issuecomment-2443100930
+
 ## Cluster Setup
 * Longhorn version `v1.7.1`
 * Kubernetes version `v1.30.4+rke2r1`
