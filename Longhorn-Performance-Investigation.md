@@ -1,4 +1,4 @@
-The survey is a comparison report between 4 candidates:
+The investigation is a comparison report between 4 candidates:
 1. ISCSI + v1 volume
 2. UBLK + v1 engine
 3. NVMe-oF + v2 engine
