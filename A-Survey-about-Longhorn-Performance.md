@@ -120,3 +120,5 @@ We did some further tests to test the capability of `NVMe-oF` front end vs `UBLK
 
 **Comments:**
 * `UBLK` front end blows the `NVMe-oF` front end out of the water. Perf increases by upto 500% in some metrics reaching 5.5 million IOPs and 75.9 GiB/s bandwidth
+* It means UBLK is a bit more future proof. When user have faster and faster NVME disk, UBLK front end can keep up with it and not become a bottleneck of the stack
+
