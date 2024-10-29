@@ -94,7 +94,8 @@ The data agrees with our theory that NVMe-oF layers introduce perf drop. More sp
 * Each additional NVMe-oF layer introduces 30us more latency
 
 Another experiment on `null bdev` also agree with this theory 
-![image](https://github.com/user-attachments/assets/1105fccc-d711-4831-b106-167ddc1c85be)
+![image](https://github.com/user-attachments/assets/837d0267-0f77-4cb6-9996-36ba05a1a1dd)
+
 
 * The behavior is pretty similar to the real disk case: It agrees with our theory that NVMe-oF layers introduce perf drop
 * Notice that the actual number on `null bdev` is pretty close to the actual number on the real disk tests when the number of NVMe-oF layers are the same. Because `null bdev` cannot be the bottleneck of the flow, it must be the NVMe-oF layer
@@ -119,7 +120,7 @@ Another experiment on `null bdev` also agree with this theory
 
 ## Additional Tests
 We did some further tests to test the capability of `NVMe-oF` front end vs `UBLK` front end on top of the `null bdev`
-![image](https://github.com/user-attachments/assets/47e02eff-34b7-48e5-a91b-1438d36fe70b)
+![image](https://github.com/user-attachments/assets/1105fccc-d711-4831-b106-167ddc1c85be)
 
 **Comments:**
 * `UBLK` front end blows the `NVMe-oF` front end out of the water. Perf increases by upto 500% in some metrics reaching 5.5 million IOPs and 75.9 GiB/s bandwidth
