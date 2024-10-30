@@ -73,7 +73,7 @@ Finally, we are testing fio directly on the block device to bypass possible file
 ## Possible Bottleneck 
 ### ISCSI + v1 volume
 * The ISCSI + TGTD frontend has severe bottleneck for IOPs and write bandwidth. See more details at https://github.com/longhorn/longhorn/issues/3037#issuecomment-2221946094
-* TODO: enable `scsi-mq` to enable multi-block queue for SCSI system to see if this can improve anything
+* Even though `scsi-mq` is already enabled, looks like Longhorn device only have 1 software queue. It seems that we would have to run multiple `TGTD` and use multipath on the `ISCSI` initiator side if we want to increase this. Too complicated 
 
 ### UBLK + v1 volume
 * Looks like the bottleneck is in the engine process. It is doing too many memory copies and buffer allocation. We should investigate how to reduce these operations
@@ -93,7 +93,7 @@ The data agrees with our theory that NVMe-oF layers introduce perf drop. More sp
 * Each additional NVMe-oF layer introduces 30% IOPs/Bandwidth drop
 * Each additional NVMe-oF layer introduces 30us more latency
 
-Another experiment on `null bdev` also agree with this theory 
+Another experiment on `null bdev` also agrees with this theory 
 ![image](https://github.com/user-attachments/assets/837d0267-0f77-4cb6-9996-36ba05a1a1dd)
 
 
