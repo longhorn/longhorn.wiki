@@ -38,6 +38,8 @@
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - UBLK frontend support
    - V1 Data Engine feature parity
+   - Storage network
+
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Preview)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
