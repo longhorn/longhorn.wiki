@@ -27,3 +27,7 @@ Thanks for raising the issue and joining the discussion.
 
 * 2024/09/27
     - community issues discussion ([recording](https://drive.google.com/file/d/1FkpN88OO28MdZjIptdH555oXvyBtLpTq/view?usp=drive_web&authuser=1))
+
+* 2024/11/7
+    - Ticket:  - [BUG] RWX expansion fails. Fail to resize RWX PVC at filesystem resizing step [#9736](https://github.com/longhorn/longhorn/issues/9736)
+    - PR with LEP:  https://github.com/longhorn/longhorn/pull/9758
