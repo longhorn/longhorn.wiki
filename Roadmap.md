@@ -19,7 +19,7 @@
      - [Delta Replica Rebuilding: SPDK](https://github.com/longhorn/longhorn/issues/5573)
      - [Delta Replica Rebuilding: Control and Data Planes](https://github.com/longhorn/longhorn/issues/9488)
    - Data Recovery
-     - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430)
+     - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
    - Live Migration
      - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
