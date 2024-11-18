@@ -27,7 +27,6 @@
      - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
    - Volume Operations
      - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
-     - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 
 # Planned Releases
@@ -36,6 +35,7 @@
 
 1. V2 Data Engine (GA) 
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
+   - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - UBLK frontend support
    - V1 Data Engine feature parity
    - Storage network
