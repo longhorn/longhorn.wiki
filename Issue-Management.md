@@ -32,20 +32,52 @@ Longhorn issues will be tracked in GitHub milestones and their status will be ma
   - After the test passes, the issue should be closed with a verification comment. If the issue doesn't require any QA e2e testing, the PM can close it directly with a reason.
 
 
-## State Update at The End of Each Aprint:
+## State Update at The End of Each Sprint:
 
 - For issues in the **New**, **Analysis and Design**, and **Implement** states, the `Sprint` field will be cleared. The issue owner must update the `Sprint` field at the start of the next sprint.
 - For issues in the **Review** state, the `Sprint` field will be automatically updated to the next sprint.
 - For issues in the **Ready for Testing**, **Testing**, and **Closed** states, the `Sprint` field will remain unchanged.
 
 
-
-
-
-
-
+***
 
 # QA or DevOps Issue Management
 
-- For QA specific issues, we use a Kanban board to track instead. https://github.com/orgs/longhorn/projects/4. 
-- Regarding QA priority, ready-to-test issues will be the top priority, especially those that belong to the upcoming milestone. Otherwise, QA can organize issues in their backlog and plan the task accordingly, unless there is any priority requested by the manager.
+Longhorn QA or DevOps Issue issues will be managed by the [QA Sprint](https://github.com/orgs/longhorn/projects/4).
+
+## Issue Labels
+
+QA issues can be categorized into the following:
+
+- Negative Test Cases: Issues labeled with `kind/test` and `area/negative-testing`.
+- Manual-to-Automation Test Cases: Issues labeled with `kind/test` and `area/manual-to-automation-testing`.
+- Infra Issues: Issues labeled with `area/infra`.
+
+## Issue State
+
+- **New**
+  - For any issue that has been created, it will be in the new state.
+
+- **Analysis and Design**
+  - When the assignee starts working on the issue, the issue should be moved to the `analysis and design` state. 
+
+- **Implement**
+  - When the assignee starts working on the development, the issue should be moved to the `implement` state.
+
+- **Review**
+  - After the corresponding PRs are ready, the issue should be moved to the `review` state. Also, need to provide the wrap-up information to the ready-for-test comment in the issue like https://github.com/longhorn/longhorn/issues/4826#issuecomment-1633577799. 
+
+- **Testing**
+  - Once the issue is approved and merged, it should be moved to the `Testing` state to re-run the test case and ensure nothing is broken. If the test fails, the issue should be moved back to the `Implement` state.
+
+- **Close**
+  - After the test passes, the issue should be closed with a verification comment.
+
+
+## State Update at The End of Each Sprint:
+
+- For issues in the **New**, **Analysis and Design**, and **Implement** states, the `Sprint` field will be cleared. The issue owner must update the `Sprint` field at the start of the next sprint.
+- For issues in the **Review** state, the `Sprint` field will be automatically updated to the next sprint.
+- For issues in the **Testing** and **Closed** states, the `Sprint` field will remain unchanged.
+
+
