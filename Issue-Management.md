@@ -34,6 +34,8 @@ Longhorn issues will be tracked in GitHub milestones and their status will be ma
 
 ## State Update at The End of Each Sprint:
 
+The following state updates will be executed by the [Longhorn GitHub Action](https://github.com/longhorn/longhorn/actions/workflows/update-issue-sprint.yml).
+
 - For issues in the **New**, **Analysis and Design**, and **Implement** states, the `Sprint` field will be cleared. The issue owner must update the `Sprint` field at the start of the next sprint.
 - For issues in the **Review** state, the `Sprint` field will be automatically updated to the next sprint.
 - For issues in the **Ready for Testing**, **Testing**, and **Closed** states, the `Sprint` field will remain unchanged.
@@ -74,7 +76,9 @@ QA issues can be categorized into the following:
   - After the test passes, the issue should be closed with a verification comment.
 
 
-## State Update at The End of Each Sprint:
+## State Update at The End of Each Sprint
+
+The following state updates will be executed by the [Longhorn GitHub Action](https://github.com/longhorn/longhorn/actions/workflows/update-issue-sprint.yml).
 
 - For issues in the **New**, **Analysis and Design**, and **Implement** states, the `Sprint` field will be cleared. The issue owner must update the `Sprint` field at the start of the next sprint.
 - For issues in the **Review** state, the `Sprint` field will be automatically updated to the next sprint.
