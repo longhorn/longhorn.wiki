@@ -10,7 +10,6 @@
 1. V2 Data Engine (Experimental)
    - Performance 
      - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835) ✅
-     - [Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - Rebuilding
@@ -62,6 +61,7 @@
 1. V2 Data Engine Sharding (GA)
 1. Third-party Backup via Webhook HTTP/2
 1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
+1. [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 
 ## Longhorn v1.12 (May 2026)
 
