@@ -15,8 +15,6 @@
    - Rebuilding
      - Online Rebuild Improvement
      - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
-     - [Delta Replica Rebuilding: SPDK](https://github.com/longhorn/longhorn/issues/5573)
-     - [Delta Replica Rebuilding: Control and Data Planes](https://github.com/longhorn/longhorn/issues/9488)
    - Data Recovery
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
@@ -33,11 +31,14 @@
 ## Longhorn v1.9 (May 2025)
 
 1. V2 Data Engine (GA) 
+   - [Delta Replica Rebuilding: SPDK](https://github.com/longhorn/longhorn/issues/5573)
+   - [Delta Replica Rebuilding: Control and Data Planes](https://github.com/longhorn/longhorn/issues/9488)
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - UBLK frontend support
    - V1 Data Engine feature parity
    - Storage network
+  
 
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Preview)
