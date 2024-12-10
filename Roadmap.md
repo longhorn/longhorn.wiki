@@ -13,7 +13,7 @@
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - Rebuilding
-     - Online Replica Rebuilding using Snapshot Checksum
+     - [Online Replica Rebuilding using Snapshot Checksum](https://github.com/longhorn/longhorn/issues/9488)
      - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
    - Data Recovery
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
