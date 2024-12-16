@@ -1,6 +1,6 @@
 ## When should you backport changes?
 
-- Whenever a bug or improvement is identified, the fix should be applied to the master branch first. After that, it should be backported to any actively maintained branches. However, if the fix is likely to introduce incompatible changes, backporting may not be necessary. In such cases, the reason for not backporting should be clearly explained.
+- Whenever a bug or improvement is identified, the fix should be applied to the master branch first. After that, it should be backported to any actively maintained branches. However, if the fix is likely to introduce incompatible changes or significant changes that are prone to causing unexpected regressions, backporting may not be necessary. In such cases, the reason for not backporting should be clearly explained.
 
 ## When should you avoid backporting changes?
 
