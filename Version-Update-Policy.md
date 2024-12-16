@@ -19,6 +19,11 @@ Then, we will test the next Longhorn feature and patch releases on Kubernetes v1
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
 
+# Library Depednecy Update in Shared Libraries.
+* Ensure that all shared libraries remain compatible with all actively supported releases, particularly Kubernetes libraries.
+  * For example, go-common-libs should use library versions (ex: kube-api) compatible with those used in the 1.6.x components if the actively supported branches are 1.7.x and 1.6.x, as 1.6.x is the oldest supported branch.
+* Once the oldest supported branch reaches EOL, it is acceptable to update dependencies that may introduce incompatibilities.
+
 # CSI Sidecar Version Update
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
