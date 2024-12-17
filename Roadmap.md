@@ -38,6 +38,7 @@
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - V1 Data Engine feature parity
    - Storage network
+   - (Fast Volum Cloning)[https://github.com/longhorn/longhorn/issues/7794]
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Preview)
