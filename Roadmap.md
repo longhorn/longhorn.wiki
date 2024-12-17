@@ -34,10 +34,8 @@
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
-   - Upgrade
-     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
-   - V1 Data Engine feature parity
-   - Storage network
+   - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
+   - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
    - [Fast Volum Cloning](https://github.com/longhorn/longhorn/issues/7794)
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
