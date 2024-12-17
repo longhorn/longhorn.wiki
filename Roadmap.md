@@ -11,8 +11,8 @@
    - Performance 
      - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835) ✅
    - Rebuilding
-     - [Online Replica Rebuilding using Snapshot Checksum](https://github.com/longhorn/longhorn/issues/9488)
-     - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
+     - [Online Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488)
+     - [Online Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573)
    - Data Recovery
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
