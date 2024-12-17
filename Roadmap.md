@@ -39,7 +39,6 @@
    - [Fast Volum Cloning](https://github.com/longhorn/longhorn/issues/7794)
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Preview)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 
 ## Longhorn v1.10 (September 2025)
