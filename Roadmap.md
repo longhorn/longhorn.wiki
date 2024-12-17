@@ -10,8 +10,6 @@
 1. V2 Data Engine (Experimental)
    - Performance 
      - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835) ✅
-   - Upgrade
-     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - Rebuilding
      - [Online Replica Rebuilding using Snapshot Checksum](https://github.com/longhorn/longhorn/issues/9488)
      - [Snapshot Checksum](https://github.com/longhorn/longhorn/issues/8666)
@@ -19,11 +17,11 @@
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
    - Live Migration
-     - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361)
+     - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361) ✅
    - Backing Image
      - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
    - Volume Operations
-     - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355)
+     - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355) ✅
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411)
 
 # Planned Releases
@@ -36,6 +34,8 @@
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
+   - Upgrade
+     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - V1 Data Engine feature parity
    - Storage network
   
