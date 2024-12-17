@@ -11,8 +11,8 @@
    - Performance 
      - [Configurable CPU Cores](https://github.com/longhorn/longhorn/issues/8835) ✅
    - Rebuilding
-     - [Online Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488)
-     - [Online Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573)
+     - [Delta Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573)
+     - [Delta Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488)
    - Data Recovery
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
@@ -29,8 +29,8 @@
 ## Longhorn v1.9 (May 2025)
 
 1. V2 Data Engine (GA) 
-   - [Delta Replica Rebuilding: SPDK](https://github.com/longhorn/longhorn/issues/5573)
-   - [Delta Replica Rebuilding: Control and Data Planes](https://github.com/longhorn/longhorn/issues/9488)
+   - Delta Replica Rebuilding using Delta Snapshot: SPDK
+   - Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
@@ -39,7 +39,6 @@
    - [Fast Volum Cloning](https://github.com/longhorn/longhorn/issues/7794)
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 
 ## Longhorn v1.10 (September 2025)
 
@@ -53,6 +52,7 @@
    - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
+1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 
 ## Longhorn v1.11 (January 2026)
 
