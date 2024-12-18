@@ -4,39 +4,41 @@ This page is used for tracking outstanding regression issues found in the offici
 
 # [v1.7.2](https://github.com/longhorn/longhorn/releases/tag/v1.7.2)
 
-[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fregression+label%3Abackport%2F1.7.3+)
+[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.3+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=sort%3Aupdated-desc+is%3Aissue+label%3Akind%2Fbug+-label%3Akind%2Fregression+milestone%3Av1.7.3+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.3+)
 
 # [v1.7.1](https://github.com/longhorn/longhorn/releases/tag/v1.7.1)
 
-[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fregression+label%3Abackport%2F1.7.2+)
+[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.2+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=sort%3Aupdated-desc+is%3Aissue+label%3Akind%2Fbug+-label%3Akind%2Fregression+milestone%3Av1.7.2+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.2+)
 
 # [v1.7.0](https://github.com/longhorn/longhorn/releases/tag/v1.7.0)
 
-[Regression Issues](https://github.com/longhorn/longhorn/issues?q=sort%3Aupdated-desc+is%3Aissue+label%3Akind%2Fbug+-label%3Akind%2Fregression+milestone%3Av1.7.1+)
+[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.1+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.7.1+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.1+)
 
 # [v1.6.2](https://github.com/longhorn/longhorn/releases/tag/v1.6.2)
 
-[Regression Issues](https://github.com/longhorn/longhorn/issues?q=sort%3Aupdated-desc+is%3Aissue+label%3Akind%2Fbug+-label%3Akind%2Fregression+milestone%3Av1.6.3+)
+[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.3+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.3+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.3+)
 
 # [v1.6.1](https://github.com/longhorn/longhorn/releases/tag/v1.6.1)
 
-[Regression Issues](https://github.com/longhorn/longhorn/issues?q=sort%3Aupdated-desc+is%3Aissue+label%3Akind%2Fbug+-label%3Akind%2Fregression+milestone%3Av1.6.2+)
+[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.2+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.2+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.2+)
 
 # [v1.6.0](https://github.com/longhorn/longhorn/releases/tag/v1.6.0)
 
-[Regression Issues](https://github.com/longhorn/longhorn/issues?q=sort%3Aupdated-desc+is%3Aissue+label%3Akind%2Fbug+-label%3Akind%2Fregression+milestone%3Av1.6.1+)
+[Regression Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.1+)
 
-[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+label%3Akind%2Fbug+milestone%3Av1.6.1+)
+[Known Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.1+)
+
+
 # [v1.5.5](https://github.com/longhorn/longhorn/releases/tag/v1.5.5)
 
 [Outstanding Issues](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Arelease%2Fpost-outstanding-issue+label%3Abackport%2F1.5.6+)
