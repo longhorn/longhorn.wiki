@@ -36,7 +36,7 @@
    - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
    - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
-   - [Fast Volum Cloning](https://github.com/longhorn/longhorn/issues/7794)
+   - [Zero-Copy Volum Cloning](https://github.com/longhorn/longhorn/issues/7794)
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 
