@@ -28,15 +28,18 @@
 
 ## Longhorn v1.9 (May 2025)
 
-1. V2 Data Engine (GA) 
-   - Delta Replica Rebuilding using Delta Snapshot: SPDK
-   - Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes
+1. V2 Data Engine (GA)
+   - Performance
+     - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
+   - Rebuilding
+     - Delta Replica Rebuilding using Delta Snapshot: SPDK
+     - Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes
+   - Upgrade
+     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
+   - [Zero-Copy Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
-   - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
-   - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
-   - [Zero-Copy Volum Cloning](https://github.com/longhorn/longhorn/issues/7794)
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 
