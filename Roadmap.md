@@ -19,7 +19,7 @@
    - Live Migration
      - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361) ✅
    - Backing Image
-     - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341)
+     - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341) ✅
    - Volume Operations
      - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355) 
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) ✅
