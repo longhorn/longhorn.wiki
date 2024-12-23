@@ -40,7 +40,9 @@
    - [Zero-Copy Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
-   - Backing image encryption
+   - Backing image
+     - Encryption
+     - Backup and restore
   
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 
