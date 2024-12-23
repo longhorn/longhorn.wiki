@@ -32,8 +32,8 @@
    - Performance
      - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
    - Rebuilding
-     - Delta Replica Rebuilding using Delta Snapshot: SPDK
-     - Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes
+     - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039)
+     - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
