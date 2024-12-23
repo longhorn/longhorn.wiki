@@ -28,7 +28,7 @@
 
 ## Longhorn v1.9 (May 2025)
 
-1. V2 Data Engine (GA)
+1. V2 Data Engine (Experimental)
    - Performance
      - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
    - Rebuilding
