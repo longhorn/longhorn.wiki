@@ -8,6 +8,7 @@ For each feature release branch, there will be a dedicated branch for the follow
 * https://github.com/longhorn/longhorn-spdk-engine
 * https://github.com/longhorn/longhorn-share-manager
 * https://github.com/longhorn/backing-image-manager
+* https://github.com/longhorn/cli
 
 # User Facing Repos
 
