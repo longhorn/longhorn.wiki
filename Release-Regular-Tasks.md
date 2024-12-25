@@ -15,4 +15,4 @@ https://github.com/longhorn/longhorn/blob/master/.github/ISSUE_TEMPLATE/release.
 
 ## References
 
-https://github.com/longhorn/longhorn/wiki/Version-Update-Policy#os-distro-version-update
+- [OS Distro Update Policy](https://github.com/longhorn/longhorn/wiki/Version-Update-Policy#os-distro-version-update)
