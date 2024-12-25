@@ -1,8 +1,7 @@
 # Welcome to the Longhorn Wiki!
 
 * The latest release is Longhorn [![Releases](https://img.shields.io/github/release/longhorn/longhorn/all.svg)](https://github.com/longhorn/longhorn/releases).
-* See the previous and upcoming releases [here](https://github.com/longhorn/longhorn/wiki/Releases).
-* The wiki is used for development documentation.
+* The WIKI is used for internal operations such as development, QA, project/release management, etc.
 * Check https://longhorn.io/docs/ instead for the Longhorn user documentation.
 
 # What's Longhorn?
