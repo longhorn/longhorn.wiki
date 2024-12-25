@@ -11,9 +11,9 @@ Longhorn has a consistent release plan with the following cadence:
 
 ## Starting from 1.8
 
-* 4-month cadence
-* March (3), July (7), November (11)
-* Patch releases will follow a 1.5-month cadence on a best-effort basis.
+* 4-month minor release cadence. March (3), July (7), November (11)
+* 1.5-month patch release cadence with best efforts
+* On-demand monthly security patch release
 
 # Release Types
 
