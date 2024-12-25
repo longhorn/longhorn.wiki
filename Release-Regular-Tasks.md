@@ -1,15 +1,20 @@
-## When doing a feature/minor release 
+## General Tasks
+
+https://github.com/longhorn/longhorn/blob/master/.github/ISSUE_TEMPLATE/release.md
+
+## QA Tasks
+
+### For feature/min releases
+
+- Use the latest versions of the OS and K8s/RKE2/K3s distributions for testing, including updating documentation and testing pipelines.  
+- Set up a new testing pipeline for the upcoming release.
+
+## For patch releases
 
 ### QA
-- Update the documentation of supported release branches with the latest version of OS distributions.
-- Update the test pipelines of supported release branches with the latest version of OS distributions.
-- Setup a new test pipeline for the upcoming release
 
-## When doing a patch release
-
-### QA
-- Update the documentation of supported release branches with the latest version of SLES and SLE Micro distributions.
-- Update the test pipelines of supported release branches with the latest version of SLES and SLE Micro distributions.
+- Use the latest versions of the OS of SLES & SLE Micro and K8s/RKE2/K3s distributions for testing, including updating documentation and testing pipelines.  
 
 ## References
+
 https://github.com/longhorn/longhorn/wiki/Version-Update-Policy#os-distro-version-update
