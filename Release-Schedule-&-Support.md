@@ -2,31 +2,50 @@
 
 Longhorn has a consistent release plan with the following cadence:
 
-## After 1.7
-
-* Three feature releases per year in January-February (for KubeCon Europe), July-August (for KubeCon NA), and December-January.
-* A release that becomes stable will begin its one-year support cycle and extended six-month secure patch support until it reaches EOL.
-* After the first release of a release branch, it requires at most one to two months to make a release stable. 
-* After the first stable release, it requires three months of patch release cadence for the release branch until it reaches end-of-life (EOL).
-* After EOL, an extended three months of security patch release cadence is required for the EOL-supported release for an extra six months. 
-
-## Before 1.7
+## Before 1.8
 
 * Two feature (major or minor release) releases per year in June and December.
 * A release that becomes stable will begin its one-year support cycle until it reaches EOL.
 * After the first release of a release branch, it requires at most one to two months to make a release stable. 
-* After the first stable release, it requires three months of patch release cadence for the release branch until it reaches end-of-life (EOL).
+* After the first stable release, it requires three months of patch release cadence for the release branch until it reaches EOL.
+
+## Starting from 1.8
+
+* 4-month cadence
+* March (3), July (7), November (11)
+* Patch releases will follow a 1.5-month cadence on a best-effort basis.
 
 # Release Types
+
+## Before 1.8
 
 What is latest or stable release?
 
 * Latest release means the version is the latest release of the newest release branch.
 * Stable release means the version is stable and has been widely adopted by users.
 
+## Starting from 1.8
+
+### Community Release
+
+**x.y.z** release is considered a community release. **x.y** community support ends when version **x.(y+1).1** is released.
+
+### Prime Release
+
+**x.y.[1-z]** release is classified as a prime release and follows the support lifecycle of 6 months of active support followed by 12 months of maintenance support (ex: critical or CVE issues).
+
+
 # Release Support
 
-* For each official release, including stable or non-stable releases, it's supported until it reaches EOL. The EOL period starts from the first stable version.
-* We encourage users to install or upgrade to a stable version of any release branch. Using non-stable versions in production is not encouraged, because they are good for evaluation and testing purposes. 
+> [!important]
+> Users are encouraged to install or upgrade to a stable version within any release branch. Non-stable versions are not recommended for production use as they are intended for evaluation and testing purposes.
+
+## Before 1.8
+
+Each minor release will receive 12 months of active support, starting from the first stable patch release (x.y.1).
+
+## Starting from 1.8
+
+Each minor release will receive 6 months of active support followed by 12 months of maintenance support, starting from the first patch release (x.y.0).
 
  
