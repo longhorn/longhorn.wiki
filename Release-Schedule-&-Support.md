@@ -28,21 +28,21 @@ What is latest or stable release?
 
 ### Community Release
 
-**x.y.z** release is considered a community release. **x.y** community support ends when version **x.(y+1).1** is released.
+- **x.y.z** release is considered a community release. **x.y** community support ends when version **x.(y+1).1** is released.
 
 ### Prime Release
 
-**x.y.[1-z]** release is classified as a prime release and follows the support lifecycle of 6 months of active support followed by 12 months of maintenance support (ex: critical or CVE issues).
+- **x.y.[1-z]** release is classified as a prime release and follows the support lifecycle of 6 months of active support followed by 12 months of maintenance support (ex: critical or CVE issues).
 
 
 # Release Support
 
 ## Before 1.8
 
-Each minor release will receive 12 months of active support, starting from the first stable patch release (x.y.1).
+- Each minor release will receive 12 months of active support, starting from the first stable patch release (x.y.1).
 
 ## Starting from 1.8
 
-Each minor release will receive 6 months of active support followed by 12 months of maintenance support, starting from the first patch release (x.y.0).
+- Each minor release will receive 6 months of active support followed by 12 months of maintenance support, starting from the first patch release (x.y.0).
 
  
