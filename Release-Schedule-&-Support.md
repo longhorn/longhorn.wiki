@@ -37,9 +37,6 @@ What is latest or stable release?
 
 # Release Support
 
-> [!important]
-> Users are encouraged to install or upgrade to a stable version within any release branch. Non-stable versions are not recommended for production use as they are intended for evaluation and testing purposes.
-
 ## Before 1.8
 
 Each minor release will receive 12 months of active support, starting from the first stable patch release (x.y.1).
