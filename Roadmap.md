@@ -13,6 +13,8 @@
    - Rebuilding
      - [Delta Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573)
      - [Delta Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488)
+   - Scheduling
+     - [Data Locality](https://github.com/longhorn/longhorn/issues/9371) ✅
    - Data Recovery
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
@@ -22,6 +24,7 @@
      - [Backing image volume](https://github.com/longhorn/longhorn/issues/6341) ✅
    - Volume Operations
      - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355) 
+
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) ✅
 
 # Planned Releases
