@@ -2,10 +2,10 @@ Issues targeted for this release - [List of Github issues](https://github.com/lo
 
 Contributor is testing: Chris, Yang, Roger, Khushboo
 
-# Testing Version: v1.8.0 - rc1
+# Testing Version: v1.8.0 - rc1, rc2
 
 **Test plan is being done and tracked on QASE, below is the Link to access the live report**
 
 ### Test with v1.8.0-rc1 : https://app.qase.io/public/report/70e60d7d836de50ed188213b963b833ca85a6a76
 
-### Test with v1.8.0-rc2 : https://app.qase.io/public/report/
+### Test with v1.8.0-rc2 : https://app.qase.io/public/report/5c7c2b194b9e7a4c6fe2583a0d3cc7da34d79e4f
