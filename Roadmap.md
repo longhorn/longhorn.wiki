@@ -16,7 +16,7 @@
      - [Data Locality](https://github.com/longhorn/longhorn/issues/9371) ✅
    - Data Recovery
      - Replica Rebuilding
-       - [Delta Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573)
+       - [Delta Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573) ✅
        - [Delta Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488)
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
