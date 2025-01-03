@@ -20,6 +20,12 @@ This page is used for tracking outstanding regression issues found in the offici
 
 [Bug Fixes](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.7.1+)
 
+# [v1.6.4](https://github.com/longhorn/longhorn/releases/tag/v1.6.4)
+
+[Regression Fixes](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.5+)
+
+[Bug Fixes](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+-label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.5+)
+
 # [v1.6.3](https://github.com/longhorn/longhorn/releases/tag/v1.6.3)
 
 [Regression Fixes](https://github.com/longhorn/longhorn/issues?q=is%3Aissue+sort%3Aupdated-desc+label%3Akind%2Fbug+label%3Akind%2Fregression+-label%3Areleased-not-impacted+label%3Abackport%2F1.6.4+)
