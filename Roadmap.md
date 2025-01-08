@@ -69,8 +69,6 @@
 ## Longhorn v1.11 (January 2026)
 
 1. V2 Data Engine Sharding (GA)
-1. Third-party Backup via Webhook HTTP/2
-1. [LVM-based Local Volume](https://github.com/longhorn/longhorn/issues/4935)
 1. [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 
 ## Longhorn v1.12 (May 2026)
