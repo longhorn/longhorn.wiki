@@ -42,15 +42,24 @@
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
-   - [Volume Cloning](https://github.com/longhorn/longhorn/issues/9106)
-   - [Zero-Copy Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
+   - [Offline Rebuilding](https://github.com/longhorn/longhorn/issues/8443)
+   - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
    - Backing image
+     - [Export](https://github.com/longhorn/longhorn/issues/9994) 
+     - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - Encryption
-     - Backup and restore
-  
+     - Backup and Restore
+
 1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
+1. [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
+1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
+1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+1. [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
+1. Access Mode Supportability
+   - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
+   - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
 
 ## Longhorn v1.10 (September 2025)
 
