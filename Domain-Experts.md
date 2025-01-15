@@ -6,7 +6,7 @@
 * Kubernetes Cluster/Node operations (drain, node down, kubelet, etc) - _**Phan, Jack, James Lu**_
 * Volume Core Functions
   * v1 data engine - All (primary: _**Shuo, Phan, Chinya, Jack**_)
-  * v2 data engine - _**Derek, Shuo, Damiano, Chinya, Jack**_,
+  * v2 data engine - _**Derek, Shuo, Damiano, Chinya, Jack, Phan**_
 * Share Manager - _**James M.**_, Derek
 * CSI - All (primary: _**Phan, Derek, Shuo, Chinya**_)
 * Volume & Backing image Backup & Restore - _**Jack, Derek, Shuo, Phan**_
