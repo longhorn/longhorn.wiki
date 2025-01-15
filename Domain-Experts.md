@@ -25,6 +25,7 @@
 * Performance & Benchmark: _**Derek, Phan**_
 * Metrics & Monitoring: _**Phan, Chinya**_
 * Stability: _**Shuo, Derek, Phan, Chinya**_
+* CLI: _**Chinya, James Lu, Raphanus**`
 
 # Repos
 
