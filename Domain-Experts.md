@@ -3,18 +3,18 @@
 ## Primary Domains
 
 * Install & Upgrade & Component Deployment - All
-* Kubernetes Cluster/Node operations (drain, node down, kubelet, etc) - _**Phan, Eric, Jack, James Lu**_
+* Kubernetes Cluster/Node operations (drain, node down, kubelet, etc) - _**Phan, Jack, James Lu**_
 * Volume Core Functions
-  * v1 data engine - All (primary: _**Phan, Eric, Chinya, Jack**_)
+  * v1 data engine - All (primary: _**Phan, Chinya, Jack**_)
   * v2 data engine - _**Derek, Shuo, Damiano**_, James M.
 * Share Manager - _**James M.**_, Derek
-* CSI - All (primary: _**Phan, Eric, Derek, Shuo, Chinya**_)
+* CSI - All (primary: _**Phan, Derek, Shuo, Chinya**_)
 * Volume & Backing image Backup & Restore - _**Jack, Derek, Shuo, Phan**_
 * System Backup & Restore - _**Chinya**_
 * Backing image - _**Jack**_, Shuo
 * Monitoring: _**Chinya, Phan**_
 * Platform Support: _**Chinya**_
-* Support: All (primary: _**Phan, Eric, James M. Derek, Shuo, James Lu, Jack Lin**_)
+* Support: All (primary: _**Phan, James M. Derek, Shuo, James Lu, Jack Lin**_)
 * Security - _**Chinya**_
 * Community Contribution - _**James Lu**_
 * Performance - _**Derek, Shuo, Phan, Damiano**_
@@ -24,7 +24,7 @@
 * Test Coverage: All (primary: _**QAs**_)
 * Performance & Benchmark: _**Derek, Phan**_
 * Metrics & Monitoring: _**Phan, Chinya**_
-* Stability: _**Eric, Shuo, Derek, Phan, Chinya**_
+* Stability: _**Shuo, Derek, Phan, Chinya**_
 
 # Repos
 
