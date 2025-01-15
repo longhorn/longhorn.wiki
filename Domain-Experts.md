@@ -5,7 +5,7 @@
 * Install & Upgrade & Component Deployment - All
 * Kubernetes Cluster/Node operations (drain, node down, kubelet, etc) - _**Phan, Jack, James Lu**_
 * Volume Core Functions
-  * v1 data engine - All (primary: _**Phan, Chinya, Jack**_)
+  * v1 data engine - All (primary: _**Shuo, Phan, Chinya, Jack**_)
   * v2 data engine - _**Derek, Shuo, Damiano**_, James M.
 * Share Manager - _**James M.**_, Derek
 * CSI - All (primary: _**Phan, Derek, Shuo, Chinya**_)
@@ -20,7 +20,7 @@
 * Performance - _**Derek, Shuo, Phan, Damiano**_
 * Rancher integration - _**James Lu & Phan**_
 * Infra: _**Yang Chiu**_
-* Test Automation: _**Yang Chiu, Roger, Chris**_
+* Test Automation: _**Yang Chiu, Roger, Chris, Chinya**_
 * Test Coverage: All (primary: _**QAs**_)
 * Performance & Benchmark: _**Derek, Phan**_
 * Metrics & Monitoring: _**Phan, Chinya**_
