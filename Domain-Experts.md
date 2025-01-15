@@ -2,30 +2,31 @@
 
 ## Primary Domains
 
-* Install & Upgrade & Component Deployment - All
-* Kubernetes Cluster/Node operations (drain, node down, kubelet, etc) - _**Phan, Jack, James Lu**_
-* Volume Core Functions
-  * v1 data engine - All (primary: _**Shuo, Phan, Chinya, Jack**_)
-  * v2 data engine - _**Derek, Shuo, Damiano, Chinya, Jack, Phan**_
-* Share Manager - _**James M.**_, Derek
-* CSI - All (primary: _**Phan, Derek, Shuo, Chinya**_)
-* Volume & Backing image Backup & Restore - _**Jack, Derek, Shuo, Phan**_
-* System Backup & Restore - _**Chinya**_
-* Backing image - _**Jack**_, Shuo
-* Monitoring: _**Chinya, Phan**_
-* Platform Support: _**Chinya**_
-* Support: All (primary: _**Phan, James M. Derek, Shuo, James Lu, Jack Lin**_)
-* Security - _**Chinya**_
-* Community Contribution - _**James Lu**_
-* Performance - _**Derek, Shuo, Phan, Damiano**_
-* Rancher integration - _**James Lu & Phan**_
-* Infra: _**Yang Chiu**_
-* Test Automation: _**Yang Chiu, Roger, Chris, Chinya**_
-* Test Coverage: All (primary: _**QAs**_)
-* Performance & Benchmark: _**Derek, Phan**_
-* Metrics & Monitoring: _**Phan, Chinya**_
-* Stability: _**Shuo, Derek, Phan, Chinya**_
-* CLI: _**Chinya, James Lu, Raphanus**`_
+| Domain                                   | Experts                                         |
+|------------------------------------------|-------------------------------------------------|
+| Install & Upgrade & Component Deployment | All                                             |
+| Kubernetes Cluster/Node operations       | **Phan, Jack, James Lu**                        |
+| Volume Core Functions - v1 data engine   | All (primary: **Shuo, Phan, Chinya, Jack**)     |
+| Volume Core Functions - v2 data engine   | **Derek, Shuo, Damiano, Chinya, Jack, Phan**    |
+| Share Manager                            | **James M.**, Derek                             |
+| CSI                                      | All (primary: **Phan, Derek, Shuo, Chinya**)    |
+| Volume & Backing image Backup & Restore  | **Jack, Derek, Shuo, Phan**                     |
+| System Backup & Restore                  | **Chinya**                                      |
+| Backing image                            | **Jack**, Shuo                                  |
+| Monitoring                               | **Chinya, Phan**                                |
+| Platform Support                         | **Chinya**                                      |
+| Support                                  | All (primary: **Phan, James M. Derek, Shuo, James Lu, Jack Lin**) |
+| Security                                 | **Chinya**                                      |
+| Community Contribution                   | **James Lu**                                    |
+| Performance                              | **Derek, Shuo, Phan, Damiano**                  |
+| Rancher integration                      | **James Lu & Phan**                             |
+| Infra                                    | **Yang Chiu**                                   |
+| Test Automation                          | **Yang Chiu, Roger, Chris, Chinya**             |
+| Test Coverage                            | All (primary: **QAs**)                          |
+| Performance & Benchmark                  | **Derek, Phan**                                 |
+| Metrics & Monitoring                     | **Phan, Chinya**                                |
+| Stability                                | **Shuo, Derek, Phan, Chinya**                   |
+| CLI                                      | **Chinya, James Lu, Raphanus**                  |
 
 # Repos
 
