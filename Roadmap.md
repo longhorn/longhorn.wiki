@@ -55,7 +55,6 @@
    [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
-   - [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
    - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
 1. Access Mode Supportability
@@ -75,6 +74,7 @@
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
+1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
 
 ## Longhorn v1.11 (January 2026)
 
