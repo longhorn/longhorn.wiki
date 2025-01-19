@@ -64,6 +64,7 @@
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (TBD)
+   - Single Logical Volume Store Across Multiple Disks
    - Strict-Local Volume 
    - Offline Replica Rebuilding
    - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
