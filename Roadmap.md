@@ -17,14 +17,14 @@
    - Data Recovery
      - Replica Rebuilding
        - [Delta Replica Rebuilding using Snapshot Checksum: SPDK](https://github.com/longhorn/longhorn/issues/5573) ✅
-       - [Delta Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488)
+       - [Delta Replica Rebuilding using Snapshot Checksum: Data and Control Planes](https://github.com/longhorn/longhorn/issues/9488) ✅
      - [Auto Salvage](https://github.com/longhorn/longhorn/issues/8430) ✅
      - [Disaster Recovery Volume](https://github.com/longhorn/longhorn/issues/6613) ✅
    - Backing Image
      - [Backing Image Volume: Download and Upload](https://github.com/longhorn/longhorn/issues/6341) ✅
    - Volume Operations
      - [Volume Live Migration](https://github.com/longhorn/longhorn/issues/6361) ✅
-     - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355) 
+     - [Volume Encryption](https://github.com/longhorn/longhorn/issues/7355) ✅
 
 1. [Multiple Backup Stores](https://github.com/longhorn/longhorn/issues/5411) ✅
 1. [Support Longhorn Installation by Helm Controller](https://github.com/longhorn/longhorn/issues/9506) ✅
