@@ -63,23 +63,28 @@
 
 ## Longhorn v1.10 (September 2025)
 
-1. [V2 Data Engine Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
-1. Offline Replica Rebuilding
+1. V2 Data Engine (TBD)
+   - Strict-Local Volume 
+   - Offline Replica Rebuilding
+   - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
+   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
+1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [V1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
    - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
    - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
-1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
 
 ## Longhorn v1.11 (January 2026)
 
-1. V2 Data Engine Sharding (GA)
-1. [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
+1. V2 Data Engine (TBD)
+   - IO Throttling
+   - Sharding
+   - [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
+1. Storage Network in Data Plane
 
 ## Longhorn v1.12 (May 2026)
 
