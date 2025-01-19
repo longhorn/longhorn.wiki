@@ -72,7 +72,6 @@
    - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
    - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [Replica Scheduling with Multiple Factors](https://github.com/longhorn/longhorn/issues/5149)
 1. [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
 
@@ -80,6 +79,7 @@
 
 1. V2 Data Engine Sharding (GA)
 1. [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
+1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 
 ## Longhorn v1.12 (May 2026)
 
