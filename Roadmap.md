@@ -85,7 +85,6 @@
    - Sharding
    - [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
-1. Storage Network in Data Plane
 1. Background IO Throttling
 
 ## Longhorn v1.12 (May 2026)
