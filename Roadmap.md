@@ -81,7 +81,7 @@
 ## Longhorn v1.11 (January 2026)
 
 1. V2 Data Engine (TBD)
-   - IO Throttling
+   - QoS
    - Sharding
    - [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
