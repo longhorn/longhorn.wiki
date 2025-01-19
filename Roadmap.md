@@ -51,12 +51,13 @@
      - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - Encryption
      - Backup and Restore
-
-1. [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-1. [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
-1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
-1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
-1. [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
+1. RWX Volume
+   [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
+1. Backup and Restore
+   - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
+   - [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
+   - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+   - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
 1. Access Mode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
    - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
