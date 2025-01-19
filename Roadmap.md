@@ -52,7 +52,7 @@
      - Encryption
      - Backup and Restore
 1. RWX Volume
-   [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
+   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
    - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
