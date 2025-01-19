@@ -95,7 +95,7 @@ TBU
 
 ## Longhorn v1.7 (August 2024)
 
-1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Preview)
+1. [Longhorn Engine v2](https://github.com/longhorn/longhorn/issues/6229) (Experimental)
     - [Online Replica Rebuilding](https://github.com/longhorn/longhorn/issues/7199)✅
     - [Volume Live Upgrade - Data Plane](https://github.com/longhorn/longhorn/issues/6001)✅
     - [Volume Trim](https://github.com/longhorn/longhorn/issues/7534)✅
@@ -112,7 +112,7 @@ TBU
 
 ## Longhorn v1.6 (February 2024)
 
-1. Longhorn Data Engine v2 - Preview
+1. Longhorn Data Engine v2 - Experimental
    - [Snapshot & Revert](https://github.com/longhorn/longhorn/issues/6137)
    - [Backup & Restore](https://github.com/longhorn/longhorn/issues/6138)
    - [Non-disruptive volume during IM pod restart](https://github.com/longhorn/longhorn/issues/7357)
@@ -127,7 +127,7 @@ TBU
 
 ## Longhorn v1.5 (July 2023)
 
-1. [Longhorn Engine v2 base on SPDK - Preview](https://github.com/longhorn/longhorn/issues/5751)
+1. [Longhorn Engine v2 base on SPDK - Experimental](https://github.com/longhorn/longhorn/issues/5751)
 1. [Cluster Autoscaler - GA](https://github.com/longhorn/longhorn/issues/5238)
 1. [Instance Manager Engine/Replica Consolidation](https://github.com/longhorn/longhorn/issues/5208)
 1. [Auto Trim via Recurring Job](https://github.com/longhorn/longhorn/issues/5186)
