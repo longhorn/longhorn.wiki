@@ -42,7 +42,6 @@
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
-   - [Offline Rebuilding](https://github.com/longhorn/longhorn/issues/8443)
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
@@ -66,7 +65,6 @@
 1. V2 Data Engine (TBD)
    - Single Logical Volume Store Across Multiple Disks
    - Strict-Local Volume 
-   - Offline Replica Rebuilding
    - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
