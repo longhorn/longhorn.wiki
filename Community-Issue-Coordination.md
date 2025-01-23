@@ -14,12 +14,12 @@ We will have a dedicated member for each sprint to help with issues or feedback 
 
 * Chinya
 * Damiano
-* Derek
 * Jack
 * James Lu
 * James Munson
 * Phan
 * Shuo
+* Raphanus
 
 # Responsibility
 
