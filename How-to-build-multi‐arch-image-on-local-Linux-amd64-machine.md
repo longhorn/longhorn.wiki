@@ -1,5 +1,3 @@
-# How to build multi-arch image on local Linux amd64 machine
-
 This is an example for building longhorn-manager 
 
 ## Prerequisite:
