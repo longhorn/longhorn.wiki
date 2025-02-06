@@ -41,6 +41,7 @@
    - Strict-Local Volume 
    - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
+   - V1 global setting & volume compatibility and alignment
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
