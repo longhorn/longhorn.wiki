@@ -24,8 +24,8 @@
    - Backing image
      - [Export](https://github.com/longhorn/longhorn/issues/9994) 
      - [Clone](https://github.com/longhorn/longhorn/issues/9996)
-     - Encryption
-     - Backup and Restore
+     - [Encryption](https://github.com/longhorn/longhorn/issues/10356)
+     - [Backup and Restore](https://github.com/longhorn/longhorn/issues/9992)
 1. RWX Volume
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Backup and Restore
