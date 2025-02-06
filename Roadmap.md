@@ -30,7 +30,6 @@
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
-   - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
 
 # Planned Releases
@@ -53,6 +52,7 @@
 1. Access Mode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
    - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
+1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 
 ## Longhorn v1.11 (January 2026)
 
