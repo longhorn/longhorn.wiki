@@ -26,8 +26,6 @@
      - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - [Encryption](https://github.com/longhorn/longhorn/issues/10356)
      - [Backup and Restore](https://github.com/longhorn/longhorn/issues/9992)
-1. RWX Volume
-   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
@@ -63,6 +61,8 @@
    - [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. Background IO Throttling
+1. RWX Volume
+   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 
 ## Longhorn v1.12 (May 2026)
 
