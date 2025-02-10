@@ -37,7 +37,7 @@
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (TBD)
-   - Single Logical Volume Store Across Multiple Disks
+   - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - Strict-Local Volume 
    - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
