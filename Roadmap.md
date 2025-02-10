@@ -26,6 +26,7 @@
      - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - [Encryption](https://github.com/longhorn/longhorn/issues/10356)
      - [Backup and Restore](https://github.com/longhorn/longhorn/issues/9992)
+   - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534)
