@@ -35,7 +35,7 @@
 
 ## Longhorn v1.10 (September 2025)
 
-1. V2 Data Engine (TBD)
+1. V2 Data Engine (Preview)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - Strict-Local Volume 
    - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
@@ -56,7 +56,7 @@
 
 ## Longhorn v1.11 (January 2026)
 
-1. V2 Data Engine (TBD)
+1. V2 Data Engine (GA)
    - QoS
    - Sharding
    - [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
