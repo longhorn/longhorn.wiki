@@ -11,7 +11,7 @@ https://github.com/longhorn/longhorn/blob/master/.github/ISSUE_TEMPLATE/release.
 
 ## For patch releases
 
-- Use the latest versions of the OS (SLES & SLE Micro only) and K8s/RKE2/K3s (patch update only) distros for testing, including updating documentation and testing pipelines.
+- Use the latest versions of the OS (SLES & SLE Micro only) and K8s/RKE2/K3s latest distros for testing, including updating documentation and testing pipelines.
 
 ## References
 
