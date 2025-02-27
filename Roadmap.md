@@ -45,9 +45,6 @@
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [V1 Data Engine Performance Improvement](https://github.com/longhorn/longhorn/issues/6600)
-   - [New frontend (ublk)](https://github.com/longhorn/longhorn/issues/5159)
-   - [New engine/replica-replica protocol](https://github.com/longhorn/longhorn/issues/5002) 
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
 1. Access Mode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
