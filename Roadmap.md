@@ -28,7 +28,6 @@
      - [Backup and Restore](https://github.com/longhorn/longhorn/issues/9992)
    - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)
 1. Backup and Restore
-   - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534) ✅
 
 # Planned Releases
@@ -50,6 +49,8 @@
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
    - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+1. Backup and Restore
+   - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
 
 ## Longhorn v1.11 (January 2026)
 
