@@ -16,16 +16,13 @@
    - Rebuilding
      - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039)
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
-   - Upgrade
-     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
-   - [Storage network](https://github.com/longhorn/longhorn/issues/9672)
+   - [Storage network](https://github.com/longhorn/longhorn/issues/9672) ✅
    - Backing image
      - [Export](https://github.com/longhorn/longhorn/issues/9994) 
      - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - [Encryption](https://github.com/longhorn/longhorn/issues/10356)
-     - [Backup and Restore](https://github.com/longhorn/longhorn/issues/9992)
    - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)
 1. Backup and Restore
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534) ✅
@@ -40,6 +37,8 @@
    - [Sharding](https://github.com/longhorn/longhorn/issues/1061) (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
    - V1 global setting & volume compatibility and alignment
+   - Upgrade
+     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
