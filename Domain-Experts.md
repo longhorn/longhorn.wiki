@@ -5,28 +5,28 @@
 | Domain                                   | Experts                                         |
 |------------------------------------------|-------------------------------------------------|
 | Install & Upgrade & Component Deployment | All                                             |
-| Kubernetes Cluster/Node operations       | **Phan, Jack, James Lu**                        |
+| Kubernetes Cluster/Node operations       | **Phan, Jack, James**                           |
 | Volume Core Functions - v1 data engine   | All (primary: **Shuo, Phan, Chinya, Jack**)     |
 | Volume Core Functions - v2 data engine   | **Derek, Shuo, Damiano, Chinya, Jack, Phan**    |
-| Share Manager                            | **James M.**, Derek                             |
+| Share Manager                            | **Raphanus**, Derek                             |
 | CSI                                      | All (primary: **Phan, Derek, Shuo, Chinya**)    |
 | Volume & Backing image Backup & Restore  | **Jack, Derek, Shuo, Phan**                     |
 | System Backup & Restore                  | **Chinya**                                      |
 | Backing image                            | **Jack**, Shuo                                  |
 | Monitoring                               | **Chinya, Phan**                                |
 | Platform Support                         | **Chinya**                                      |
-| Support                                  | All (primary: **Phan, James M. Derek, Shuo, James Lu, Jack Lin**) |
+| Support                                  | All (primary: **Phan, Shuo, Jack, Raphanus, Derek, James**) |
 | Security                                 | **Chinya**                                      |
-| Community Contribution                   | **James Lu**                                    |
+| Community Contribution                   | **James, Chinya**                               |
 | Performance                              | **Derek, Shuo, Phan, Damiano**                  |
-| Rancher integration                      | **James Lu & Phan**                             |
+| Rancher integration                      | **James & Phan**                                |
 | Infra                                    | **Yang Chiu**                                   |
 | Test Automation                          | **Yang Chiu, Roger, Chris, Chinya**             |
 | Test Coverage                            | All (primary: **QAs**)                          |
-| Performance & Benchmark                  | **Derek, Phan**                                 |
+| Performance & Benchmark                  | **Derek, Phan, Shu**                            |
 | Metrics & Monitoring                     | **Phan, Chinya**                                |
 | Stability                                | **Shuo, Derek, Phan, Chinya**                   |
-| CLI                                      | **Chinya, James Lu, Raphanus**                  |
+| CLI                                      | **Chinya, Derek, James, Raphanus**              |
 
 # Repos
 
