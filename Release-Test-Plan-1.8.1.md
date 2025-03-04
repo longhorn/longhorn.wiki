@@ -10,4 +10,4 @@ Contributor is testing: Chris, Yang, Roger, Khushboo
 
 ### Test with v1.8.1-rc2 : https://app.qase.io/public/report/3c3a840f852a4fc60a2cea1ce142eb1e034640ab
 
-### Test with v1.8.1-rc3 : https://app.qase.io/public/report/
+### Test with v1.8.1-rc3 : https://app.qase.io/public/report/e87b5a8dd63628cf0e834b0ccf7e940469aebdb4
