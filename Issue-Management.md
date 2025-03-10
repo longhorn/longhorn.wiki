@@ -74,8 +74,7 @@ QA issues can be categorized into the following:
 
 - **Close**
   - After the test passes, the issue should be closed with a verification comment.
-
-
+ 
 ## State Update at The End of Each Sprint
 
 The following state updates will be executed by the [Longhorn GitHub Action](https://github.com/longhorn/longhorn/actions/workflows/update-issue-sprint.yml).
@@ -83,5 +82,19 @@ The following state updates will be executed by the [Longhorn GitHub Action](htt
 - For issues in the **New**, **Analysis and Design**, and **Implement** states, the `Sprint` field will be cleared. The issue owner must update the `Sprint` field at the start of the next sprint.
 - For issues in the **Review** state, the `Sprint` field will be automatically updated to the next sprint.
 - For issues in the **Testing** and **Closed** states, the `Sprint` field will remain unchanged.
+
+---
+
+## E2E Test Case Development
+
+- For a BUG ticket:
+  - If found by QA, QA should implement the corresponding test case.
+  - If reported by RD or an external user, QA should implement the test case but encourage RD to contribute a corresponding test case.
+
+- For an IMPROVEMENT/FEATURE ticket
+  - Encourage RD to develop the test case. If RD does not implement it, QA should complete the implementation.
+
+TEST tickets will remain on the [QA Sprint](https://github.com/orgs/longhorn/projects/4) board instead of moving between boards. Since engineering and QA sprints run concurrently, we can track progress, bandwidth, and effort in [Longhorn Sprint](https://github.com/orgs/longhorn/projects/8) and [QA Sprint](https://github.com/orgs/longhorn/projects/4) boards within a sprint. Keeping TEST tickets in the [QA Sprint](https://github.com/orgs/longhorn/projects/4) ensures clearer management.
+
 
 
