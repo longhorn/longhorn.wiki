@@ -87,15 +87,15 @@ The following state updates will be executed by the [Longhorn GitHub Action](htt
 
 ## E2E Test Case Development
 
+- For an IMPROVEMENT/FEATURE ticket
+    - RD should create a skeleton for the test case and is highly encouraged to implement it.
+    - If the implementation is incomplete, QA should complete the test case.
+
 - For a BUG ticket:
   - If found by QA, QA should implement the corresponding test case.
   - If reported by RD or an external user
     - RD should create a skeleton for the test case and is encouraged to implement it.
     - If the implementation is incompleted, QA should complete the test case.
-
-- For an IMPROVEMENT/FEATURE ticket
-    - RD should create a skeleton for the test case and is highly encouraged to implement it.
-    - If the implementation is incomplete, QA should complete the test case.
 
 TEST tickets will remain on the [QA Sprint](https://github.com/orgs/longhorn/projects/4) board instead of moving between boards. Since engineering and QA sprints run concurrently, we can track progress, bandwidth, and effort in [Longhorn Sprint](https://github.com/orgs/longhorn/projects/8) and [QA Sprint](https://github.com/orgs/longhorn/projects/4) boards within a sprint. Keeping TEST tickets in the [QA Sprint](https://github.com/orgs/longhorn/projects/4) ensures clearer management.
 
