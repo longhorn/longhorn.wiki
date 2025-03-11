@@ -91,7 +91,7 @@ The following state updates will be executed by the [Longhorn GitHub Action](htt
   - If found by QA, QA should implement the corresponding test case.
   - If reported by RD or an external user
     - RD should create a skeleton for the test case and is encouraged to implement it.
-    - If the implementation is completed, QA should complete the test case.
+    - If the implementation is incompleted, QA should complete the test case.
 
 - For an IMPROVEMENT/FEATURE ticket
     - RD should create a skeleton for the test case and is highly encouraged to implement it.
