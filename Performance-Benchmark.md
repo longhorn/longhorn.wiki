@@ -24,7 +24,13 @@
 | Bandwidth | bs=128K, iodepth=16, numjobs=4 |
 | Latency   | bs=4k, iodepth=1 |
 
+### Results
 
+<img width="936" alt="image" src="https://github.com/user-attachments/assets/546d5fdb-4f0a-4813-b5e4-fd603bfe96b9" />
+
+<img width="1120" alt="image" src="https://github.com/user-attachments/assets/993ff92d-976e-42cc-92ca-ad22553ec77e" />
+<img width="1116" alt="image" src="https://github.com/user-attachments/assets/f437443a-f206-4f3e-b505-5d4cbffae52a" />
+<img width="1120" alt="image" src="https://github.com/user-attachments/assets/8f2b0432-9313-4e58-a732-aeb229098716" />
 
 ## v1.7.0
 
@@ -45,12 +51,6 @@
 | Bandwidth | bs=128K, iodepth=16, numjobs=4 |
 | Latency   | bs=4k, iodepth=1 |
 
-
-<img width="936" alt="image" src="https://github.com/user-attachments/assets/546d5fdb-4f0a-4813-b5e4-fd603bfe96b9" />
-
-<img width="1120" alt="image" src="https://github.com/user-attachments/assets/993ff92d-976e-42cc-92ca-ad22553ec77e" />
-<img width="1116" alt="image" src="https://github.com/user-attachments/assets/f437443a-f206-4f3e-b505-5d4cbffae52a" />
-<img width="1120" alt="image" src="https://github.com/user-attachments/assets/8f2b0432-9313-4e58-a732-aeb229098716" />
 
 ### Result
 
