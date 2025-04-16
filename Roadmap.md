@@ -17,7 +17,6 @@
      - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039)
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
-   - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672) ✅
    - Backing image
      - [Export](https://github.com/longhorn/longhorn/issues/9994) 
@@ -32,38 +31,39 @@
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (Preview)
-   - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
-   - Strict-Local Volume 
+   - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
    - V1 global setting & volume compatibility and alignment
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
-   - Application consistent backup and restore
-   - Soft/Hard anti-affinity option for the volume group
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
-1. Access Mode Supportability
-   - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
-   - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
-1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
 
 ## Longhorn v1.11 (January 2026)
 
 1. V2 Data Engine (GA)
+   - Strict-Local Volume 
+   - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - QoS
    - Sharding
-   - [V2 Dynamic Scheduler](https://github.com/longhorn/longhorn/issues/7064)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. Background IO Throttling
-1. RWX Volume
-   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group
+1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+
 
 ## Longhorn v1.12 (May 2026)
 
-TBU
+1. RWX Volume
+   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
+1. Access Mode Supportability
+   - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
+   - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
+
 
 # Previous releases
 
