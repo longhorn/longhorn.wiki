@@ -12,7 +12,7 @@
 
 1. V2 Data Engine (Experimental)
    - Performance
-     - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)
+     - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)✅
    - Rebuilding
      - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039)
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
@@ -22,7 +22,7 @@
      - [Export](https://github.com/longhorn/longhorn/issues/9994) 
      - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - [Encryption](https://github.com/longhorn/longhorn/issues/10356)
-   - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)
+   - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)✅
 1. Backup and Restore
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534) ✅
 
