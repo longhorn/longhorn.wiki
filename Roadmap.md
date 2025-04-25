@@ -19,8 +19,6 @@
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672) ✅
    - Backing image
-     - [Export](https://github.com/longhorn/longhorn/issues/9994) 
-     - [Clone](https://github.com/longhorn/longhorn/issues/9996)
      - [Encryption](https://github.com/longhorn/longhorn/issues/10356)
    - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)✅
 1. Backup and Restore
