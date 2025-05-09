@@ -21,6 +21,7 @@
    - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)✅
 1. Backup and Restore
    - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534) ✅
+1. [Deprecate v1beta1 API](https://github.com/longhorn/longhorn/issues/10250) ✅
 
 # Planned Releases
 
