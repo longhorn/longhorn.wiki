@@ -14,9 +14,7 @@
    - Performance
      - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)✅
    - Rebuilding
-     - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039)
-     - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
-   - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
+     - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039) ✅
    - [Storage network](https://github.com/longhorn/longhorn/issues/9672) ✅
    - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)✅
 1. Backup and Restore
@@ -28,9 +26,12 @@
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (Preview)
+   - V1 global setting & volume compatibility and alignment
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-   - V1 global setting & volume compatibility and alignment
+   - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
+   - Rebuilding
+     - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
