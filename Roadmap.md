@@ -37,7 +37,7 @@
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)e
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
-1. [IPv6 Evaluation](https://github.com/longhorn/longhorn/issues/2259) 
+1. [IPv6 for v1 Data Engine](https://github.com/longhorn/longhorn/issues/2259) 
 
 ## Longhorn v1.11 (January 2026)
 
