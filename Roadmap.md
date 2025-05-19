@@ -26,7 +26,7 @@
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (Preview)
-   - V1 global setting & volume compatibility and alignment
+   - [Volume granular setting parity for V2 to match V1 data engine](https://github.com/longhorn/longhorn/issues/10926)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - Rebuilding
