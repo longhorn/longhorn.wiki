@@ -28,16 +28,16 @@
 1. V2 Data Engine (Preview)
    - V1 global setting & volume compatibility and alignment
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
-   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - Rebuilding
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
+   - Scheduling
+     - Target and Initiator are on cross nodes
    - Upgrade
-     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
-1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
+     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)e
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
+1. [IPv6 Evaluation](https://github.com/longhorn/longhorn/issues/2259) 
 
 ## Longhorn v1.11 (January 2026)
 
@@ -46,12 +46,14 @@
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - QoS
    - Sharding
+   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. Background IO Throttling
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
 
 ## Longhorn v1.12 (May 2026)
@@ -61,7 +63,7 @@
 1. Access Mode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
    - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
-
+1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
 
 # Previous releases
 
