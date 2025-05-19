@@ -64,9 +64,9 @@
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
    - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469)
+1. [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
 
 # Previous releases
-
 
 ## Longhorn v1.8 (January 2025)
 
