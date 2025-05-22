@@ -5,17 +5,17 @@
 | Domain                                   | Experts                                         |
 |------------------------------------------|-------------------------------------------------|
 | Install & Upgrade & Component Deployment | All                                             |
-| Kubernetes Cluster/Node operations       | **Phan, Jack, James**                           |
-| Volume Core Functions - v1 data engine   | All (primary: **Shuo, Phan, Chinya, Jack**)     |
-| Volume Core Functions - v2 data engine   | **Derek, Shuo, Damiano, Chinya, Jack, Phan**    |
+| Kubernetes Cluster/Node operations       | **Phan, Raphanus, James**                       |
+| Volume Core Functions - v1 data engine   | All (primary: **Shuo, Phan, Chinya, Raphanus**) |
+| Volume Core Functions - v2 data engine   | **Derek, Shuo, Damiano, Chinya, Phan**          |
 | Share Manager                            | **Raphanus**, Derek                             |
 | CSI                                      | All (primary: **Phan, Derek, Shuo, Chinya**)    |
-| Volume & Backing image Backup & Restore  | **Jack, Derek, Shuo, Phan**                     |
+| Volume & Backing image Backup & Restore  | **Raphanus, Derek, Shuo, Phan**                 |
 | System Backup & Restore                  | **Chinya**                                      |
-| Backing image                            | **Jack**, Shuo                                  |
+| Backing image                            | **Raphanus**, Shuo                              |
 | Monitoring                               | **Chinya, Phan**                                |
 | Platform Support                         | **Chinya**                                      |
-| Support                                  | All (primary: **Phan, Shuo, Jack, Raphanus, Derek, James**) |
+| Support                                  | All (primary: **Phan, Shuo, Raphanus, Raphanus, Derek, James**) |
 | Security                                 | **Chinya**                                      |
 | Community Contribution                   | **James, Chinya**                               |
 | Performance                              | **Derek, Shuo, Phan, Damiano**                  |
