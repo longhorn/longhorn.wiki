@@ -31,13 +31,13 @@
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
    - Rebuilding
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
+     - [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
    - Scheduling
      - Target and Initiator are on cross nodes
    - Upgrade
-     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)e
+     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
-1. [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
 1. [IPv6 for v1 Data Engine](https://github.com/longhorn/longhorn/issues/2259) 
 
 ## Longhorn v1.11 (January 2026)
