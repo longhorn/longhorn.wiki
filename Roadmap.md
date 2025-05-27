@@ -8,21 +8,6 @@
 
 # Upcoming Releases
 
-## Longhorn v1.9 (May 2025)
-
-1. V2 Data Engine (Experimental)
-   - Performance
-     - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)✅
-   - Rebuilding
-     - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039) ✅
-   - [Storage network](https://github.com/longhorn/longhorn/issues/9672) ✅
-   - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)✅
-1. Backup and Restore
-   - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534) ✅
-1. [Deprecate v1beta1 API](https://github.com/longhorn/longhorn/issues/10250) ✅
-
-# Planned Releases
-
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (Preview)
@@ -39,6 +24,8 @@
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
 1. [IPv6 for v1 Data Engine](https://github.com/longhorn/longhorn/issues/2259) 
+
+# Planned Releases
 
 ## Longhorn v1.11 (January 2026)
 
@@ -68,6 +55,19 @@
 1. [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
 
 # Previous releases
+
+## Longhorn v1.9 (May 2025)
+
+1. V2 Data Engine (Experimental)
+   - Performance
+     - [UBLK frontend support](https://github.com/longhorn/longhorn/issues/9456)✅
+   - Rebuilding
+     - [Delta Replica Rebuilding using Delta Snapshot: SPDK](https://github.com/longhorn/longhorn/issues/10039) ✅
+   - [Storage network](https://github.com/longhorn/longhorn/issues/9672) ✅
+   - [V2 volume offline replica rebuilding](https://github.com/longhorn/longhorn/issues/8443)✅
+1. Backup and Restore
+   - [Recurring System Backup](https://github.com/longhorn/longhorn/issues/6534) ✅
+1. [Deprecate v1beta1 API](https://github.com/longhorn/longhorn/issues/10250) ✅
 
 ## Longhorn v1.8 (January 2025)
 
