@@ -26,10 +26,7 @@ What is latest or stable release?
 
 ## Starting from 1.8
 
-### Community Release
-
 - **x.y.z** release is considered a community release. **x.y** community support ends when version **x.(y+1).1** is released.
-
 
 # Release Support
 
