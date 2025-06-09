@@ -14,6 +14,7 @@
    - [Volume granular setting parity for V2 to match V1 data engine](https://github.com/longhorn/longhorn/issues/10926)
    - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
    - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
+   - [Interrupt Mode](https://github.com/longhorn/longhorn/issues/9834)
    - Rebuilding
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
      - [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
