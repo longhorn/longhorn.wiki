@@ -19,7 +19,7 @@
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
      - [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
    - Scheduling
-     - Target and Initiator are on cross nodes
+     - [Target and Initiator are on cross nodes](https://github.com/longhorn/longhorn/issues/7124)
    - Upgrade
      - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
 1. Backup and Restore
