@@ -4,6 +4,41 @@
 
 # Result
 
+## v1.9.0
+
+### Environment
+|                |         |
+| -------------- | ------- |
+| Cloud provider | Equinix |
+| Machine | m3.large.x86 |
+| OS | Ubuntu 24.04 (6.8.0-56-generic) |
+| Number of Nodes | 3 |
+| Storage | 1 NVMe SSD (Micron_9300_MTFDHAL3T8TDP) |
+
+
+### FIO Parameters
+
+| Metric    | Parameters |
+| --------- | ---------- |
+| IOPS      | bs=4K, iodepth=128, numjobs=8, norandommap=1 |
+| Bandwidth | bs=128K, iodepth=16, numjobs=4 |
+| Latency   | bs=4k, iodepth=1 |
+
+### Results
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/2e088be1-3c03-4c5f-b774-db8be8099ed0" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/8b7442e7-598c-44fe-b466-14a38d80c722" />
+
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/94c279d9-b500-46e5-a376-adb6830f75b1" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/c9ec6a86-6105-41eb-9989-d8942f8e993a" />
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/6c42ed41-06a8-4345-8575-85847816bd85" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/e7224ad6-cbe8-460e-bcd0-7b520ec38e1f" />
+
+
+* In v1.9.0, the UBLK frontend uses a single I/O queue and disables zero-copy, with no option to adjust these settings. This limitation is the primary cause of the I/O performance bottleneck when using the UBLK frontend.
+
 ## v1.8.0
 
 ### Environment
