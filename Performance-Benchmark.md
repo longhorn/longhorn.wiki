@@ -37,7 +37,10 @@
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/e7224ad6-cbe8-460e-bcd0-7b520ec38e1f" />
 
 
-* In v1.9.0, the UBLK frontend uses a single I/O queue and disables zero-copy, with no option to adjust these settings. This limitation is the primary cause of the I/O performance bottleneck when using the UBLK frontend.
+> [!NOTE]
+> In v1.9.0, the UBLK frontend uses a single I/O queue and disables zero-copy, with no option to adjust these settings. This limitation is the primary cause of the I/O performance bottleneck when using the UBLK frontend.
+
+
 
 ## v1.8.0
 
