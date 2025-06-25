@@ -34,7 +34,7 @@
    - Strict-Local Volume 
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - QoS
-   - Sharding
+   - Sharding (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. Background IO Throttling
