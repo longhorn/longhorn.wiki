@@ -26,7 +26,7 @@
 | Performance & Benchmark                  | **Derek, Phan, Shu**                            |
 | Metrics & Monitoring                     | **Phan, Chinya**                                |
 | Stability                                | **Shuo, Derek, Phan, Chinya**                   |
-| CLI                                      | **Chinya, Derek, James, Raphanus**              |
+| CLI                                      | **Chinya, Derek, James, Raphanus, David Cheng**              |
 
 # Repos
 
