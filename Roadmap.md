@@ -33,7 +33,6 @@
 1. V2 Data Engine (GA)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-   - [IPv6](https://github.com/longhorn/longhorn/issues/10928)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
