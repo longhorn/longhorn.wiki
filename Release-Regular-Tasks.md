@@ -14,7 +14,7 @@ https://github.com/longhorn/longhorn/blob/master/.github/ISSUE_TEMPLATE/hotfix.m
 - Use the latest versions of the OS and K8s/RKE2/K3s distros for testing, including updating documentation and testing pipelines.  
 - Set up a new testing pipeline for the upcoming release.
 
-## Patch Release
+### Patch Release
 
 - Use the latest versions of the OS (SLES & SLE Micro only) and K8s/RKE2/K3s latest distros for testing, including updating documentation and testing pipelines.
 
