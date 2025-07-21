@@ -30,7 +30,7 @@
 
 ## Longhorn v1.11 (January 2026)
 
-1. V2 Data Engine (GA)
+1. V2 Data Engine (Preview)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
 
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
