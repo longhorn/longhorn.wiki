@@ -33,7 +33,7 @@
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
-
+1. Replica Rebuilding Improvement for IO-intensive volumes
 
 ## Longhorn v1.12 (May 2026)
 
