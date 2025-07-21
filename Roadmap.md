@@ -20,8 +20,6 @@
      - [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
    - Scheduling
      - [Target and Initiator are on cross nodes](https://github.com/longhorn/longhorn/issues/7124)
-   - Upgrade
-     - [Volume Live Upgrade - Control Plane](https://github.com/longhorn/longhorn/issues/9104)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
 1. [IPv6 for v1 Data Engine](https://github.com/longhorn/longhorn/issues/2259) 
@@ -32,7 +30,7 @@
 
 1. V2 Data Engine (Preview)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
-
+   - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
