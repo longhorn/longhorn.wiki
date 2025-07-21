@@ -32,7 +32,7 @@
 
 1. V2 Data Engine (GA)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
-   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
+
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 
@@ -43,6 +43,7 @@
    - [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
    - Strict-Local Volume 
    - Sharding (Experimental)
+   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. RWX Volume
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Access Mode Supportability
