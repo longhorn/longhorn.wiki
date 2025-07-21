@@ -51,6 +51,10 @@
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
+
+
+## Longhorn v1.13 (Sep 2026)
+1. V2 Data Engine
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469).
 
 # Previous releases
