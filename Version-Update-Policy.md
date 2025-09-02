@@ -30,8 +30,8 @@ Then, we will test the next Longhorn feature and patch releases on Kubernetes v1
 
 # OS Distro Version Update for Each Feature/Patch Release
 
-| Priority     | OS Distros                  | LTS Versions to Validate | Feature Release Test Scope                                                                 | Patch Release Test Scope   |
-|--------------|-----------------------------|---------------------------|--------------------------------------------------------------------------------------|--------------------|
-| **Must**     | SLES, SLE Micro, RHEL, Ubuntu | 2 LTS Minor Releases      | - **Latest LTS** (e.g. SLES 15 SP7, Ubuntu 24.04): **Full Regression**<br>- **Older LTS** (e.g. SLES 15 SP6, Ubuntu 22.04): **Core Testing** | Both **Latest LTS** and **Older LTS**: **Core Testing** |
-| **Recommended** (if resources available) | Talos                       | 1 LTS (Latest only)       | - **Latest LTS**: **Core Testing**                                                    | **Latest LTS**: **Core Testing** |
-| **Optional** (if resources available)    | Rocky, Oracle, …            | 1 LTS (Latest only)       | - **Latest LTS**: **Core Testing**                                                    | **Latest LTS**: **Core Testing** |
+| Priority     | OS Distros                  | LTS Versions to Validate | Feature/Patch Release Test Scope   |                                                              
+|--------------|-----------------------------|---------------------------|------------------------------------|
+| **Must**     | SLES, SLE Micro, RHEL, Ubuntu | 2 LTS Minor Releases      | - **Latest LTS** (e.g. SLES 15 SP7, Ubuntu 24.04): **Full Regression**<br>- **Older LTS** (e.g. SLES 15 SP6, Ubuntu 22.04): **Core Testing** | 
+| **Recommended** (if resources available) | Talos                       | 1 LTS (Latest only)       | - **Latest LTS**: **Full Testing**                                                    | 
+| **Optional** (if resources available)    | Rocky, Oracle, …            | 1 LTS (Latest only)       | - **Latest LTS**: **Full Testing**                                                    | 
