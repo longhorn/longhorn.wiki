@@ -29,13 +29,9 @@ Then, we will test the next Longhorn feature and patch releases on Kubernetes v1
 * Update the versions of maintained releases as needed, especially for CVE resolution.
 
 # OS Distro Version Update for each feature release
-* Distros to verify
-  * Ubuntu
-  * SLES
-  * SLE Micro
-  * RHEL
-  * Oracle Linux
-  * Rocky Linux
-  * Talos Linux
-* To ensure efficient testing, we will be focusing on verifying the recent major/minor LTS version (9) as our top priority. For instance, for Longhorn 1.6, we will prioritize testing RHEL 9.3 instead of 8.9 in v1.6. If there are requests to verify other versions in the future, we will address them as they come.
-- The distros listed in the doc just mean they have been verified but doesn't mean we only support them. For the current verification design, we will base on internal testing capacity, so only keep **SLES & SLE Micro up-to-date for actively supported release branches**. However, for other non-SUSE distros, we will bump each distro to the latest version like what we did for [1.5](https://longhorn.io/docs/1.5.0/best-practices/#operating-system) when doing a feature release (minor or major, dot 0 release). We will do the same for 1.6.
+
+| Priority     | OS Distros                  | LTS Versions to Validate | Feature Release Test Scope                                                                 | Patch Release Test Scope   |
+|--------------|-----------------------------|---------------------------|--------------------------------------------------------------------------------------|--------------------|
+| **Must**     | SLES, SLE Micro, RHEL, Ubuntu | 2 LTS Minor Releases      | - **Latest LTS** (e.g. SLES 15 SP7, Ubuntu 24.04): **Full Regression**<br>- **Older LTS** (e.g. SLES 15 SP6, Ubuntu 22.04): **Core Testing** | Both **Latest LTS** and **Older LTS**: **Core Testing** |
+| **Recommended** (if resources available) | Talos                       | 1 LTS (Latest only)       | - **Latest LTS**: **Core Testing**                                                    | **Latest LTS**: **Core Testing** |
+| **Optional** (if resources available)    | Rocky, Oracle, …            | 1 LTS (Latest only)       | - **Latest LTS**: **Core Testing**                                                    | **Latest LTS**: **Core Testing** |
