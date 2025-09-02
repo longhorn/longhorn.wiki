@@ -28,7 +28,7 @@ Then, we will test the next Longhorn feature and patch releases on Kubernetes v1
 * Continue updating the versions for new feature releases.
 * Update the versions of maintained releases as needed, especially for CVE resolution.
 
-# OS Distro Version Update for each feature release
+# OS Distro Version Update for each feature/patch release
 
 | Priority     | OS Distros                  | LTS Versions to Validate | Feature Release Test Scope                                                                 | Patch Release Test Scope   |
 |--------------|-----------------------------|---------------------------|--------------------------------------------------------------------------------------|--------------------|
