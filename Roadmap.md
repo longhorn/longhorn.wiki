@@ -32,6 +32,8 @@
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Resource Constraint Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. Replica Rebuilding Improvement for IO-intensive volumes
+1. [IPv6 for v1 Data Engine on Dual Stack Cluster](https://github.com/longhorn/longhorn/issues/11531) 
+
 
 ## Longhorn v1.12 (May 2026)
 
