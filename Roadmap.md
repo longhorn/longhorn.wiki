@@ -18,8 +18,6 @@
    - Rebuilding
      - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
      - [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
-   - Scheduling
-     - [Target and Initiator are on cross nodes](https://github.com/longhorn/longhorn/issues/7124)
 1. Backup and Restore
    - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
 1. [IPv6 for v1 Data Engine](https://github.com/longhorn/longhorn/issues/2259) 
