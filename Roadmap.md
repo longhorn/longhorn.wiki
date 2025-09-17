@@ -5,6 +5,8 @@
 >
 > Regarding the release cadence, please refer to [Release Schedule](https://github.com/longhorn/longhorn/wiki/Release-Schedule-&-Support). 
 > In general, there are three minor releases per year, occurring in January, May, and September.
+>
+> This page primarily outlines the highlighted features in the [upcoming release roadmap](#upcoming-releases). For previous releases, please refer to [[Release History]].
 
 # Upcoming Releases
 
