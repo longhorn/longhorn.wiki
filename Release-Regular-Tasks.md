@@ -18,6 +18,12 @@ https://github.com/longhorn/longhorn/blob/master/.github/ISSUE_TEMPLATE/hotfix.m
 
 - Use the latest versions of the OS (SLES & SLE Micro only) and K8s/RKE2/K3s latest distros for testing, including updating documentation and testing pipelines.
 
+## Post Release
+
+### Rancher Chart Release
+
+No need to release to Rancher EOL or maintenance branches. Longhorn supports only two active Rancher branches.
+
 ## References
 
 - [OS Distro Update Policy](https://github.com/longhorn/longhorn/wiki/Version-Update-Policy#os-distro-version-update)
