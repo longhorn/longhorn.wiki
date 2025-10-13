@@ -1,5 +1,19 @@
 # Previous releases
 
+## Longhorn v1.10 (September 2025)
+
+1. V2 Data Engine (Preview)
+   - [Volume granular setting parity for V2 to match V1 data engine](https://github.com/longhorn/longhorn/issues/10926)
+   - [Volume Expansion](https://github.com/longhorn/longhorn/issues/8022) 
+   - [Fast Volume Cloning](https://github.com/longhorn/longhorn/issues/7794)
+   - [Interrupt Mode](https://github.com/longhorn/longhorn/issues/9834)
+   - Rebuilding
+     - [Delta Replica Rebuilding using Delta Snapshot: Control and Data Planes](https://github.com/longhorn/longhorn/issues/10037)
+     - [QoS for Volume Replica Rebuilding](https://github.com/longhorn/longhorn/issues/10770)
+1. Backup and Restore
+   - [Configurable Backup Block Size](https://github.com/longhorn/longhorn/issues/5215)
+1. [IPv6 for v1 Data Engine](https://github.com/longhorn/longhorn/issues/2259) 
+
 ## Longhorn v1.9 (May 2025)
 
 1. V2 Data Engine (Experimental)
