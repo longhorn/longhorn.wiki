@@ -15,10 +15,16 @@
 1. V2 Data Engine (Preview)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
-1. Replica Rebuilding Improvement for IO-intensive volumes
-1. [IPv6 for v1 Data Engine on Dual Stack Cluster](https://github.com/longhorn/longhorn/issues/11531) 
-1. [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016)
-1. [Support extra network interface (not only storage network) on the share manager pod](https://github.com/longhorn/longhorn/issues/10269)
+1. Scheduling
+   - [Replica Auto Balance Across Nodes based on Node Disk Space Consumption](https://github.com/longhorn/longhorn/issues/10512)  
+1. Rebuilding
+   - Replica Rebuilding Improvement for IO-intensive volumes
+1. Networking
+   - [IPv6 for v1 Data Engine on Dual Stack Cluster](https://github.com/longhorn/longhorn/issues/11531) 
+   - [Support extra network interface (not only storage network) on the share manager pod](https://github.com/longhorn/longhorn/issues/10269)
+1. Monitoring and Diagnosis
+   - [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016)
+
 
 # Planned Releases
 
