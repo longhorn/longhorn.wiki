@@ -15,6 +15,15 @@
 | Number of Nodes | 3 |
 | Storage | 1 NVMe SSD (Micron_9300_MTFDHAL3T8TDP) |
 
+### FIO Parameters
+
+| Metric    | Parameters |
+| --------- | ---------- |
+| IOPS      | bs=4K, iodepth=128, numjobs=8, norandommap=1 |
+| Bandwidth | bs=128K, iodepth=16, numjobs=4 |
+| Latency   | bs=4k, iodepth=1 |
+
+
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/2d9078fb-51cd-4bfc-a521-513affde2c10" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/bdc2b099-f98e-4007-a303-8868f637e5d0" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/78a88859-1a17-4f0d-9a0d-83909a2b3243" />
