@@ -4,6 +4,25 @@
 
 # Result
 
+## v1.10.0
+
+### Environment
+|                |         |
+| -------------- | ------- |
+| Cloud provider | Equinix |
+| Machine | m3.large.x86 |
+| OS | Ubuntu 24.04 (6.8.0-87-generic) |
+| Number of Nodes | 3 |
+| Storage | 1 NVMe SSD (Micron_9300_MTFDHAL3T8TDP) |
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/2d9078fb-51cd-4bfc-a521-513affde2c10" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/bdc2b099-f98e-4007-a303-8868f637e5d0" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/78a88859-1a17-4f0d-9a0d-83909a2b3243" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/51c8b0a5-36cb-4531-b24d-6e84eb796ddc" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/d1db3f0f-0cea-42e8-b7c7-1c9956e433f5" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/9274807d-b650-41ff-8b9a-5d707a2ce5be" />
+
+
 ## v1.9.0
 
 ### Environment
