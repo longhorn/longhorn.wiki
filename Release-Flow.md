@@ -18,4 +18,4 @@ Follow the steps and requirements in the [RELEASE ticket](https://github.com/lon
 
 ## Rancher Chart Release
 
-- Stop Rancher Chart release for v<x,y-1,z> when v<x,y,0> is released
+- Stop Rancher Chart release for `v<x.y-1.z>` after `v<x.y.0>` is released
