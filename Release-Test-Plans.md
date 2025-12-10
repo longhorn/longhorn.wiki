@@ -10,7 +10,8 @@ For example:
   > Add failed reason or extra info via blockquote
 
 ## Test Plans
-* [1.10.1](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan-1.10.1)
+* [1.11.0](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan-1.11.0)
+* [1.10.1](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan-1.10.1)✅
 * [1.9.2](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan-1.9.2)✅
 * [1.10.0](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan-1.10.0)✅
 * [1.9.1](https://github.com/longhorn/longhorn/wiki/Release-Test-Plan-1.9.1) ✅
