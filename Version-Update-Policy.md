@@ -32,6 +32,6 @@ Then, we will test the next Longhorn feature and patch releases on Kubernetes v1
 
 | Priority              | OS Distros       | Community Feature Release Test Scope                | Community Patch Release Test Scope |
 |-----------------------|------------------|-----------------------------------------------------|------------------------------------|
-| Must                  | SLES, SLES Micro, RHEL, Ubuntu | - Latest LTS (e.g. SLES 15SP7, Ubuntu 24.04): Full Regression<br>- Older LTS (e.g. SLES 15SP6, Ubuntu 22.04): Core Testing | Only validate SLES<br>Latest LTS: Full Regression<br>Older LTS: Core Testing | 
+| Must                  | SLES, SLES Micro, RHEL, Ubuntu | - Latest LTS (e.g. SLES 16-0, Ubuntu 24.04, RHEL 10.1): Full Regression<br>- Older LTS (e.g. SLES 15SP7, Ubuntu 22.04, RHEL 10.0): Core Testing | Only validate SLES<br>Latest LTS: Full Regression<br>Older LTS: Core Testing | 
 | Recommended (if resource available) | Talos | Latest LTS: Core Testing                            |   
 | Optional (if resource available) | Rocky, Oracle, ... | Latest LTS: Core Testing                            |                                    |  
