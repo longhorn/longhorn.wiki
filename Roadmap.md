@@ -14,17 +14,16 @@
 
 1. V2 Data Engine (Preview)
    - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
-   - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
 1. Scheduling
-   - [Replica Auto Balance Across Nodes based on Node Disk Space Consumption](https://github.com/longhorn/longhorn/issues/10512)  
-1. Rebuilding
-   - Replica Rebuilding Improvement for IO-intensive volumes
+   - [[FEATURE] Support StorageClass allowedTopologies for Longhorn volumes](https://github.com/longhorn/longhorn/issues/12261) ✅
+   - [Replica Auto Balance Across Nodes based on Node Disk Space Consumption](https://github.com/longhorn/longhorn/issues/10512) ✅
 1. Networking
-   - [IPv6 for v1 Data Engine on Dual Stack Cluster](https://github.com/longhorn/longhorn/issues/11531) 
-   - [Support extra network interface (not only storage network) on the share manager pod](https://github.com/longhorn/longhorn/issues/10269)
+   - [IPv6 for v1 Data Engine on Dual Stack Cluster](https://github.com/longhorn/longhorn/issues/11531) ✅
+   - [Support extra network interface (not only storage network) on the share manager pod](https://github.com/longhorn/longhorn/issues/10269) ✅
 1. Monitoring and Diagnosis
-   - [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016)
-
+   - [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016) ✅
+1. AccessMode
+   - [[FEATURE] Add support for ReadWriteOncePod access mode](https://github.com/longhorn/longhorn/issues/9727)
 
 # Planned Releases
 
@@ -35,6 +34,7 @@
    - Strict-Local Volume 
    - Sharding (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
+   - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
 1. RWX Volume
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. Access Mode Supportability
@@ -49,3 +49,4 @@
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469).
+✅
