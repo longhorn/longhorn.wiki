@@ -22,7 +22,7 @@
    - [Support extra network interface (not only storage network) on the share manager pod](https://github.com/longhorn/longhorn/issues/10269) ✅
 1. Monitoring and Diagnosis
    - [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016) ✅
-1. AccessMode
+1. AccessMode Supportability
    - [[FEATURE] Add support for ReadWriteOncePod access mode](https://github.com/longhorn/longhorn/issues/9727)
 
 # Planned Releases
@@ -35,18 +35,17 @@
    - Sharding (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
-1. RWX Volume
-   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-1. Access Mode Supportability
+1. AccessMode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
-   - [ReadWriteOncePod](https://github.com/longhorn/longhorn/issues/9727)
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
-   - Application consistent backup and restore
-   - Soft/Hard anti-affinity option for the volume group
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469).
+1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
+   - Application consistent backup and restore
+   - Soft/Hard anti-affinity option for the volume group
+1. RWX Volume
+   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 ✅
