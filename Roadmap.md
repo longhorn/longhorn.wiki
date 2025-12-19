@@ -35,9 +35,9 @@
    - Sharding (Experimental)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
+1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. AccessMode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
-1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 
 ## Longhorn v1.13 (Sep 2026)
