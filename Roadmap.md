@@ -13,7 +13,8 @@
 ## Longhorn v1.11 (January 2026)
 
 1. V2 Data Engine (Preview)
-   - [Single Logical Volume Store Across Multiple Disks](https://github.com/longhorn/longhorn/issues/10260)
+1. Rebuilding
+   - [[FEATURE] Scale replica rebuilding speed form multiple healthy replicas](https://github.com/longhorn/longhorn/issues/11331)
 1. Scheduling
    - [[FEATURE] Support StorageClass allowedTopologies for Longhorn volumes](https://github.com/longhorn/longhorn/issues/12261) ✅
    - [Replica Auto Balance Across Nodes based on Node Disk Space Consumption](https://github.com/longhorn/longhorn/issues/10512) ✅
