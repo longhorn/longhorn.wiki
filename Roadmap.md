@@ -24,7 +24,7 @@
 1. Monitoring and Diagnosis
    - [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016) ✅
 1. AccessMode Supportability
-   - [[FEATURE] Add support for ReadWriteOncePod access mode](https://github.com/longhorn/longhorn/issues/9727)
+   - [[FEATURE] Add support for ReadWriteOncePod access mode](https://github.com/longhorn/longhorn/issues/9727) ✅
 
 # Planned Releases
 
