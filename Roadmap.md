@@ -33,20 +33,20 @@
 1. V2 Data Engine
    - [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
    - [Sharding (Experimental)](https://github.com/longhorn/longhorn/issues/1061)
-   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
-1. AccessMode Supportability
-   - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
-1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+
 
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
    - Strict-Local Volume 
+   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469).
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
    - Soft/Hard anti-affinity option for the volume group
 1. RWX Volume
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-✅
+1. AccessMode Supportability
+   - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
+1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
