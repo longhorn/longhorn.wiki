@@ -33,9 +33,9 @@
 1. V2 Data Engine
    - [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
    - [Sharding (Experimental)](https://github.com/longhorn/longhorn/issues/1061)
+   - [V2 volume supports cross-node initiator and target](https://github.com/longhorn/longhorn/issues/7124)
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
-1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
-
+   - [Cleanup orphaned volume runtime resources if the v2 resources already deleted](https://github.com/longhorn/longhorn/issues/10933)
 
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
@@ -50,3 +50,4 @@
 1. AccessMode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
