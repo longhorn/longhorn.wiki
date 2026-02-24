@@ -35,3 +35,4 @@
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
+1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
