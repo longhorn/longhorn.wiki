@@ -1,3 +1,5 @@
+##Features for V1 and V2
+
 | Category | Feature | v1 | v2 | Doc | Note |
 | --- | --- | --- | --- | --- | --- |
 | Data Protection | Snapshot | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/snapshots-and-backups/setup-a-snapshot/) |  |
@@ -39,3 +41,7 @@
 | Storage Sharding | Storage Sharding | Not planned |  | [link](https://github.com/longhorn/longhorn/issues/1061) | Target version: TBU |
 | Computing Resource | Resource Constraint Strategy |  |  | [link](https://github.com/longhorn/longhorn/issues/6351) | Target version: TBU |
 |  | Interruption Mode | Not planned | ✅ (partially) | [link](https://github.com/longhorn/longhorn/issues/9834) and [link](https://github.com/longhorn/longhorn/issues/11662) | Target version: v1.12 |
+
+##V2 Only Features
+
+TBU
