@@ -8,4 +8,4 @@ Contributor is testing: Chris, Yang, Roger
 
 ### [Test with v1.11.0-rc1](https://app.qase.io/public/report/905172f85e6e3ba674f827a071d62e5037ade9a0)
 
-### [Test with v1.11.0-rc2](https://app.qase.io/public/report/)
+### [Test with v1.11.0-rc2]()
