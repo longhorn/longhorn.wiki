@@ -1,9 +1,12 @@
 - [Benchmarking Tools](#introduction)
-- [v1.11.0](##v1.11.0)
-- [v1.10.0](##v1.10.0)
-- [v1.9.0](##v1.9.0)
-- [v1.8.0](##v1.8.0)
+- [v1.11.0](#v1110)
+- [v1.10.0](#v1100)
+- [v1.9.0](#v190)
+- [v1.8.0](#v180)
+- [v1.7.0](#v170)
+- [v1.6.0](#v160)
 
+---
 
 # Benchmarking Tools
 - Use [kbench](https://github.com/yasker/kbench) as the benchmarking tool.
