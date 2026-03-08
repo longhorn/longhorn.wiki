@@ -34,12 +34,25 @@
 | Bandwidth | bs=128K, iodepth=16, numjobs=4 |
 | Latency   | bs=4k, iodepth=1 |
 
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/892649bb-9d20-4a93-a06b-35b94fe81194" />
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/1f1d85c7-7db0-4d87-8b35-8857a8a45580" />
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/d9adb150-7f8a-4c00-9d58-340dda1b6ea0" />
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/36639cd3-e52d-4b30-9f3b-ce7fe196f701" />
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/19c4997d-e871-40ad-92b1-5c1e6b9ecf2d" />
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/914961c7-d43b-42df-961e-b0e3af03f3b8" />
+### Baseline
+
+The baseline performance is measured with local-path-provisioner.
+
+|       | IOPS (k) | Throughput (MiB/s) | Latency (us) |
+|-------|----------|--------------------|--------------|
+| Read  | 1468     | 7115               | 79           |
+| Write | 686      | 3895               | 24           |
+
+### V1 and V2 Volume Performance
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/4354ccb2-1746-4311-86f6-c9a6c4ef980c" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/49d61448-7d24-4899-a81c-a8f916aaf551" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/7fe56eab-1a64-4a0f-9959-ed79710d7b18" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/a1527cdc-e677-4672-8d3d-261efc08719d" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/f8dafa62-b9d4-4120-a783-967c4ed3793a" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/2b6d02fe-de84-419c-a531-e9caba6791b9" />
+
+The complete benchmark data is available in this [spreadsheet](https://docs.google.com/spreadsheets/d/1efBRkwYoGeUSRcvrUgxcLmq654c48KOnVgvjJiZNB58/edit?gid=1869589488#gid=1869589488).
 
 ---
 
