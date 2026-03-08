@@ -1,8 +1,46 @@
+## Outline
+
+- [Benchmarking Tools](#introduction)
+- [v1.11.0](#v1.11.0)
+- [v1.10.0](#v1.10.0)
+- [v1.9.0](#v1.9.0)
+- [v1.8.0](#v1.8.0)
+
+
 # Benchmarking Tools
 - Use [kbench](https://github.com/yasker/kbench) as the benchmarking tool.
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
 
 # Result
+
+## v1.11.0
+
+### Environment
+|                |         |
+| -------------- | ------- |
+| Cloud Provider | Oracle Cloud Infrastructure (OCI) |
+| Machine | VM.DenseIO.E5.Flex |
+| CPU Model | AMD EPYC 9J14 96-Core Processor |
+| OS | Canonical-Ubuntu-24.04-2026.02.28-0 (6.17.0-1007-oracle) |
+| Number of Nodes | 3 |
+| Storage | SAMSUNG MZWLR7T6HBLA-00AU3 |
+
+### FIO Parameters
+
+| Metric    | Parameters |
+| --------- | ---------- |
+| IOPS      | bs=4K, iodepth=128, numjobs=8, norandommap=1 |
+| Bandwidth | bs=128K, iodepth=16, numjobs=4 |
+| Latency   | bs=4k, iodepth=1 |
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/892649bb-9d20-4a93-a06b-35b94fe81194" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/1f1d85c7-7db0-4d87-8b35-8857a8a45580" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/d9adb150-7f8a-4c00-9d58-340dda1b6ea0" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/36639cd3-e52d-4b30-9f3b-ce7fe196f701" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/19c4997d-e871-40ad-92b1-5c1e6b9ecf2d" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/914961c7-d43b-42df-961e-b0e3af03f3b8" />
+
+---
 
 ## v1.10.0
 
@@ -31,6 +69,7 @@
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/d1db3f0f-0cea-42e8-b7c7-1c9956e433f5" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/9274807d-b650-41ff-8b9a-5d707a2ce5be" />
 
+---
 
 ## v1.9.0
 
@@ -69,6 +108,7 @@
 > In v1.9.0, the UBLK frontend uses a single I/O queue and disables zero-copy, with no option to adjust these settings. This limitation is the primary cause of the I/O performance bottleneck when using the UBLK frontend.
 
 
+---
 
 ## v1.8.0
 
@@ -97,6 +137,8 @@
 <img width="1120" alt="image" src="https://github.com/user-attachments/assets/993ff92d-976e-42cc-92ca-ad22553ec77e" />
 <img width="1116" alt="image" src="https://github.com/user-attachments/assets/f437443a-f206-4f3e-b505-5d4cbffae52a" />
 <img width="1120" alt="image" src="https://github.com/user-attachments/assets/8f2b0432-9313-4e58-a732-aeb229098716" />
+
+---
 
 ## v1.7.0
 
@@ -145,6 +187,8 @@
 
 
 ***
+
+---
 
 ## v1.6.0
 - Machine: Dallas/m3.small.x86
