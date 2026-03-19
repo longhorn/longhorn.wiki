@@ -10,19 +10,18 @@ We will have a dedicated member for each sprint to help with issues or feedback 
 
 # Rotation Order
 
-* Chinya
-* Damiano
-* James
-* Phan
-* Shuo
-* Raphanus
+* Chin-Ya Huang
+* James Lu
+* Shuo Wu
+* Raphanus Lo
+* Carter Li
 * David Cheng
 
 # Responsibility
 
 ## GitHub Issues
 
-Review the GitHub issues ensure clarity in the issue description, and understand how the user encountered the problem. If the description appears to be unclear, kindly ask the user to provide additional information, such as step-by-step instructions to reproduce the issue or a support bundle. If the user encounters difficulty attaching the support bundle to the issue, suggest the user to send it to [longhorn-support-bundle@Suse.com](mailto:longhorn-support-bundle@Suse.com).
+Review the GitHub issues, ensure clarity in the issue description, and understand how the user encountered the problem. If the description appears to be unclear, kindly ask the user to provide additional information, such as step-by-step instructions to reproduce the issue or a support bundle. If the user encounters difficulty attaching the support bundle to the issue, suggest users to send it to [longhorn-support-bundle@Suse.com](mailto:longhorn-support-bundle@Suse.com).
 
 Check for existing issues to determine if there is a duplication. Users running older Longhorn versions may face known issues specific to those versions. Therefore, we can review the codebase and existing issues to confirm if the problem has already been addressed.
 
