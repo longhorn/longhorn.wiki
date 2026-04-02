@@ -1,5 +1,21 @@
 # Previous releases
 
+## Longhorn v1.11 (January 2026)
+
+1. V2 Data Engine (Preview)
+1. Rebuilding
+   - [[FEATURE] Scale replica rebuilding speed form multiple healthy replicas](https://github.com/longhorn/longhorn/issues/11331) ✅
+1. Scheduling
+   - [[FEATURE] Support StorageClass allowedTopologies for Longhorn volumes](https://github.com/longhorn/longhorn/issues/12261) ✅
+   - [Replica Auto Balance Across Nodes based on Node Disk Space Consumption](https://github.com/longhorn/longhorn/issues/10512) ✅
+1. Networking
+   - [IPv6 for v1 Data Engine on Dual Stack Cluster](https://github.com/longhorn/longhorn/issues/11531) ✅
+   - [Support extra network interface (not only storage network) on the share manager pod](https://github.com/longhorn/longhorn/issues/10269) ✅
+1. Monitoring and Diagnosis
+   - [Monitor Node Disk Health](https://github.com/longhorn/longhorn/issues/12016) ✅
+1. AccessMode Supportability
+   - [[FEATURE] Add support for ReadWriteOncePod access mode](https://github.com/longhorn/longhorn/issues/9727) ✅
+
 ## Longhorn v1.10 (September 2025)
 
 1. V2 Data Engine (Preview)
