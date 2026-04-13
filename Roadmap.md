@@ -17,7 +17,6 @@
    - [Sharding (Experimental)](https://github.com/longhorn/longhorn/issues/1061)
    - [V2 volume supports cross-node initiator and target](https://github.com/longhorn/longhorn/issues/7124)
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
-   - [Cleanup orphaned volume runtime resources if the v2 resources already deleted](https://github.com/longhorn/longhorn/issues/10933)
 
 # Planned Releases
 
@@ -25,6 +24,7 @@
 1. V2 Data Engine
    - Strict-Local Volume 
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
+   - [Cleanup orphaned volume runtime resources if the v2 resources already deleted](https://github.com/longhorn/longhorn/issues/10933)
 1. [Restore Volume from Orphaned Replica Directory](https://github.com/longhorn/longhorn/issues/469).
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
    - Application consistent backup and restore
