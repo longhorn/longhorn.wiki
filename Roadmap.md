@@ -18,6 +18,8 @@
    - [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
    - [Support IPv4/IPv6 Dual-Stack with IPv6 Family First or IPv4 Family First](https://github.com/longhorn/longhorn/issues/11531)
    - [Sharding (Experimental)](https://github.com/longhorn/longhorn/issues/1061)
+1. [Support On-demand Snapshot Checksum Calculation](https://github.com/longhorn/longhorn/issues/11442)
+
 
 # Planned Releases
 
