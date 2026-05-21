@@ -13,7 +13,7 @@
 ## Longhorn v1.12 (May 2026)
 
 > [!NOTE]
-> V2 Data Engine Fast Cloning and Sharding (Experimental) are rescheduled and planned for v1.12.1.
+> V2 Data Engine Fast Cloning and Sharding (Experimental) are rescheduled and planned for v1.12.1 in July.
 
 1. V2 Data Engine
    - [Decouple V2 Data Engine Initiator and Target Placement](https://github.com/longhorn/longhorn/issues/7124)
