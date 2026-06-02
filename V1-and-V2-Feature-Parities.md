@@ -16,9 +16,9 @@
 |  | Volume Encryption | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/security/volume-encryption/) |  |
 |  | Filesystem Trim | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/nodes-and-volumes/volumes/trim-filesystem/) |  |
 | Replica Scheduling | Replica Scheduling | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/nodes-and-volumes/nodes/scheduling/) |  |
-|  | Replica Scheduling Strategy |  |  | [link](https://github.com/longhorn/longhorn/issues/5149) | Target version: v1.12 |
+|  | Replica Scheduling Strategy |  |  | [link](https://github.com/longhorn/longhorn/issues/5149) | Target version: v1.13 |
 | High Availability | Data Locality: disabled and best-effort  | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/high-availability/data-locality/) |  |
-|  | Data Locality: strict local | ✅ |  |  | Target version: v1.12 |
+|  | Data Locality: strict local | ✅ |  |  | TBD |
 |  | Auto Balance Replicas | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/high-availability/auto-balance-replicas/) |  |
 | Recurring Jobs | Recurring Job | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/snapshots-and-backups/scheduling-backups-and-snapshots/) |  |
 | Replica Rebuilding | Online Full Rebuilding | ✅ | ✅ |  |  |
