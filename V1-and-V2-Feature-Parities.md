@@ -12,7 +12,7 @@
 |  | Migratable RWX Volume | ✅ | ✅ |  |  |
 | Volume Operations | Volume Expansion | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/nodes-and-volumes/volumes/expansion/), [v2 ticket](https://github.com/longhorn/longhorn/issues/8022) |  |
 |  | Volume Cloning | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/snapshots-and-backups/csi-volume-clone/), [v2 ticket](https://github.com/longhorn/longhorn/issues/7794) |  |
-|  | Fast Volume Cloning | Not planned | ✅ | [v2 ticket](https://github.com/longhorn/longhorn/issues/7794) |  |
+|  | Fast Volume Cloning | ❌ | ✅ | [v2 ticket](https://github.com/longhorn/longhorn/issues/7794) |  |
 |  | Volume Encryption | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/security/volume-encryption/) |  |
 |  | Filesystem Trim | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/nodes-and-volumes/volumes/trim-filesystem/) |  |
 | Replica Scheduling | Replica Scheduling | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/nodes-and-volumes/nodes/scheduling/) |  |
@@ -27,13 +27,13 @@
 |  | Offline Full Rebuilding | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/rebuilding/offline-replica-rebuilding/) |  |
 |  | Offline Delta Rebuilding | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/rebuilding/offline-replica-rebuilding/) |  |
 |  | Offline Fast Rebuilding | ✅ |  | [link](https://longhorn.io/docs/1.9.0/advanced-resources/rebuilding/offline-replica-rebuilding/) | TBU |
-|  | QoS | Not planned | ✅ | [link](https://github.com/longhorn/longhorn/issues/10770) | |
+|  | QoS | ❌ | ✅ | [link](https://github.com/longhorn/longhorn/issues/10770) | |
 | Backing Image | Creation/Deletion | ✅ | Deprecated ❌ (replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image/) |  |
 |  | Encryption | ✅ | Deprecated ❌ (replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image-encryption/) | |
 |  | Backup | ✅ | Deprecated ❌ (replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image-backup/) | |
 | Networking | Storage Network | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/deploy/storage-network/) |  |
 |  | IPv4 | ✅ | ✅ |  |  |
-|  | IPv6 | ✅ |  | [v1 ticket](https://github.com/longhorn/longhorn/issues/2259), [v2 ticket](https://github.com/longhorn/longhorn/issues/10928) | v1.12 |
+|  | IPv6 | ✅ | ✅ | [v1 ticket](https://github.com/longhorn/longhorn/issues/2259), [v2 ticket](https://github.com/longhorn/longhorn/issues/10928) | v1.12 |
 | Orphan Resource | Orphaned replica data management | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/data-cleanup/orphaned-data-cleanup/) |  |
 |  | Orphaned instance management | ✅ |  | [link](https://longhorn.io/docs/1.9.0/advanced-resources/data-cleanup/orphaned-instance-cleanup/) | v1.12 |
 | Volume Live Migration | Volume Live Migration | ✅ | ✅ |  |  |
