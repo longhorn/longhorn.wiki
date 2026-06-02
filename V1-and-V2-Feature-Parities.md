@@ -1,3 +1,5 @@
+Please check the latest updates from https://longhorn.io/docs/1.12.0/v1-v2-volume-behavior-and-feature-parity/ or https://longhorn.io/docs/latest/v1-v2-volume-behavior-and-feature-parity/.
+
 ## Features for V1 and V2
 
 | Category | Feature | v1 | v2 | Doc | Target version |
