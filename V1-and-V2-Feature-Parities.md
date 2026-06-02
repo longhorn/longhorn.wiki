@@ -28,9 +28,9 @@
 |  | Offline Delta Rebuilding | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/rebuilding/offline-replica-rebuilding/) |  |
 |  | Offline Fast Rebuilding | ✅ |  | [link](https://longhorn.io/docs/1.9.0/advanced-resources/rebuilding/offline-replica-rebuilding/) | TBU |
 |  | QoS | ❌ | ✅ | [link](https://github.com/longhorn/longhorn/issues/10770) | |
-| Backing Image | Creation/Deletion | ✅ | Deprecated ❌ (replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image/) |  |
-|  | Encryption | ✅ | Deprecated ❌ (replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image-encryption/) | |
-|  | Backup | ✅ | Deprecated ❌ (replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image-backup/) | |
+| Backing Image | Creation/Deletion | ✅ | ❌ (deprecated, replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image/) |  |
+|  | Encryption | ✅ | ❌ (deprecated, replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image-encryption/) | |
+|  | Backup | ✅ | ❌ (deprecated, replaced by CDI) | [link](https://longhorn.io/docs/1.9.0/advanced-resources/backing-image/backing-image-backup/) | |
 | Networking | Storage Network | ✅ | ✅ | [link](https://longhorn.io/docs/1.9.0/advanced-resources/deploy/storage-network/) |  |
 |  | IPv4 | ✅ | ✅ |  |  |
 |  | IPv6 | ✅ | ✅ | [v1 ticket](https://github.com/longhorn/longhorn/issues/2259), [v2 ticket](https://github.com/longhorn/longhorn/issues/10928) | v1.12 |
