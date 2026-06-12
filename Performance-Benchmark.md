@@ -45,12 +45,29 @@ The baseline performance is measured with local-path-provisioner.
 
 ### V1 and V2 Volume Performance
 
+#### RWO Volume
+
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/4354ccb2-1746-4311-86f6-c9a6c4ef980c" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/49d61448-7d24-4899-a81c-a8f916aaf551" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/7fe56eab-1a64-4a0f-9959-ed79710d7b18" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/a1527cdc-e677-4672-8d3d-261efc08719d" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/f8dafa62-b9d4-4120-a783-967c4ed3793a" />
 <img width="960" alt="image" src="https://github.com/user-attachments/assets/2b6d02fe-de84-419c-a531-e9caba6791b9" />
+
+#### RWX Volume
+
+Note: kbench Pod and share-manger Pod are on different nodes.
+
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/93cb8651-7aaa-4099-bbdd-381acf20f62b" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/564be56f-8981-4f29-9368-b17d151ce1bd" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/9b239ea5-198e-4400-aa02-821c963616a5" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/42fb73b8-778e-40b9-830d-fc7df2d2afa6" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/699642cb-1771-4a55-aaff-789ba58fe40f" />
+<img width="960" alt="image" src="https://github.com/user-attachments/assets/8e0c576c-a5b1-4ff4-a47e-e12ec7d3f8a0" />
+
+
+
+
 
 The complete benchmark data is available in this [spreadsheet](https://docs.google.com/spreadsheets/d/1efBRkwYoGeUSRcvrUgxcLmq654c48KOnVgvjJiZNB58/edit?gid=1869589488#gid=1869589488).
 
