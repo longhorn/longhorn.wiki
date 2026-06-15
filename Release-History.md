@@ -7,10 +7,8 @@
 
 1. V2 Data Engine
    - [Decouple V2 Data Engine Initiator and Target Placement](https://github.com/longhorn/longhorn/issues/7124)
-   - [V2 Data Engine Fast Cloning](https://github.com/longhorn/longhorn/issues/12552)
    - [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
    - [Support IPv4/IPv6 Dual-Stack with IPv6 Family First or IPv4 Family First](https://github.com/longhorn/longhorn/issues/11531)
-   - [Sharding (Experimental)](https://github.com/longhorn/longhorn/issues/1061) 
 1. [Support On-demand Snapshot Checksum Calculation](https://github.com/longhorn/longhorn/issues/11442)
 
 ## Longhorn v1.11 (January 2026)
