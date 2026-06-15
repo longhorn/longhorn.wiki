@@ -10,22 +10,6 @@
 
 # Upcoming Releases
 
-## Longhorn v1.12 (May 2026)
-
-> [!NOTE]
-> V2 Data Engine Fast Cloning and Sharding (Experimental) are rescheduled and planned for v1.12.1 in July.
-
-1. V2 Data Engine
-   - [Decouple V2 Data Engine Initiator and Target Placement](https://github.com/longhorn/longhorn/issues/7124)
-   - [V2 Data Engine Fast Cloning](https://github.com/longhorn/longhorn/issues/12552)
-   - [IPv6 for V2 Data Engine](https://github.com/longhorn/longhorn/issues/10928)
-   - [Support IPv4/IPv6 Dual-Stack with IPv6 Family First or IPv4 Family First](https://github.com/longhorn/longhorn/issues/11531)
-   - [Sharding (Experimental)](https://github.com/longhorn/longhorn/issues/1061) 
-1. [Support On-demand Snapshot Checksum Calculation](https://github.com/longhorn/longhorn/issues/11442)
-
-
-# Planned Releases
-
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
@@ -43,3 +27,9 @@
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+
+# Planned Releases
+
+## Longhorn v1.14 (Jan 2027)
+
+TBU
