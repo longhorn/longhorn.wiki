@@ -36,6 +36,6 @@ What is latest or stable release?
 
 ## Starting from 1.8
 
-- Each minor release will receive 6 months of active support followed by 12 months of maintenance support, starting from the first patch release (x.y.1).
+- Each minor release will receive 6 months of active support, starting from the first stable patch release (x.y.1).
 
  
