@@ -13,8 +13,8 @@ We will have a dedicated member for each sprint to help with issues or feedback 
 * Chin-Ya Huang
 * James Lu
 * Shuo Wu
-* Raphanus Lo
 * Carter Li
+* Raphanus Lo
 * David Cheng
 
 # Responsibility
