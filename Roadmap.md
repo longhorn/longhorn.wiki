@@ -10,7 +10,7 @@
 
 # Upcoming Releases
 
-## Longhorn v1.12.1 (July 2026)
+## Longhorn v1.12.1 (Early August 2026)
 
 1. V2 Data Engine
    - [V2 Data Engine Fast Cloning](https://github.com/longhorn/longhorn/issues/12552)
