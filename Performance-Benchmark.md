@@ -46,28 +46,8 @@ The baseline performance is measured with local-path-provisioner.
 
 ### V1 and V2 Volume Performance
 
-#### RWO Volume
+The complete benchmark data is available in the [report.pdf](https://github.com/user-attachments/files/30166023/report.pdf).
 
-
-<img width="960"  alt="read_iops" src="https://github.com/user-attachments/assets/6c1707e0-0d18-4eb6-a11b-af99e59cafb1" />
-<img width="960"  alt="write_iops" src="https://github.com/user-attachments/assets/58e04de1-e9fa-4a5b-b891-18b8654e31f8" />
-<img width="960"  alt="read_bw" src="https://github.com/user-attachments/assets/3b211a84-6e7a-49ed-a8a0-96c9991d6866" />
-<img width="960"  alt="write_bw" src="https://github.com/user-attachments/assets/a548d4f6-d2ed-4e00-bb79-4c35ad8cf033" />
-<img width="960"  alt="read_lat" src="https://github.com/user-attachments/assets/2e0a59b4-c6db-446f-88a1-a4e0f5c8c2d2" />
-<img width="960"  alt="write_iops" src="https://github.com/user-attachments/assets/7986d5e5-0ab2-47ab-8d32-6ffac794bce4" />
-
-The complete benchmark data is available in this [spreadsheet](https://github.com/user-attachments/files/30027738/report.html)
-
-#### RWX Volume
-
-<img width="960"  alt="read_iops" src="https://github.com/user-attachments/assets/534d520b-ff05-4107-9213-830c0b51be18" />
-<img width="960"  alt="write_iops" src="https://github.com/user-attachments/assets/fa1caaa0-f8cf-4f24-9205-d9d3e7110fcb" />
-<img width="960"  alt="read_bw" src="https://github.com/user-attachments/assets/9f9e1f89-9f97-4561-97b2-c268f2b6d59f" />
-<img width="960"  alt="write_bw" src="https://github.com/user-attachments/assets/cfbf6a70-46c4-4909-8acb-03d3103aff43" />
-<img width="960"  alt="read_lat" src="https://github.com/user-attachments/assets/71cb7594-2e04-459c-b091-02f56664e416" />
-<img width="960"  alt="write_lat" src="https://github.com/user-attachments/assets/db4eae7c-7893-487e-b21f-aef37243a57b" />
-
-The complete benchmark data is available in this [spreadsheet](https://github.com/user-attachments/files/30027764/report.html)
 
 ---
 
