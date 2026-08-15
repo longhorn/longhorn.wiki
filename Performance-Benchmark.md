@@ -48,6 +48,9 @@ The baseline performance is measured with local-path-provisioner.
 
 The complete benchmark data is available in the [report.pdf](https://github.com/user-attachments/files/30166023/report.pdf).
 
+## Sharding Storage (Experimental Feature in v1.12.1) Performance
+
+The complete benchmark data is available in the [report.pdf](https://github.com/user-attachments/files/31093870/report.pdf).
 
 ---
 
