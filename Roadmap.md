@@ -15,7 +15,7 @@
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
    - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
 1. [Support Age-Based Retention for Recurring Jobs](https://github.com/longhorn/longhorn/issues/12060).
-1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
+1. [Volume Group Snapshot](https://github.com/longhorn/longhorn/issues/13349)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Support IPv4/IPv6 Dual-Stack](https://github.com/longhorn/longhorn/issues/13050)
 
@@ -25,13 +25,14 @@
 1. V2 Data Engine
    - Strict-Local Volume 
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-1. [Restoring volume from single replica](https://github.com/longhorn/longhorn/issues/469)
+1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
+1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
+1. [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
+
+## Longhorn v1.15 (May 2027)
 1. RWX Volume
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. AccessMode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
-1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
-1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
-
-TBU
+1. [Restoring volume from single replica](https://github.com/longhorn/longhorn/issues/469)
