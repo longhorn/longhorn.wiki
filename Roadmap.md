@@ -23,7 +23,6 @@
 1. [Support Age-Based Retention for Recurring Jobs](https://github.com/longhorn/longhorn/issues/12060).
 1. [Volume Group](https://github.com/longhorn/longhorn/issues/2128)
 1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
-1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
 1. [Support IPv4/IPv6 Dual-Stack](https://github.com/longhorn/longhorn/issues/13050)
 
 # Planned Releases
@@ -39,5 +38,6 @@
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
 
 TBU
