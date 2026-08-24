@@ -6,6 +6,7 @@
 - ### [Release Test Plans](https://github.com/longhorn/longhorn/wiki/Release-Test-Plans)
 - ### [Release Regular Tasks](https://github.com/longhorn/longhorn/wiki/Release-Regular-Tasks)
 - ### [Release Flow](https://github.com/longhorn/longhorn/wiki/Release-Flow)
+- ### [Create Rancher Charts Release](https://github.com/longhorn/longhorn/wiki/Longhorn-Rancher-Chart-Generation-and-Release)
 - ### [V1 and V2 Feature Parities](https://github.com/longhorn/longhorn/wiki/V1-and-V2-Feature-Parities)
 - ------------
 - ### [Branch Strategy](https://github.com/longhorn/longhorn/wiki/Branch-Strategy)
