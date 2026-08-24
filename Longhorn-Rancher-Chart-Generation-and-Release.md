@@ -1,5 +1,3 @@
-# Rancher Chart Generation and Release
-
 Internal runbook for packaging Longhorn into the Rancher Apps & Marketplace (`rancher/charts`) and mirroring images (`rancher/artifact-mirror`).
 
 > **User-facing Helm charts** (charts.longhorn.io / Artifact Hub) are published separately from [longhorn/charts](https://github.com/longhorn/charts). This page covers **Rancher Marketplace** charts only.
