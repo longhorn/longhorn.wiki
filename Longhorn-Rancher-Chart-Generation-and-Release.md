@@ -1,352 +1,2579 @@
-Internal runbook for packaging Longhorn into the Rancher Apps & Marketplace (`rancher/charts`) and mirroring images (`rancher/artifact-mirror`).
-
-> **User-facing Helm charts** (charts.longhorn.io / Artifact Hub) are published separately from [longhorn/charts](https://github.com/longhorn/charts). This page covers **Rancher Marketplace** charts only.
-
-## Related docs
-
-- [Release Flow](https://github.com/longhorn/longhorn/wiki/Release-Flow) — overall Longhorn release; Rancher Chart stop rules
-- [Release Regular Tasks](https://github.com/longhorn/longhorn/wiki/Release-Regular-Tasks) — which Rancher branches to target
-- [rancher/charts Wiki](https://github.com/rancher/charts/wiki) — Chart owner / OOB release process
-- RELEASE issue template section **Rancher Charts** (example: [v1.12.1 #13505](https://github.com/longhorn/longhorn/issues/13505))
-
 ## Overview
 
-For each Longhorn GA (and supported patch), the owner:
+This document describes the complete workflow for preparing and releasing a Longhorn chart into the Rancher Apps & Marketplace repository.
 
-1. Mirrors Longhorn images into the `rancher` org (`rancher/artifact-mirror`).
-2. Generates **`longhorn`** and **`longhorn-crd`** packages on each active `dev-v2.X` branch of `rancher/charts`.
-3. Opens PRs, gets review + QA (install / uninstall / upgrade).
-4. Coordinates release from `dev-v2.X` into production Marketplace branches with the Rancher release team.
+The Rancher Longhorn packaging consists of two charts:
 
-Upstream source for every package is the chart published in [longhorn/charts](https://github.com/longhorn/charts) (`charts/longhorn` at a release commit), not the live `longhorn/longhorn` tree.
+* `longhorn`
+* `longhorn-crd`
 
-```text
-longhorn/charts (vX.Y.Z commit)
-        │
-        ▼
-rancher/charts packages/  ──make prepare/patch/charts──►  assets/ + charts/ + index.yaml
-        │
-        ▼
-PR → merge to dev-v2.X → QA → OOB/batch release → Apps & Marketplace
-```
+Both charts are derived from the upstream Longhorn Helm chart, but Rancher-specific patches, overlays, exclusions, RBAC rules, CRD validation, README changes, image versions, and metadata must be maintained separately.
 
-Image path used by Marketplace charts:
+The overall process is:
 
 ```text
-longhornio/<image>  →  rancher/mirrored-longhornio-<image>
+Longhorn release artifacts ready
+        |
+        v
+Mirror Longhorn images for Rancher
+        |
+        v
+Prepare target rancher/charts branch
+        |
+        v
+Create/update Longhorn package directories
+        |
+        v
+Update package metadata
+        |
+        v
+Rebase Rancher-specific patches
+        |
+        v
+Update images
+        |
+        v
+Update README patches
+        |
+        v
+Refresh exclusions
+        |
+        v
+Synchronize RBAC
+        |
+        v
+Synchronize CRDs
+        |
+        v
+Update release.yaml
+        |
+        v
+make prepare
+        |
+        v
+Review generated working charts
+        |
+        v
+make patch
+        |
+        v
+make charts
+        |
+        v
+Validate generated assets
+        |
+        v
+Commit and push
+        |
+        v
+Open rancher/charts PR
+        |
+        v
+QA install / upgrade / uninstall
+        |
+        v
+Repeat/forward-port to all required Rancher branches
 ```
 
-## Preconditions
+---
 
-Before starting:
+# 1. Define Release Variables
 
-- [ ] Longhorn GA (or target RC, if intentionally packaging an RC) is published.
-- [ ] Chart for that version exists on [longhorn/charts](https://github.com/longhorn/charts) (usually via [Release Charts on Demand](https://github.com/longhorn/charts/actions/workflows/release-ondemand.yml)).
-- [ ] Record the **upstream commit SHA** on `longhorn/charts` for that release (example for v1.12.1: `3d8e92c88396a53591eef3b0859a759a336c57ed`).
-- [ ] Confirm which Rancher `dev-v2.X` branches are in scope (see [Release Regular Tasks](https://github.com/longhorn/longhorn/wiki/Release-Regular-Tasks); do not target EOL / maintenance-only lines).
+Before starting, define all release-specific values.
 
-### Versioning
-
-Rancher chart version format:
-
-```text
-{prefix}.{minor}.{patch}+up{longhornVersion}
-```
-
-Examples:
-
-| Rancher branch | Prefix | Example (Longhorn 1.12.1) |
-|---|---|---|
-| `dev-v2.12` | `107` | `107.4.0+up1.12.1` |
-| `dev-v2.13` | `108` | `108.4.0+up1.12.1` |
-| `dev-v2.14` | `109` | `109.4.0+up1.12.1` |
-| `dev-v2.15` | `110` | `110.1.0+up1.12.1` |
-
-Rules of thumb:
-
-- **Prefix** is fixed per Rancher major line (`2.12` → `107`, `2.13` → `108`, …).
-- For a **new Longhorn minor** on an existing Rancher line, bump the Rancher chart **minor** (e.g. `107.3.2+up1.11.3` → `107.4.0+up1.12.1`).
-- For a **Longhorn patch** on the same series, bump the Rancher chart **patch** (e.g. `107.3.1` → `107.3.2`).
-- Always ship **matching** `longhorn` and `longhorn-crd` versions.
-
-`package.yaml` stores only the Rancher prefix version (`version: 107.4.0`). The `+up1.12.1` suffix is applied when charts are built from upstream `appVersion` / chart version.
-
-## Step 1 — Mirror images (`rancher/artifact-mirror`)
-
-Marketplace values and `questions.yaml` must use `rancher/mirrored-longhornio-*` images. Add tags for the new Longhorn release before or in parallel with chart PRs.
-
-1. Clone [rancher/artifact-mirror](https://github.com/rancher/artifact-mirror) and branch from `master`.
-2. Update `config.yaml`: add the new tags under each relevant `longhornio/*` artifact (manager, engine, ui, instance-manager, share-manager, backing-image-manager, CSI sidecars, support-bundle-kit, etc.). Include any **new** sidecar / kit tags introduced by this Longhorn release.
-3. Update `regsync.yaml` accordingly (follow the same pattern as the previous Longhorn PR).
-4. Open a PR (example: [artifact-mirror#1447](https://github.com/rancher/artifact-mirror/pull/1447) for v1.12.1).
-5. After merge, confirm images are pullable from the mirrored locations.
-
-Link the mirror PR from every `rancher/charts` PR description.
-
-## Step 2 — Generate charts (`rancher/charts`)
-
-Repeat this section for **each** active `dev-v2.X` branch. Commands below use Rancher **2.12** / Longhorn **1.12.1** as the example (`107.4.0+up1.12.1`).
-
-### 2.1 Branch setup
+Example for Longhorn v1.12.1:
 
 ```bash
-git clone https://github.com/rancher/charts.git
-cd charts
-git fetch origin
-git checkout -b dev-v2.12-lh-1.12.1 origin/dev-v2.12
+export LONGHORN_VERSION=1.12.1
+export LONGHORN_TAG=v1.12.1
+export LONGHORN_SERIES=1.12
+export PREVIOUS_LONGHORN_SERIES=1.11
+
+export RANCHER_BRANCH=dev-v2.15
+export RANCHER_VERSION=2.15
+
+export RELEASE_ISSUE=13505
 ```
 
-Fork + push to your fork when opening the PR.
+The Rancher package version must be determined separately for every Rancher branch.
 
-### 2.2 Create or update packages
+For example:
 
-Package layout:
+```bash
+export RANCHER_PACKAGE_VERSION=109.4.0
+```
+
+Then:
+
+```bash
+export GENERATED_CHART_VERSION="${RANCHER_PACKAGE_VERSION}+up${LONGHORN_VERSION}"
+```
+
+Example:
 
 ```text
-packages/longhorn/
-├── longhorn/
-│   └── longhorn-1.12/
-│       ├── package.yaml
-│       └── generated-changes/
-└── longhorn-crd/
-    └── longhorn-1.12/
-        ├── package.yaml
-        └── generated-changes/
+109.4.0+up1.12.1
 ```
 
-**New Longhorn minor** (e.g. introduce `longhorn-1.12/`):
+> **Important:** Do not reuse the same Rancher package version across branches without verification.
 
-1. Copy the previous series directory (e.g. `longhorn-1.11/`) to `longhorn-1.12/` for both `longhorn` and `longhorn-crd`.
-2. Edit both `package.yaml` files:
+For example, `dev-v2.12`, `dev-v2.14`, and `dev-v2.15` can use different Rancher package version prefixes.
+
+Always inspect the existing Longhorn package in the target branch first.
+
+Define commonly used paths:
+
+```bash
+export RANCHER_WORKDIR=~/assess/rancher/${RANCHER_BRANCH}
+export RANCHER_CHARTS_DIR=${RANCHER_WORKDIR}/rancher_charts
+
+export LONGHORN_CHARTS_DIR=~/assess/longhorn/longhorn_charts
+export UPSTREAM_LONGHORN_CHART=${LONGHORN_CHARTS_DIR}/charts/longhorn
+
+export MAIN_PACKAGE=${RANCHER_CHARTS_DIR}/packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}
+export CRD_PACKAGE=${RANCHER_CHARTS_DIR}/packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}
+```
+
+Before continuing:
+
+```bash
+echo "${LONGHORN_VERSION}"
+echo "${RANCHER_BRANCH}"
+echo "${RANCHER_PACKAGE_VERSION}"
+echo "${GENERATED_CHART_VERSION}"
+```
+
+Make sure all values belong to the same release.
+
+---
+
+# 2. Mirror Longhorn Images for Rancher
+
+Image mirroring should be prepared before or in parallel with the Rancher chart PR.
+
+Use the Longhorn release image list as the source of truth:
+
+```text
+longhorn/longhorn@v${LONGHORN_VERSION}/deploy/longhorn-images.txt
+```
+
+For example:
+
+```text
+longhorn/longhorn@v1.12.1/deploy/longhorn-images.txt
+```
+
+Review every image and tag.
+
+For example:
+
+```bash
+cat deploy/longhorn-images.txt
+```
+
+The list includes:
+
+* Longhorn Manager
+* Longhorn Engine
+* Longhorn Instance Manager
+* Longhorn Share Manager
+* Backing Image Manager
+* Longhorn UI
+* Longhorn CLI
+* CSI sidecars
+* Support Bundle Kit
+* Other release-specific images
+
+Prepare the corresponding update in Rancher's artifact-mirroring repository.
+
+Historically this task is often referred to as:
+
+```text
+rancher/image-mirrors
+```
+
+The repository is currently named:
+
+```text
+rancher/artifact-mirror
+```
+
+The image-mirror PR should reference the Longhorn release issue.
+
+Before considering the mirror step complete:
+
+* [ ] Every image from `deploy/longhorn-images.txt` is accounted for.
+* [ ] Every image tag is correct.
+* [ ] Newly introduced images are included.
+* [ ] Removed images are reviewed.
+* [ ] The mirror PR passes CI.
+* [ ] Mirrored images can actually be pulled.
+
+Do not rely only on the previous release image list.
+
+---
+
+# 3. Fork and Clone the Target rancher/charts Branch
+
+Create a clean directory for each Rancher branch.
+
+Example:
+
+```bash
+mkdir -p ~/assess/rancher/${RANCHER_BRANCH}
+cd ~/assess/rancher/${RANCHER_BRANCH}
+```
+
+Clone your fork:
+
+```bash
+git clone https://github.com/<YOUR_GITHUB_ACCOUNT>/rancher_charts.git
+cd rancher_charts
+```
+
+Add the official Rancher repository:
+
+```bash
+git remote add upstream https://github.com/rancher/charts.git
+```
+
+Verify:
+
+```bash
+git remote -v
+```
+
+Fetch current changes:
+
+```bash
+git fetch upstream
+git fetch origin
+```
+
+Checkout the target development branch:
+
+```bash
+git checkout ${RANCHER_BRANCH}
+```
+
+Synchronize it with upstream:
+
+```bash
+git reset --hard upstream/${RANCHER_BRANCH}
+```
+
+Create a Longhorn release branch:
+
+```bash
+git checkout -b ${RANCHER_BRANCH}-lh-${LONGHORN_VERSION}
+```
+
+Example:
+
+```text
+dev-v2.15-lh-1.12.1
+```
+
+Verify:
+
+```bash
+git branch --show-current
+```
+
+---
+
+# 4. Determine Whether a New Package Directory Is Required
+
+Inspect existing packages:
+
+```bash
+find packages/longhorn/longhorn -maxdepth 2 -type d | sort
+find packages/longhorn/longhorn-crd -maxdepth 2 -type d | sort
+```
+
+If the Longhorn minor-version directory already exists, modify it.
+
+For example, for:
+
+```text
+1.12.0 -> 1.12.1
+```
+
+reuse:
+
+```text
+longhorn-1.12
+```
+
+Do not create another package directory.
+
+If introducing a new minor version:
+
+```text
+1.11.x -> 1.12.x
+```
+
+copy the latest previous package.
+
+Example:
+
+```bash
+cp -a \
+  packages/longhorn/longhorn/longhorn-${PREVIOUS_LONGHORN_SERIES} \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}
+```
+
+And:
+
+```bash
+cp -a \
+  packages/longhorn/longhorn-crd/longhorn-${PREVIOUS_LONGHORN_SERIES} \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}
+```
+
+Example:
+
+```bash
+cp -a \
+  packages/longhorn/longhorn/longhorn-1.11 \
+  packages/longhorn/longhorn/longhorn-1.12
+
+cp -a \
+  packages/longhorn/longhorn-crd/longhorn-1.11 \
+  packages/longhorn/longhorn-crd/longhorn-1.12
+```
+
+Use `cp -a` rather than `cp -rf` where possible so that permissions and directory structure are preserved.
+
+---
+
+# 5. Find Remaining Previous-Version Values
+
+After copying the previous package, search for stale values.
+
+For example:
+
+```bash
+grep -Rni "v1.11.3" \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES} \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}
+```
+
+Also search without the leading `v`:
+
+```bash
+grep -Rni "1.11.3" \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES} \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}
+```
+
+Search the old generated chart version if appropriate:
+
+```bash
+grep -Rni "<OLD_GENERATED_CHART_VERSION>" \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES} \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}
+```
+
+Do not blindly replace every result.
+
+Review each occurrence and determine whether it represents:
+
+* App version
+* Image tag
+* Chart version
+* README content
+* Historical documentation
+* Patch context
+* An intentionally preserved previous version
+
+At the end of preparation, repeat these searches and confirm that no unintended old values remain.
+
+---
+
+# 6. Update package.yaml
+
+Update both package files.
+
+Main chart:
+
+```text
+packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/package.yaml
+```
+
+CRD chart:
+
+```text
+packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/package.yaml
+```
+
+Both should reference the target Longhorn chart commit.
+
+Example:
 
 ```yaml
 url: https://github.com/longhorn/charts.git
 subdirectory: charts/longhorn
-commit: <longhorn/charts commit SHA for this release>
-version: 107.4.0
+commit: <LONGHORN_CHART_COMMIT>
+version: <RANCHER_PACKAGE_VERSION>
 doNotRelease: false
 ```
 
-**Patch within an existing series** (e.g. 1.11.2 → 1.11.3):
-
-1. Keep the existing `longhorn-1.11/` directories.
-2. Bump `commit` and `version` in both `package.yaml` files only; then re-run prepare / patch / charts.
-
-Use the correct **prefix** for the branch you are on (`107` on `dev-v2.12`, `108` on `dev-v2.13`, …).
-
-### 2.3 Prepare working charts
-
-Scope `PACKAGE` to avoid touching other in-flight charts:
-
-```bash
-PACKAGE=longhorn/longhorn/longhorn-1.12 make prepare
-PACKAGE=longhorn/longhorn-crd/longhorn-1.12 make prepare
-```
-
-This materializes working copies under `packages/.../charts/`.
-
-### 2.4 Apply Longhorn Marketplace customizations
-
-Edit files under `packages/.../charts/` **only**. Do not hand-edit published trees under repo-root `charts/` or `assets/` (they are regenerated by `make charts`).
-
-Do **not** hand-edit `generated-changes/` as the primary workflow; change the working chart, then run `make patch`.
-
-#### Main chart (`longhorn`)
-
-Typical changes vs upstream:
-
-1. **`Chart.yaml` annotations** for Apps & Marketplace, for example:
-   - `catalog.cattle.io/auto-install: longhorn-crd=match`
-   - `catalog.cattle.io/certified: rancher`
-   - `catalog.cattle.io/display-name: Longhorn`
-   - `catalog.cattle.io/kube-version`
-   - `catalog.cattle.io/namespace: longhorn-system`
-   - `catalog.cattle.io/rancher-version` — must match this Rancher line, e.g. `'>= 2.12.0-0 < 2.13.0-0'`
-   - `catalog.cattle.io/upstream-version: 1.12.1`
-   - `catalog.cattle.io/type: cluster-tool`
-   - Icon: `file://assets/logos/longhorn.png` (not the upstream CNCF URL)
-2. **`values.yaml`**: rewrite every `longhornio/<name>` repository to `rancher/mirrored-longhornio-<name>` (and CSI / support-bundle images likewise). Keep tags aligned with the Longhorn release.
-3. **`questions.yaml`**: same mirrored image defaults for the Rancher UI.
-4. **`app-readme.md` / `README.md`**: keep Marketplace-facing notes consistent with the previous Longhorn package on this branch.
-
-#### CRD chart (`longhorn-crd`)
-
-Same upstream chart URL/subdirectory/commit, but the package is reduced to CRDs:
-
-1. **`Chart.yaml`**: name `longhorn-crd`, hidden annotation (`catalog.cattle.io/hidden: "true"`), description for CRD install, version `107.4.0+up1.12.1`.
-2. **`generated-changes/exclude/`**: exclude non-CRD templates and Marketplace-only files that must not ship in the CRD chart (copy the exclude set from the previous Longhorn CRD package and adjust if upstream added/removed templates).
-3. Keep CRD-related templates (`crds.yaml`, helpers, roles as required by the existing pattern).
-
-When introducing a **new** Longhorn minor package directory, copying `generated-changes` from the previous series and then re-running prepare/patch is the usual approach; fix up only what upstream changed.
-
-### 2.5 Patch and build
-
-```bash
-PACKAGE=longhorn/longhorn/longhorn-1.12 make patch
-PACKAGE=longhorn/longhorn-crd/longhorn-1.12 make patch
-make clean
-
-PACKAGE=longhorn/longhorn/longhorn-1.12 make charts
-PACKAGE=longhorn/longhorn-crd/longhorn-1.12 make charts
-```
-
-`make charts` updates:
-
-- `assets/longhorn/*.tgz` and `assets/longhorn-crd/*.tgz`
-- `charts/longhorn/<version>/` and `charts/longhorn-crd/<version>/`
-- `index.yaml`
-
-### 2.6 `release.yaml`
-
-List **only** the versions introduced by this PR (CI uses this file):
+Example conceptually:
 
 ```yaml
-longhorn:
-  - 107.4.0+up1.12.1
-longhorn-crd:
-  - 107.4.0+up1.12.1
+url: https://github.com/longhorn/charts.git
+subdirectory: charts/longhorn
+commit: abcdef1234567890abcdef1234567890abcdef12
+version: 109.4.0
+doNotRelease: false
 ```
 
-### 2.7 Validate locally (recommended)
+The generated chart version becomes:
+
+```text
+109.4.0+up1.12.1
+```
+
+The main and CRD packages should normally use the same:
+
+```text
+commit
+version
+```
+
+Verify:
+
+```bash
+cat packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/package.yaml
+
+cat packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/package.yaml
+```
+
+---
+
+# 7. Rebase Chart.yaml.patch
+
+Review:
+
+```text
+generated-changes/patch/Chart.yaml.patch
+```
+
+for both:
+
+```text
+longhorn
+longhorn-crd
+```
+
+Paths:
+
+```bash
+${MAIN_PACKAGE}/generated-changes/patch/Chart.yaml.patch
+```
+
+and:
+
+```bash
+${CRD_PACKAGE}/generated-changes/patch/Chart.yaml.patch
+```
+
+Search for the previous Longhorn version:
+
+```bash
+grep -n "1.11.3" \
+  ${MAIN_PACKAGE}/generated-changes/patch/Chart.yaml.patch
+
+grep -n "1.11.3" \
+  ${CRD_PACKAGE}/generated-changes/patch/Chart.yaml.patch
+```
+
+Update version-specific patch content for the new release.
+
+For example:
+
+```text
+v1.11.3 -> v1.12.1
+```
+
+or:
+
+```text
+v1.12.0 -> v1.12.1
+```
+
+Do not blindly modify the patch header/context if upstream `Chart.yaml` changed structurally.
+
+If the patch no longer applies, regenerate it against the new upstream chart rather than forcing the old patch.
+
+---
+
+# 8. Update values.yaml.patch With New Image Tags
+
+Review:
+
+```text
+${MAIN_PACKAGE}/generated-changes/patch/values.yaml.patch
+```
+
+Use the release image list as the authoritative source:
+
+```text
+longhorn/longhorn@v${LONGHORN_VERSION}/deploy/longhorn-images.txt
+```
+
+For example:
+
+```text
+v1.12.1/deploy/longhorn-images.txt
+```
+
+Update every corresponding image tag.
+
+Typical images include:
+
+```text
+longhorn-manager
+longhorn-engine
+longhorn-instance-manager
+longhorn-share-manager
+backing-image-manager
+longhorn-ui
+longhorn-cli
+csi-attacher
+csi-provisioner
+csi-resizer
+csi-snapshotter
+csi-node-driver-registrar
+livenessprobe
+support-bundle-kit
+```
+
+Check the patch:
+
+```bash
+grep -nE 'image:|tag:|repository:' \
+  ${MAIN_PACKAGE}/generated-changes/patch/values.yaml.patch
+```
+
+Then compare with:
+
+```bash
+cat <path-to-longhorn-source>/deploy/longhorn-images.txt
+```
+
+> **Release gate:** Every image in the Rancher chart must match the target Longhorn release.
+
+Do not assume that only the `longhornio/*:v${LONGHORN_VERSION}` tags changed. CSI sidecar versions can also change between releases.
+
+---
+
+# 9. Regenerate README.md.patch When Necessary
+
+Check whether the package contains:
+
+```bash
+ls ${MAIN_PACKAGE}/generated-changes/patch/
+```
+
+If:
+
+```text
+README.md.patch
+```
+
+exists, it may need to be rebased for the new upstream README.
+
+Set the previous generated Rancher chart version:
+
+```bash
+export PREVIOUS_GENERATED_CHART_VERSION=<previous-chart-version>
+```
+
+For example:
+
+```text
+109.3.2+up1.11.3
+```
+
+## 9.1 Main Longhorn README Patch
+
+Copy the new upstream README:
+
+```bash
+cp \
+  ${UPSTREAM_LONGHORN_CHART}/README.md \
+  /tmp/README.md.org
+```
+
+Copy the existing Rancher-modified README from the previous chart:
+
+```bash
+cp \
+  ${RANCHER_CHARTS_DIR}/charts/longhorn/${PREVIOUS_GENERATED_CHART_VERSION}/README.md \
+  /tmp/README.md.mod
+```
+
+Generate the patch:
+
+```bash
+diff -Naur \
+  /tmp/README.md.org \
+  /tmp/README.md.mod \
+  > /tmp/README.md.patch
+```
+
+Review:
+
+```bash
+less /tmp/README.md.patch
+```
+
+The patch header must match the Rancher chart-build working paths:
+
+```diff
+--- charts-original/README.md
++++ charts/README.md
+```
+
+Replace incorrect temporary paths in the generated diff.
+
+Then:
+
+```bash
+cp \
+  /tmp/README.md.patch \
+  ${MAIN_PACKAGE}/generated-changes/patch/README.md.patch
+```
+
+## 9.2 longhorn-crd README Patch
+
+Again use the upstream Longhorn README:
+
+```bash
+cp \
+  ${UPSTREAM_LONGHORN_CHART}/README.md \
+  /tmp/README.md.org
+```
+
+Use the previous Rancher CRD README:
+
+```bash
+cp \
+  ${RANCHER_CHARTS_DIR}/charts/longhorn-crd/${PREVIOUS_GENERATED_CHART_VERSION}/README.md \
+  /tmp/README.md.mod
+```
+
+Generate:
+
+```bash
+diff -Naur \
+  /tmp/README.md.org \
+  /tmp/README.md.mod \
+  > /tmp/README.md-crd.patch
+```
+
+Correct the header:
+
+```diff
+--- charts-original/README.md
++++ charts/README.md
+```
+
+Copy:
+
+```bash
+cp \
+  /tmp/README.md-crd.patch \
+  ${CRD_PACKAGE}/generated-changes/patch/README.md.patch
+```
+
+Review both patches before continuing.
+
+If the package did not previously use `README.md.patch`, do not add one automatically without understanding why.
+
+---
+
+# 10. Refresh CRD Package Exclusions
+
+The `longhorn-crd` chart is generated from the same upstream Longhorn chart, but most non-CRD content must be excluded.
+
+At minimum, refresh:
+
+```text
+questions.yaml
+values.yaml
+```
+
+from the new upstream chart.
+
+```bash
+cp \
+  ${UPSTREAM_LONGHORN_CHART}/questions.yaml \
+  ${CRD_PACKAGE}/generated-changes/exclude/
+```
+
+```bash
+cp \
+  ${UPSTREAM_LONGHORN_CHART}/values.yaml \
+  ${CRD_PACKAGE}/generated-changes/exclude/
+```
+
+Review all existing exclusions:
+
+```bash
+find \
+  ${CRD_PACKAGE}/generated-changes/exclude \
+  -type f \
+  | sort
+```
+
+If upstream added a new template that must not be part of `longhorn-crd`, add it to the exclusion set.
+
+Do not assume that the previous release's exclusions remain complete.
+
+---
+
+# 11. Refresh the Main Chart CRD Exclusion
+
+This is a mandatory step.
+
+The main Rancher `longhorn` chart does not install Longhorn CRDs directly. The CRDs are separated into the `longhorn-crd` chart.
+
+Therefore refresh:
+
+```text
+${MAIN_PACKAGE}/generated-changes/exclude/templates/crds.yaml
+```
+
+from the target upstream Longhorn chart:
+
+```bash
+cp \
+  ${UPSTREAM_LONGHORN_CHART}/templates/crds.yaml \
+  ${MAIN_PACKAGE}/generated-changes/exclude/templates/crds.yaml
+```
+
+This guarantees that the excluded CRD manifest represents the target Longhorn release, not the previous release.
+
+Review:
+
+```bash
+git diff -- \
+  ${MAIN_PACKAGE}/generated-changes/exclude/templates/crds.yaml
+```
+
+Pay particular attention to:
+
+* Newly introduced CRDs
+* Removed CRDs
+* New versions
+* Schema changes
+
+---
+
+# 12. Synchronize userroles.yaml With clusterroles.yaml
+
+Review the target upstream Longhorn chart:
+
+```text
+templates/clusterroles.yaml
+```
+
+and compare its Longhorn API resources with:
+
+```text
+${MAIN_PACKAGE}/generated-changes/overlay/templates/userroles.yaml
+```
+
+The Rancher overlay provides aggregate roles such as:
+
+```text
+longhorn-admin
+longhorn-edit
+longhorn-view
+```
+
+These roles explicitly list Longhorn resources.
+
+Therefore, whenever Longhorn introduces a new CRD/resource, the Rancher aggregate roles must be reviewed.
+
+Open the upstream resources:
+
+```bash
+grep -nE 'apiGroups:|resources:|verbs:' \
+  ${UPSTREAM_LONGHORN_CHART}/templates/clusterroles.yaml
+```
+
+Review the Rancher overlay:
+
+```bash
+grep -nE 'apiGroups:|resources:|verbs:' \
+  ${MAIN_PACKAGE}/generated-changes/overlay/templates/userroles.yaml
+```
+
+For newly introduced Longhorn resources, determine whether they need to be added to:
+
+```text
+longhorn-admin
+longhorn-edit
+longhorn-view
+```
+
+Include status subresources when appropriate:
+
+```text
+<resource>
+<resource>/status
+```
+
+Example pattern:
+
+```yaml
+resources:
+  - volumes
+  - volumes/status
+  - replicas
+  - replicas/status
+```
+
+Do not blindly copy every upstream ClusterRole rule.
+
+The goal is to keep Rancher's aggregate user roles aligned with the Longhorn resource model and intended permissions.
+
+---
+
+# 13. Synchronize validate-install-crd.yaml With crds.yaml
+
+This is a **mandatory release gate** added to prevent the previous missing-CRD problem.
+
+The source to review is:
+
+```text
+${MAIN_PACKAGE}/generated-changes/exclude/templates/crds.yaml
+```
+
+The validation overlay is:
+
+```text
+${MAIN_PACKAGE}/generated-changes/overlay/templates/validate-install-crd.yaml
+```
+
+`validate-install-crd.yaml` contains an explicit list similar to:
+
+```yaml
+# {{- set $found "longhorn.io/v1beta2/BackingImage" false -}}
+# {{- set $found "longhorn.io/v1beta2/Backup" false -}}
+# {{- set $found "longhorn.io/v1beta2/BackupTarget" false -}}
+...
+```
+
+If a new CRD was introduced in the target Longhorn release, add the corresponding API kind.
+
+For example, if a new CRD has:
+
+```yaml
+spec:
+  group: longhorn.io
+  names:
+    kind: ExampleResource
+```
+
+then the validation overlay needs the appropriate entry, for example:
+
+```yaml
+# {{- set $found "longhorn.io/v1beta2/ExampleResource" false -}}
+```
+
+Use the actual API version defined by the release.
+
+Do not copy the example literally.
+
+## 13.1 Extract Expected CRD Kinds
+
+Run:
+
+```bash
+CRDS_FILE=${MAIN_PACKAGE}/generated-changes/exclude/templates/crds.yaml
+
+awk '
+  /^  names:$/ {
+    in_names=1
+    next
+  }
+
+  in_names && /^    kind:/ {
+    print $2
+    in_names=0
+  }
+' "${CRDS_FILE}" \
+  | sort -u \
+  > /tmp/longhorn-expected-crds
+```
+
+Review:
+
+```bash
+cat /tmp/longhorn-expected-crds
+```
+
+## 13.2 Extract Validated CRD Kinds
+
+```bash
+VALIDATION_FILE=${MAIN_PACKAGE}/generated-changes/overlay/templates/validate-install-crd.yaml
+
+grep -oE 'longhorn\.io/v1beta[0-9]+/[A-Za-z0-9]+' \
+  "${VALIDATION_FILE}" \
+  | awk -F/ '{print $3}' \
+  | sort -u \
+  > /tmp/longhorn-validated-crds
+```
+
+Review:
+
+```bash
+cat /tmp/longhorn-validated-crds
+```
+
+## 13.3 Find Missing CRDs
+
+```bash
+comm -23 \
+  /tmp/longhorn-expected-crds \
+  /tmp/longhorn-validated-crds
+```
+
+Expected output:
+
+```text
+<empty>
+```
+
+If a resource is displayed, it exists in `crds.yaml` but is missing from `validate-install-crd.yaml`.
+
+Do not proceed until every newly introduced required CRD has been reviewed and added.
+
+Also check unexpected validation entries:
+
+```bash
+comm -13 \
+  /tmp/longhorn-expected-crds \
+  /tmp/longhorn-validated-crds
+```
+
+A historical validation entry may sometimes be intentional for upgrade compatibility, so do not automatically delete entries from this output.
+
+## 13.4 Mandatory CRD Review Rule
+
+Whenever:
+
+```text
+templates/crds.yaml
+```
+
+changes upstream, always review:
+
+```text
+generated-changes/exclude/templates/crds.yaml
+generated-changes/overlay/templates/validate-install-crd.yaml
+generated-changes/overlay/templates/userroles.yaml
+```
+
+This should be treated as one logical release task.
+
+---
+
+# 14. Search Again for Stale Values
+
+Before running `make prepare`, search the new packages again.
+
+```bash
+grep -Rni "v${PREVIOUS_LONGHORN_SERIES}" \
+  ${MAIN_PACKAGE} \
+  ${CRD_PACKAGE}
+```
+
+Use the actual previous full version as well:
+
+```bash
+grep -Rni "<PREVIOUS_LONGHORN_VERSION>" \
+  ${MAIN_PACKAGE} \
+  ${CRD_PACKAGE}
+```
+
+Review all matches.
+
+At this point the package definitions should represent the target release.
+
+---
+
+# 15. Update release.yaml
+
+Review the target branch's:
+
+```text
+release.yaml
+```
+
+Find the existing Longhorn entries.
+
+```bash
+grep -n "longhorn" release.yaml
+```
+
+Update or add the target generated versions according to the structure already used by the target Rancher branch.
+
+Both charts must be considered:
+
+```text
+longhorn
+longhorn-crd
+```
+
+Use:
+
+```text
+${GENERATED_CHART_VERSION}
+```
+
+Example:
+
+```text
+109.4.0+up1.12.1
+```
+
+Do not copy the `release.yaml` values from another Rancher branch without checking its version prefix.
+
+Review:
+
+```bash
+git diff -- release.yaml
+```
+
+---
+
+# 16. Prepare the Main and CRD Charts
+
+Run `prepare` for both packages.
+
+Main:
+
+```bash
+export CHARTS_ACTION=prepare
+
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+CRD:
+
+```bash
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+Or together:
+
+```bash
+export CHARTS_ACTION=prepare
+
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION} && \
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+`make prepare` creates the working charts by applying:
+
+* Upstream chart
+* Exclusions
+* Patches
+* Overlays
+
+If `make prepare` fails, do not immediately modify generated output.
+
+Identify which patch/exclusion/overlay no longer applies to the new upstream chart.
+
+---
+
+# 17. Review the Prepared Working Charts
+
+After `make prepare`, inspect the generated working directories.
+
+For the main package:
+
+```bash
+find \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/charts \
+  -maxdepth 2 \
+  -type f \
+  | sort
+```
+
+For the CRD package:
+
+```bash
+find \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/charts \
+  -maxdepth 2 \
+  -type f \
+  | sort
+```
+
+Verify the main chart:
+
+```bash
+grep -E '^version:|^appVersion:' \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/charts/Chart.yaml
+```
+
+Verify CRD chart metadata:
+
+```bash
+grep -E '^name:|^version:|^appVersion:' \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/charts/Chart.yaml
+```
+
+Verify image values:
+
+```bash
+grep -RniE 'repository:|tag:' \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/charts/values.yaml
+```
+
+Compare them again with `longhorn-images.txt`.
+
+---
+
+# 18. Verify CRD Separation After prepare
+
+The main chart must not independently install the CRDs delegated to `longhorn-crd`.
+
+Check the main working chart:
+
+```bash
+find \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/charts/templates \
+  -name 'crds.yaml' \
+  -print
+```
+
+Review the CRD working chart:
+
+```bash
+find \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/charts/templates \
+  -type f \
+  | sort
+```
+
+Render it:
+
+```bash
+helm template longhorn-crd \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/charts \
+  --namespace longhorn-system \
+  > /tmp/longhorn-crd-rendered.yaml
+```
+
+List rendered CRDs:
+
+```bash
+grep -A6 '^kind: CustomResourceDefinition$' \
+  /tmp/longhorn-crd-rendered.yaml \
+  | grep 'name: .*\.longhorn\.io'
+```
+
+A newly introduced CRD must be present here.
+
+---
+
+# 19. Review Rancher User Roles After prepare
+
+Render the main chart:
+
+```bash
+helm template longhorn \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/charts \
+  --namespace longhorn-system \
+  > /tmp/longhorn-rendered.yaml
+```
+
+Review the aggregate roles:
+
+```bash
+grep -n -A40 'name: "longhorn-admin"' \
+  /tmp/longhorn-rendered.yaml
+
+grep -n -A40 'name: "longhorn-edit"' \
+  /tmp/longhorn-rendered.yaml
+
+grep -n -A40 'name: "longhorn-view"' \
+  /tmp/longhorn-rendered.yaml
+```
+
+Confirm new Longhorn resources are included where required.
+
+---
+
+# 20. Review Git State Before Patch
+
+Run:
+
+```bash
+git status
+```
+
+Then:
+
+```bash
+git diff
+```
+
+Review specifically:
+
+```bash
+git diff -- packages/longhorn
+```
+
+At this stage, manually created or modified `generated-changes` should be visible.
+
+---
+
+# 21. Commit the Preparation Baseline
+
+Stage the package directories:
+
+```bash
+git add \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/
+```
+
+If `release.yaml` was intentionally updated at this stage:
+
+```bash
+git add release.yaml
+```
+
+Review:
+
+```bash
+git diff --cached
+```
+
+Commit:
+
+```bash
+git commit -s
+```
+
+Recommended commit message:
+
+```text
+make prepare/patch
+
+release Longhorn v1.12.1 into Rancher 2.15
+
+Longhorn #13505
+```
+
+> `make prepare/patch` above is the **commit subject**, not a Make command.
+
+Do not run:
+
+```text
+make prepare/patch
+```
+
+as a shell command unless the repository explicitly provides such a target.
+
+---
+
+# 22. Generate/Refresh Patches
+
+Now run the patch operation for both packages.
+
+```bash
+export CHARTS_ACTION=patch
+```
+
+Main:
+
+```bash
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+CRD:
+
+```bash
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+Together:
+
+```bash
+export CHARTS_ACTION=patch
+
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION} && \
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+Review what changed:
+
+```bash
+git status
+git diff -- packages/longhorn
+```
+
+Pay special attention to:
+
+```text
+Chart.yaml.patch
+values.yaml.patch
+README.md.patch
+exclude/templates/crds.yaml
+overlay/templates/userroles.yaml
+overlay/templates/validate-install-crd.yaml
+```
+
+Amend the preparation commit:
+
+```bash
+git add packages/longhorn
+git commit --amend -s --no-edit --date="$(date -R)"
+```
+
+If other intended tracked files changed:
+
+```bash
+git add <files>
+git commit --amend -s --no-edit --date="$(date -R)"
+```
+
+---
+
+# 23. Clean and Re-prepare as a Reproducibility Test
+
+After patch generation, it is useful to make sure that the package can be reconstructed cleanly.
+
+Run the package clean operation according to the repository workflow.
+
+Then run `prepare` again:
+
+```bash
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make prepare
+
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make prepare
+```
+
+If the second `make prepare` succeeds and produces the intended chart, the `generated-changes` are reproducible.
+
+> Never run `make clean` before saving working-chart changes with `make patch`.
+
+---
+
+# 24. Generate the Final Rancher Charts
+
+Run the chart generation action.
+
+```bash
+export CHARTS_ACTION=charts
+```
+
+Main:
+
+```bash
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+CRD:
+
+```bash
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+Together:
+
+```bash
+export CHARTS_ACTION=charts
+
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION} && \
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ \
+  make ${CHARTS_ACTION}
+```
+
+This should generate artifacts similar to:
+
+```text
+assets/longhorn/longhorn-${GENERATED_CHART_VERSION}.tgz
+
+assets/longhorn-crd/longhorn-crd-${GENERATED_CHART_VERSION}.tgz
+
+charts/longhorn/${GENERATED_CHART_VERSION}/
+
+charts/longhorn-crd/${GENERATED_CHART_VERSION}/
+```
+
+For example:
+
+```text
+assets/longhorn/longhorn-109.4.0+up1.12.1.tgz
+
+assets/longhorn-crd/longhorn-crd-109.4.0+up1.12.1.tgz
+
+charts/longhorn/109.4.0+up1.12.1/
+
+charts/longhorn-crd/109.4.0+up1.12.1/
+```
+
+Other generated metadata may also change, such as:
+
+```text
+index.yaml
+release.yaml
+```
+
+depending on the branch/build process.
+
+---
+
+# 25. Validate the Generated Chart Contents
+
+Check:
+
+```bash
+git status
+git diff --stat
+```
+
+Inspect main generated metadata:
+
+```bash
+cat \
+  charts/longhorn/${GENERATED_CHART_VERSION}/Chart.yaml
+```
+
+Inspect CRD generated metadata:
+
+```bash
+cat \
+  charts/longhorn-crd/${GENERATED_CHART_VERSION}/Chart.yaml
+```
+
+Verify:
+
+```text
+appVersion: v1.12.1
+version: 109.4.0+up1.12.1
+```
+
+or the appropriate target values.
+
+---
+
+# 26. Verify Images in the Generated Chart
+
+Search generated values:
+
+```bash
+grep -RniE 'repository:|tag:' \
+  charts/longhorn/${GENERATED_CHART_VERSION}/values.yaml
+```
+
+Compare with:
+
+```text
+deploy/longhorn-images.txt
+```
+
+The image validation should happen twice:
+
+1. Before `make charts` in `values.yaml.patch`.
+2. After `make charts` in the actual generated chart.
+
+This prevents a patch error from silently producing incorrect final image tags.
+
+---
+
+# 27. Verify Generated CRDs
+
+Render the final CRD chart:
+
+```bash
+helm template longhorn-crd \
+  charts/longhorn-crd/${GENERATED_CHART_VERSION} \
+  --namespace longhorn-system \
+  > /tmp/final-longhorn-crd.yaml
+```
+
+List all CRDs:
+
+```bash
+grep -A6 '^kind: CustomResourceDefinition$' \
+  /tmp/final-longhorn-crd.yaml \
+  | grep 'name: .*\.longhorn\.io'
+```
+
+Make sure newly introduced CRDs are present.
+
+If a new CRD was added for this Longhorn release, explicitly verify it:
+
+```bash
+grep '<NEW_CRD_NAME>.longhorn.io' \
+  /tmp/final-longhorn-crd.yaml
+```
+
+---
+
+# 28. Verify validate-install-crd.yaml in Final Chart
+
+Check:
+
+```bash
+grep -n 'longhorn.io/' \
+  charts/longhorn/${GENERATED_CHART_VERSION}/templates/validate-install-crd.yaml
+```
+
+Confirm every newly introduced CRD kind is represented.
+
+This validation must be done on the **final generated chart**, not only on `generated-changes`.
+
+---
+
+# 29. Verify userroles.yaml in Final Chart
+
+Check:
+
+```bash
+grep -n -A40 'name: "longhorn-admin"' \
+  charts/longhorn/${GENERATED_CHART_VERSION}/templates/userroles.yaml
+```
+
+Also verify:
+
+```text
+longhorn-edit
+longhorn-view
+```
+
+Make sure newly introduced Longhorn resources are present where appropriate.
+
+---
+
+# 30. Run Helm Lint and Render Checks
+
+Run:
+
+```bash
+helm lint \
+  charts/longhorn/${GENERATED_CHART_VERSION}
+```
+
+Run:
+
+```bash
+helm lint \
+  charts/longhorn-crd/${GENERATED_CHART_VERSION}
+```
+
+Render both:
+
+```bash
+helm template longhorn \
+  charts/longhorn/${GENERATED_CHART_VERSION} \
+  --namespace longhorn-system \
+  > /tmp/final-longhorn.yaml
+```
+
+```bash
+helm template longhorn-crd \
+  charts/longhorn-crd/${GENERATED_CHART_VERSION} \
+  --namespace longhorn-system \
+  > /tmp/final-longhorn-crd.yaml
+```
+
+Investigate rendering errors before creating the PR.
+
+---
+
+# 31. Run Repository Validation
+
+Run:
 
 ```bash
 make validate
 ```
 
-Fix any validation / `release.yaml` issues before pushing.
-
-### 2.8 Commits
-
-Preferred split (matches existing Longhorn PRs):
-
-1. **`make prepare/patch`** — `package.yaml` + `generated-changes/` (+ working charts if committed by your flow)
-2. **`make charts`** — `assets/`, `charts/`, `index.yaml`, `release.yaml`
-
-Example messages:
+If validation changes or requests changes to:
 
 ```text
-make prepare/patch
-
-release Longhorn v1.12.1 into Rancher 2.12
-Longhorn 13505
-
-Signed-off-by: Your Name <you@suse.com>
+release.yaml
+index.yaml
 ```
+
+review those changes rather than blindly committing them.
+
+Then rerun:
+
+```bash
+make validate
+```
+
+until validation succeeds.
+
+---
+
+# 32. Commit the Generated Charts
+
+Stage only the intended generated output.
+
+For example:
+
+```bash
+git add \
+  assets/longhorn/longhorn-${GENERATED_CHART_VERSION}.tgz \
+  assets/longhorn-crd/longhorn-crd-${GENERATED_CHART_VERSION}.tgz \
+  charts/longhorn/${GENERATED_CHART_VERSION}/ \
+  charts/longhorn-crd/${GENERATED_CHART_VERSION}/
+```
+
+Also stage expected generated metadata:
+
+```bash
+git add index.yaml
+```
+
+And, if changed intentionally:
+
+```bash
+git add release.yaml
+```
+
+Review:
+
+```bash
+git diff --cached --stat
+git diff --cached
+```
+
+Then:
+
+```bash
+git commit -s
+```
+
+Recommended commit message:
 
 ```text
 make charts
 
-release Longhorn v1.12.1 into Rancher 2.12
-Longhorn 13505
+release Longhorn v1.12.1 into Rancher 2.15
 
-Signed-off-by: Your Name <you@suse.com>
+Longhorn #13505
 ```
 
-### 2.9 Open the PR
+> `make charts` here is also the recommended **commit subject** after the actual chart-generation command has already been run.
 
-Title pattern:
+A clean PR generally contains two logical commits:
 
 ```text
-[dev-v2.12] longhorn 107.4.0+up1.12.1 add
+1. make prepare/patch
+2. make charts
 ```
 
-Body pattern:
+---
 
-```text
-Release Longhorn v1.12.1 into Rancher 2.12
+# 33. Final Stale-Version Check
 
-Longhorn https://github.com/longhorn/longhorn/issues/<RELEASE-ISSUE>
+Before pushing:
 
-Signed-off-by: ...
-
-cc @innobead @derekbit @rebeccazzzz @roger-ryao @chriscchien
-
-Image mirroring:
-https://github.com/rancher/artifact-mirror/pull/<N>
+```bash
+grep -Rni "<PREVIOUS_LONGHORN_VERSION>" \
+  packages/longhorn/longhorn/longhorn-${LONGHORN_SERIES} \
+  packages/longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}
 ```
 
-Request review from Longhorn maintainers familiar with Rancher charts. Ensure **Build / Validate** is green.
+Also check the generated output:
 
-Repeat for each active branch (adjust branch name, prefix, and `catalog.cattle.io/rancher-version`).
+```bash
+grep -Rni "<PREVIOUS_LONGHORN_VERSION>" \
+  charts/longhorn/${GENERATED_CHART_VERSION} \
+  charts/longhorn-crd/${GENERATED_CHART_VERSION}
+```
 
-Reference PRs for v1.12.1:
+Review every remaining occurrence.
 
-- [charts#8647](https://github.com/rancher/charts/pull/8647) — `dev-v2.12`
-- [charts#8643](https://github.com/rancher/charts/pull/8643) — `dev-v2.13`
-- [charts#8626](https://github.com/rancher/charts/pull/8626) — `dev-v2.14`
-- [charts#8607](https://github.com/rancher/charts/pull/8607) — `dev-v2.15`
+---
 
-## Step 3 — QA
+# 34. Final Diff Review
 
-On a Rancher Manager version matching the chart line (e.g. Rancher `v2.12.x` for `107.*`):
+Run:
 
-- [ ] Fresh install of the new `longhorn` chart from Apps & Marketplace (or the PR chart repo if testing pre-merge)
-- [ ] Uninstall
-- [ ] Upgrade from the previous Marketplace Longhorn chart on that line (e.g. `107.3.2+up1.11.3` → `107.4.0+up1.12.1`)
+```bash
+git status
+```
 
-Post results on the charts PR (same checklist style as prior releases). Get QA sign-off before release scheduling.
-
-## Step 4 — Release to Marketplace
-
-After merge to `dev-v2.X`:
-
-1. Request an Out-of-Band (or batch) charts release in `team-rancher-release-coordination`, including exact versions:
-
-   ```text
-   Charts and Date to be released:
-   Specific versions to be released:
-   - 107.4.0+up1.12.1
-   - 107.4.0+up1.12.1   # longhorn-crd
-   ```
-
-2. Follow the Rancher [OOB / release wiki](https://github.com/rancher/charts/wiki): release team opens forward-port / release PRs from `dev` to the production release branches.
-3. Confirm the chart appears in Apps & Marketplace for that Rancher version.
-
-## Step 5 — Close the Longhorn RELEASE checklist
-
-On the Longhorn RELEASE issue, complete the **Rancher Charts** section, for example:
-
-- [ ] Prepare Rancher Chart on active `rancher/charts` branches
-- [ ] `rancher/artifact-mirror` (or legacy image-mirror) update
-- [ ] Verify install & upgrade
-
-## Checklist (copy/paste)
+Expected:
 
 ```text
-## Pre
-- [ ] longhorn/charts commit SHA for vX.Y.Z noted
-- [ ] Active Rancher dev-v2.X branches identified
+working tree clean
+```
+
+Review commits:
+
+```bash
+git log --oneline -5
+```
+
+Expected structure:
+
+```text
+<sha> make charts
+<sha> make prepare/patch
+```
+
+Compare against upstream:
+
+```bash
+git diff \
+  upstream/${RANCHER_BRANCH}...HEAD \
+  --stat
+```
+
+Then:
+
+```bash
+git diff \
+  upstream/${RANCHER_BRANCH}...HEAD
+```
+
+Verify no unrelated charts or packages changed.
+
+---
+
+# 35. Push the Branch
+
+Push:
+
+```bash
+git push -u origin \
+  ${RANCHER_BRANCH}-lh-${LONGHORN_VERSION}
+```
+
+Example:
+
+```bash
+git push -u origin dev-v2.15-lh-1.12.1
+```
+
+---
+
+# 36. Create the rancher/charts Pull Request
+
+Create the PR against:
+
+```text
+rancher/charts:${RANCHER_BRANCH}
+```
+
+Recommended title:
+
+```text
+[dev-v2.15] longhorn 109.4.0+up1.12.1 add
+```
+
+Use the actual target branch and generated chart version.
+
+Example PR description:
+
+```markdown
+Release Longhorn v1.12.1 into Rancher 2.15.
+
+Longhorn:
+longhorn/longhorn#13505
+
+Image mirror:
+rancher/artifact-mirror#<PR_NUMBER>
+
+### Validation
+
+- [x] Longhorn and Longhorn CRD package metadata updated
+- [x] Image versions verified against `deploy/longhorn-images.txt`
+- [x] `README.md.patch` reviewed
+- [x] CRD chart exclusions reviewed
+- [x] `userroles.yaml` reviewed against upstream `clusterroles.yaml`
+- [x] `validate-install-crd.yaml` reviewed against target `crds.yaml`
+- [x] Newly introduced CRDs included
+- [x] Final CRD chart rendered successfully
+- [x] Helm lint passed
+- [x] `make validate` passed
+
+New CRDs introduced in this Longhorn release:
+
+- <CRD>, or
+- None
+
+Longhorn release issue:
+#13505
+```
+
+Add appropriate Rancher and Longhorn reviewers according to the current ownership/review process.
+
+Do not hard-code reviewer names into the permanent Wiki because ownership can change.
+
+---
+
+# 37. QA: Fresh Installation
+
+QA must verify the generated Rancher chart can be installed successfully.
+
+After installation:
+
+```bash
+helm list -n longhorn-system
+```
+
+Expected releases include:
+
+```text
+longhorn-crd
+longhorn
+```
+
+Check pods:
+
+```bash
+kubectl -n longhorn-system get pods
+```
+
+Check Longhorn CRDs:
+
+```bash
+kubectl get crd \
+  -o name \
+  | grep 'longhorn.io' \
+  | sort
+```
+
+Check Longhorn nodes:
+
+```bash
+kubectl -n longhorn-system get nodes.longhorn.io
+```
+
+Check Longhorn volumes:
+
+```bash
+kubectl -n longhorn-system get volumes.longhorn.io
+```
+
+Check Longhorn settings:
+
+```bash
+kubectl -n longhorn-system get settings.longhorn.io
+```
+
+---
+
+# 38. QA: Explicit New-CRD Test
+
+When the release introduces a new CRD, do not rely only on `kubectl get crd | grep longhorn`.
+
+Verify the specific new CRD:
+
+```bash
+kubectl get crd <new-crd-name>.longhorn.io
+```
+
+Also verify that its API is discoverable:
+
+```bash
+kubectl api-resources \
+  --api-group=longhorn.io
+```
+
+This test specifically protects against a repeat of the missing-CRD packaging issue.
+
+---
+
+# 39. QA: Functional Volume Test
+
+Create a Longhorn-backed PVC and workload.
+
+Verify:
+
+* PVC becomes Bound.
+* Volume attaches.
+* Pod mounts the volume.
+* Data can be written.
+* Data can be read.
+* Pod restart preserves data.
+* Volume detach/attach works.
+* New volume creation works.
+
+Useful checks:
+
+```bash
+kubectl get pvc
+kubectl get pv
+```
+
+```bash
+kubectl -n longhorn-system get volumes.longhorn.io
+```
+
+```bash
+kubectl -n longhorn-system get replicas.longhorn.io
+```
+
+---
+
+# 40. QA: Upgrade Test
+
+Install the previous supported Rancher Longhorn chart.
+
+Record CRDs before upgrade:
+
+```bash
+kubectl get crd \
+  -o name \
+  | grep 'longhorn.io' \
+  | sort \
+  > /tmp/crds-before
+```
+
+Create test volumes and write data.
+
+Upgrade to:
+
+```text
+${GENERATED_CHART_VERSION}
+```
+
+Record CRDs after upgrade:
+
+```bash
+kubectl get crd \
+  -o name \
+  | grep 'longhorn.io' \
+  | sort \
+  > /tmp/crds-after
+```
+
+Compare:
+
+```bash
+diff -u \
+  /tmp/crds-before \
+  /tmp/crds-after
+```
+
+For new CRDs, confirm they appear after the upgrade.
+
+Verify:
+
+```bash
+kubectl -n longhorn-system get pods
+```
+
+```bash
+kubectl -n longhorn-system get volumes.longhorn.io
+```
+
+Confirm:
+
+* Existing volumes remain healthy.
+* Existing data is intact.
+* Workloads continue functioning.
+* New volumes can be created.
+* New CRDs exist.
+* No unexpected upgrade jobs remain.
+* No components are stuck or crash-looping.
+
+For a patch release, test upgrade from the previous patch release where applicable.
+
+Also test the supported upgrade path from the last patch of the previous feature/minor release when required by the Longhorn release plan.
+
+---
+
+# 41. QA: Uninstallation
+
+Verify Longhorn can be uninstalled through the supported Rancher workflow.
+
+Check:
+
+```bash
+helm list -n longhorn-system
+```
+
+And:
+
+```bash
+kubectl -n longhorn-system get pods
+```
+
+Validate CRD behavior according to the supported Longhorn uninstall procedure.
+
+Do not manually remove resources just to make the test pass unless that action is part of the documented uninstall workflow.
+
+---
+
+# 42. Verify Final Running Images
+
+After installation:
+
+```bash
+kubectl -n longhorn-system get pods \
+  -o jsonpath='{..image}' \
+  | tr -s '[[:space:]]' '\n' \
+  | sort -u
+```
+
+Compare this list with:
+
+```text
+deploy/longhorn-images.txt
+```
+
+This verifies that:
+
+1. `values.yaml.patch` was correct.
+2. Generated Rancher values were correct.
+3. Rancher deployed the intended images.
+4. Image mirroring covered the actual running images.
+
+---
+
+# 43. Record QA Results in the PR
+
+Example:
+
+```markdown
+### QA Validation
+
+Rancher:
+v2.15.x
+
+Longhorn:
+109.4.0+up1.12.1
+
+- [x] Fresh installation
+- [x] Longhorn CRD chart installation
+- [x] All expected CRDs present
+- [x] Newly introduced CRDs present
+- [x] Volume create/attach/read/write
+- [x] Upgrade
+- [x] Existing data preserved
+- [x] New volume after upgrade
+- [x] Uninstallation
+
+Upgrade tested:
+
+<OLD_VERSION>
+->
+109.4.0+up1.12.1
+```
+
+---
+
+# 44. Repeat for Every Applicable Active Rancher Branch
+
+Do not stop after preparing only one Rancher branch.
+
+Determine all Rancher versions that should receive the Longhorn release.
+
+For each branch:
+
+```text
+dev-v2.x
+```
+
+repeat the process.
+
+The following values are branch-specific:
+
+```text
+RANCHER_BRANCH
+RANCHER_VERSION
+RANCHER_PACKAGE_VERSION
+GENERATED_CHART_VERSION
+PREVIOUS_GENERATED_CHART_VERSION
+```
+
+The following normally remain the same:
+
+```text
+LONGHORN_VERSION
+LONGHORN_TAG
+LONGHORN_SERIES
+LONGHORN_CHART_COMMIT
+RELEASE_ISSUE
+Longhorn image versions
+Longhorn CRD set
+```
+
+Use forward-porting where the Rancher Charts process supports it, but review the resulting chart independently on every branch.
+
+A successful PR in one branch does not guarantee that another branch's package version or generated chart metadata is correct.
+
+---
+
+# 45. Release Completion Criteria
+
+The Longhorn Rancher Chart task is complete only after all required pieces are done.
+
+## Image Mirror
+
+* [ ] All target Longhorn images reviewed.
+* [ ] New images added.
+* [ ] Correct tags used.
+* [ ] Mirror PR merged.
+* [ ] Mirrored images pull successfully.
+
+## Package Preparation
+
+* [ ] Correct Rancher branch.
+* [ ] Correct package directory.
+* [ ] Correct upstream Longhorn chart commit.
+* [ ] Correct branch-specific Rancher package version.
+* [ ] No unintended stale old-version values.
 
 ## Images
-- [ ] artifact-mirror PR opened / merged
-- [ ] Mirrored tags pullable
 
-## Per Rancher branch (2.12 / 2.13 / …)
-- [ ] package.yaml commit + version set (longhorn + longhorn-crd)
-- [ ] make prepare / customize / make patch / make charts
-- [ ] release.yaml lists only this PR's versions
-- [ ] make validate clean
-- [ ] PR opened; CI green; reviewers + QA notified
+* [ ] `values.yaml.patch` matches `longhorn-images.txt`.
+* [ ] Generated `values.yaml` matches `longhorn-images.txt`.
+* [ ] Deployed images match the expected release.
+
+## README
+
+* [ ] `README.md.patch` reviewed/rebased where present.
+* [ ] Main README is correct.
+* [ ] CRD README is correct.
+
+## CRD Package Exclusions
+
+* [ ] `questions.yaml` refreshed.
+* [ ] `values.yaml` refreshed.
+* [ ] Other exclusions reviewed against new upstream templates.
+
+## CRDs
+
+* [ ] Main chart `exclude/templates/crds.yaml` refreshed.
+* [ ] New CRDs identified.
+* [ ] Removed CRDs reviewed.
+* [ ] `validate-install-crd.yaml` synchronized.
+* [ ] No new CRD is missing from validation.
+* [ ] Final `longhorn-crd` chart contains every expected CRD.
+
+## RBAC
+
+* [ ] Upstream `clusterroles.yaml` reviewed.
+* [ ] `userroles.yaml` updated where required.
+* [ ] `longhorn-admin` reviewed.
+* [ ] `longhorn-edit` reviewed.
+* [ ] `longhorn-view` reviewed.
+
+## Generation
+
+* [ ] `make prepare` passes.
+* [ ] Working charts manually reviewed.
+* [ ] `make patch` passes.
+* [ ] Clean/re-prepare is reproducible.
+* [ ] `make charts` passes.
+* [ ] Helm lint passes.
+* [ ] Helm rendering passes.
+* [ ] `make validate` passes.
+
+## Git
+
+* [ ] Only expected package files changed.
+* [ ] Only expected generated charts changed.
+* [ ] No unrelated chart changes.
+* [ ] `make prepare/patch` commit exists.
+* [ ] `make charts` commit exists.
+* [ ] Working tree is clean.
 
 ## QA
-- [ ] Fresh install
-- [ ] Uninstall
-- [ ] Upgrade from previous Marketplace chart
 
-## Release
-- [ ] OOB/batch requested with exact versions
-- [ ] Live in Apps & Marketplace
-- [ ] RELEASE issue Rancher Charts checkboxes done
+* [ ] Fresh installation passes.
+* [ ] CRD chart installs correctly.
+* [ ] Main chart installs correctly.
+* [ ] All CRDs exist.
+* [ ] New CRDs explicitly verified.
+* [ ] Volume functional test passes.
+* [ ] Upgrade passes.
+* [ ] Existing data survives upgrade.
+* [ ] New volume works after upgrade.
+* [ ] Uninstallation passes.
+
+## Branch Coverage
+
+* [ ] All required active Rancher branches identified.
+* [ ] PR created for every required branch or forward-port completed.
+* [ ] Correct package version used for each branch.
+* [ ] Required PRs merged.
+
+---
+
+# 46. Common Problems
+
+## Problem: `make prepare` Fails
+
+Cause:
+
+An existing patch no longer applies to the new upstream chart.
+
+Action:
+
+1. Identify the failing patch.
+2. Compare old and new upstream files.
+3. Understand the Rancher-specific customization.
+4. Reapply it to the new working chart.
+5. Regenerate the patch with `make patch`.
+
+Do not force an old patch to apply without understanding the intended change.
+
+---
+
+## Problem: Newly Introduced CRD Is Missing
+
+Check:
+
+```text
+generated-changes/exclude/templates/crds.yaml
 ```
 
-## Policy reminders
+Then:
 
-- After Longhorn `v<x.y.0>` ships, stop releasing Rancher charts for `v<x.y-1.z>` ([Release Flow](https://github.com/longhorn/longhorn/wiki/Release-Flow)).
-- Do not target Rancher EOL or maintenance-only branches ([Release Regular Tasks](https://github.com/longhorn/longhorn/wiki/Release-Regular-Tasks)).
-- Chart generation stays largely manual by design; image mirroring is separate and automated where possible (see historical discussion in [#7023](https://github.com/longhorn/longhorn/issues/7023)).
+```text
+generated-changes/overlay/templates/validate-install-crd.yaml
+```
 
-## References
+Then render:
 
-- Example release coordination: [longhorn#13505](https://github.com/longhorn/longhorn/issues/13505)
-- Example prior chart PR + QA comment style: [rancher/charts#8114](https://github.com/rancher/charts/pull/8114)
-- Rancher charts build tooling: [rancher/charts-build-scripts](https://github.com/rancher/charts-build-scripts)
+```text
+longhorn-crd
+```
+
+Required relationship:
+
+```text
+Target upstream crds.yaml
+        |
+        v
+Main chart exclude/templates/crds.yaml
+        |
+        +------> validate-install-crd.yaml
+        |
+        +------> generated longhorn-crd chart
+```
+
+A new CRD must be accounted for in all appropriate locations.
+
+---
+
+## Problem: New CRD Exists but Rancher Users Cannot Access It
+
+Check:
+
+```text
+generated-changes/overlay/templates/userroles.yaml
+```
+
+Compare against:
+
+```text
+upstream templates/clusterroles.yaml
+```
+
+A newly introduced CRD may also require updating Rancher's aggregate:
+
+```text
+longhorn-admin
+longhorn-edit
+longhorn-view
+```
+
+roles.
+
+---
+
+## Problem: Wrong Longhorn Image Is Used
+
+Compare all three:
+
+```text
+deploy/longhorn-images.txt
+
+generated-changes/patch/values.yaml.patch
+
+charts/longhorn/<version>/values.yaml
+```
+
+Then compare with live images:
+
+```bash
+kubectl -n longhorn-system get pods \
+  -o jsonpath='{..image}' \
+  | tr -s '[[:space:]]' '\n' \
+  | sort -u
+```
+
+---
+
+## Problem: Wrong Rancher Chart Version
+
+Check:
+
+```text
+package.yaml
+```
+
+Remember:
+
+```text
+package.yaml:
+version: <RANCHER_PACKAGE_VERSION>
+```
+
+Generated:
+
+```text
+<RANCHER_PACKAGE_VERSION>+up<LONGHORN_VERSION>
+```
+
+Do not copy a package version from another Rancher branch.
+
+---
+
+## Problem: README Patch Does Not Apply
+
+Regenerate it using:
+
+```text
+new upstream README
+        vs
+previous Rancher-customized README
+```
+
+Then correct the patch headers to:
+
+```diff
+--- charts-original/README.md
++++ charts/README.md
+```
+
+---
+
+## Problem: `make clean` Deleted Working Changes
+
+Correct sequence:
+
+```text
+make prepare
+     |
+     v
+modify working chart
+     |
+     v
+make patch
+     |
+     v
+make clean
+```
+
+Never clean unsaved working-chart modifications.
+
+---
+
+# 47. Recommended Release Sequence Summary
+
+For a normal release, use this sequence:
+
+```bash
+# 1. Set variables.
+export LONGHORN_VERSION=1.12.1
+export LONGHORN_SERIES=1.12
+export RANCHER_BRANCH=dev-v2.15
+
+# 2. Clone/sync rancher/charts and create branch.
+
+# 3. Create/reuse package directories.
+
+# 4. Update package.yaml.
+
+# 5. Update Chart.yaml.patch.
+
+# 6. Update values.yaml.patch from longhorn-images.txt.
+
+# 7. Rebase README.md.patch.
+
+# 8. Refresh CRD package exclusions.
+
+# 9. Refresh main exclude/templates/crds.yaml.
+
+# 10. Synchronize userroles.yaml.
+
+# 11. Synchronize validate-install-crd.yaml.
+
+# 12. Update release.yaml.
+
+# 13. Search for stale old versions.
+
+# 14. Prepare.
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ make prepare
+
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ make prepare
+
+# 15. Review working charts.
+
+# 16. Commit preparation baseline.
+git add packages/longhorn release.yaml
+git commit -s
+# Subject: make prepare/patch
+
+# 17. Patch.
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ make patch
+
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ make patch
+
+# 18. Amend preparation commit.
+git add packages/longhorn
+git commit --amend -s --no-edit --date="$(date -R)"
+
+# 19. Re-prepare/review if necessary.
+
+# 20. Generate charts.
+PACKAGE=longhorn/longhorn/longhorn-${LONGHORN_SERIES}/ make charts
+
+PACKAGE=longhorn/longhorn-crd/longhorn-${LONGHORN_SERIES}/ make charts
+
+# 21. Validate.
+make validate
+
+# 22. Review generated charts and CRDs.
+
+# 23. Commit generated assets.
+git add assets/longhorn assets/longhorn-crd
+git add charts/longhorn charts/longhorn-crd
+git add index.yaml release.yaml
+
+git commit -s
+# Subject: make charts
+
+# 24. Final review.
+git status
+git diff upstream/${RANCHER_BRANCH}...HEAD --stat
+
+# 25. Push.
+git push -u origin ${RANCHER_BRANCH}-lh-${LONGHORN_VERSION}
+```
+
+---
+
+# 48. Key Rules to Remember
+
+### Rule 1 — Images
+
+Always derive target image versions from:
+
+```text
+deploy/longhorn-images.txt
+```
+
+Never only replace `v1.x.y` tags by search-and-replace.
+
+### Rule 2 — Rancher Versioning
+
+The Rancher package version is branch-specific.
+
+Never copy a `109.x` package version into another Rancher branch without verifying that branch's versioning.
+
+### Rule 3 — CRDs
+
+Whenever upstream:
+
+```text
+templates/crds.yaml
+```
+
+changes, review all three:
+
+```text
+generated-changes/exclude/templates/crds.yaml
+
+generated-changes/overlay/templates/validate-install-crd.yaml
+
+generated-changes/overlay/templates/userroles.yaml
+```
+
+### Rule 4 — RBAC
+
+A new Longhorn CRD can also mean a new Rancher RBAC resource.
+
+Always compare:
+
+```text
+upstream templates/clusterroles.yaml
+```
+
+with:
+
+```text
+overlay/templates/userroles.yaml
+```
+
+### Rule 5 — Generated Output
+
+Do not trust package preparation alone.
+
+Always verify the final:
+
+```text
+charts/longhorn/<version>/
+charts/longhorn-crd/<version>/
+```
+
+### Rule 6 — Reproducibility
+
+The package should be reproducible from:
+
+```text
+upstream chart
++
+generated-changes
+```
+
+A clean `make prepare` should reconstruct the intended Rancher chart.
+
+### Rule 7 — QA
+
+A successful Helm render is not enough.
+
+At minimum verify:
+
+```text
+fresh install
+CRDs
+volume operation
+upgrade
+uninstall
+running images
+```
+
+### Rule 8 — Active Branches
+
+Preparing one Rancher branch does not complete the Longhorn Rancher Chart release.
+
+Repeat or forward-port the release to every applicable active Rancher branch.
