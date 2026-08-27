@@ -13,7 +13,6 @@
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
-   - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
 1. [Support Age-Based Retention for Recurring Jobs](https://github.com/longhorn/longhorn/issues/12060).
 1. [Volume Group Snapshot](https://github.com/longhorn/longhorn/issues/13349)
 1. [Support IPv4/IPv6 Dual-Stack](https://github.com/longhorn/longhorn/issues/13050)
@@ -23,6 +22,7 @@
 ## Longhorn v1.14 (Jan 2027)
 1. V2 Data Engine
    - Strict-Local Volume 
+   - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
    - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
 1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
