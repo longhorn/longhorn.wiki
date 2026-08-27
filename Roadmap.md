@@ -16,7 +16,6 @@
    - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
 1. [Support Age-Based Retention for Recurring Jobs](https://github.com/longhorn/longhorn/issues/12060).
 1. [Volume Group Snapshot](https://github.com/longhorn/longhorn/issues/13349)
-1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 1. [Support IPv4/IPv6 Dual-Stack](https://github.com/longhorn/longhorn/issues/13050)
 
 # Planned Releases
@@ -29,6 +28,7 @@
 1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
 1. [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
+1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 
 ## Longhorn v1.15 (May 2027)
 1. RWX Volume
