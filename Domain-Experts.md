@@ -5,7 +5,7 @@
 | Domain                                   | Experts                                         |
 |------------------------------------------|-------------------------------------------------|
 | Install & Upgrade & Component Deployment | All                                             |
-| Kubernetes Cluster/Node operations       | **Phan, Raphanus, James**                       |
+| Kubernetes Cluster/Node operations       | **@PhanLe1010, @COLDTURNIP, @mantissahz**       |
 | Volume Core Functions - v1 data engine   | All (primary: **Shuo, Phan, Chinya, Raphanus**) |
 | Volume Core Functions - v2 data engine   | **Derek, Shuo, Damiano, Chinya, Phan**          |
 | Share Manager                            | **Raphanus**, Derek                             |
