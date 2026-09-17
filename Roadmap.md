@@ -13,9 +13,10 @@
 ## Longhorn v1.13 (Sep 2026)
 1. V2 Data Engine
    - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
+   - [Full Interrupt Mode for V2 Data Engine](https://github.com/longhorn/longhorn/issues/11662)
 1. [Support Age-Based Retention for Recurring Jobs](https://github.com/longhorn/longhorn/issues/12060).
 1. [Volume Group Snapshot](https://github.com/longhorn/longhorn/issues/13349)
-1. [Support IPv4/IPv6 Dual-Stack](https://github.com/longhorn/longhorn/issues/13050)
+
 
 # Planned Releases
 
