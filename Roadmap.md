@@ -27,7 +27,7 @@
 
 ## Longhorn v1.15 (May 2027)
 1. V2 Data Engine
-  - [RDMA Transport Support](https://github.com/longhorn/longhorn/issues/13402)
+   - [RDMA Transport Support](https://github.com/longhorn/longhorn/issues/13402)
 2. [Sharding Storage - Preview](https://github.com/longhorn/longhorn/issues/12822)
 3. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 4. [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)
