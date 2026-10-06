@@ -25,16 +25,13 @@
 
 # Planned Releases
 
-
-
 ## Longhorn v1.15 (May 2027)
 1. V2 Data Engine
+  - [RDMA Transport Support](https://github.com/longhorn/longhorn/issues/13402)
+2. [Sharding Storage - Preview](https://github.com/longhorn/longhorn/issues/12822)
+3. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+4. [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)
+5. [Storage Topology-Aware Scheduling of Replicas](https://github.com/longhorn/longhorn/issues/1790)
+6. [Support ReadOnlyMany Access Mode](https://github.com/longhorn/longhorn/issues/5041)
 
-   - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
-1. RWX Volume
-   - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
-1. AccessMode Supportability
-   - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
-1. [Restoring volume from single replica](https://github.com/longhorn/longhorn/issues/469)
-1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
+## Longhorn v1.16 (Sep 2027)
