@@ -31,7 +31,6 @@
 - `strict-local` Data Engine - GA
 - [Sharding Storage - Preview](https://github.com/longhorn/longhorn/issues/12822)
 - [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
-- [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)
 - [Storage Topology-Aware Scheduling of Replicas](https://github.com/longhorn/longhorn/issues/1790)
 - [Support ReadOnlyMany Access Mode](https://github.com/longhorn/longhorn/issues/5041)
 
@@ -41,3 +40,4 @@
 - [RWX Volume Performance Enhancement](https://github.com/longhorn/longhorn/issues/13330)
 - [Support Resource Constraints for Longhorn Components](https://github.com/longhorn/longhorn/issues/8332)
 - [Replica scheduling Enhancement](https://github.com/longhorn/longhorn/issues/5149)
+- [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)
