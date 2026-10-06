@@ -14,20 +14,21 @@
 
 - V2 Data Engine
    - [Support IO Control and Throttle for V2 Volumes](https://github.com/longhorn/longhorn/issues/9265)
-- `strict-local` Data Engine - Experimental
+- [`strict-local` Data Engine - Prview](https://github.com/longhorn/longhorn/issues/13481)
 - [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
 - [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
 - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 - [Support SCSI-3/NVMe Persistent Reservation](https://github.com/longhorn/longhorn/issues/12055)
 - [Securely Erase Data when Deleting Volumes, Trim FS volume](https://github.com/longhorn/longhorn/issues/7699)
 - [Support Configuring IP Stack in Dual-Stack Setup](https://github.com/longhorn/longhorn/issues/13050)
-
+- [MCP Server](https://github.com/longhorn/longhorn/issues/14040)
 
 # Planned Releases
 
 ## Longhorn v1.15 (May 2027)
 - V2 Data Engine
    - [RDMA Transport Support](https://github.com/longhorn/longhorn/issues/13402)
+- `strict-local` Data Engine - GA
 - [Sharding Storage - Preview](https://github.com/longhorn/longhorn/issues/12822)
 - [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 - [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)
@@ -35,3 +36,8 @@
 - [Support ReadOnlyMany Access Mode](https://github.com/longhorn/longhorn/issues/5041)
 
 ## Longhorn v1.16 (Sep 2027)
+- Sharding Storage - GA
+- Object Storage - Experimental
+- [RWX Volume Performance Enhancement](https://github.com/longhorn/longhorn/issues/13330)
+- [Support Resource Constraints for Longhorn Components](https://github.com/longhorn/longhorn/issues/8332)
+- [Replica scheduling Enhancement](https://github.com/longhorn/longhorn/issues/5149)
