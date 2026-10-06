@@ -20,7 +20,7 @@
 - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
 - [Support SCSI-3/NVMe Persistent Reservation](https://github.com/longhorn/longhorn/issues/12055)
 - [Securely Erase Data when Deleting Volumes, Trim FS volume](https://github.com/longhorn/longhorn/issues/7699)
-- [Support IPv4/IPv6 Dual-Stack in Data Plane](https://github.com/longhorn/longhorn/issues/13050)
+- [Support Configuring IP Stack in Dual-Stack Setup](https://github.com/longhorn/longhorn/issues/13050)
 
 
 # Planned Releases
