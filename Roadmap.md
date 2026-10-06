@@ -10,30 +10,31 @@
 
 # Upcoming Releases
 
-## Longhorn v1.13 (Sep 2026)
+## Longhorn v1.14 (Jan 2027)
+
 1. V2 Data Engine
-   - [Volume Live Upgrade](https://github.com/longhorn/longhorn/issues/9104)
-   - [Full Interrupt Mode for V2 Data Engine](https://github.com/longhorn/longhorn/issues/11662)
-1. [Support Age-Based Retention for Recurring Jobs](https://github.com/longhorn/longhorn/issues/12060).
-1. [Volume Group Snapshot](https://github.com/longhorn/longhorn/issues/13349)
+   - [Support IO Control and Throttle for V2 Volumes](https://github.com/longhorn/longhorn/issues/9265)
+1. `strict-local` Data Engine - Experimental
+1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
+1. [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
+1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+1. [Support SCSI-3/NVMe Persistent Reservation](https://github.com/longhorn/longhorn/issues/12055)
+1. [Securely Erase Data when Deleting Volumes, Trim FS volume](https://github.com/longhorn/longhorn/issues/7699)
+1. [Support IPv4/IPv6 Dual-Stack in Data Plane](https://github.com/longhorn/longhorn/issues/13050)
 
 
 # Planned Releases
 
-## Longhorn v1.14 (Jan 2027)
-1. V2 Data Engine
-   - Strict-Local Volume 
-   - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
-   - [In-Cluster Cold Volume Migration from v1 to v2 Data Engine](https://github.com/longhorn/longhorn/issues/7267)
-1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
-1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
-1. [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
-1. [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
-1. [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
+
 
 ## Longhorn v1.15 (May 2027)
+1. V2 Data Engine
+
+   - [Orphan Resource Cleanup](https://github.com/longhorn/longhorn/issues/10933)
 1. RWX Volume
    - [RWX Share Manager HA](https://github.com/longhorn/longhorn/issues/9117) (GA)
 1. AccessMode Supportability
    - [ReadOnlyMany](https://github.com/longhorn/longhorn/issues/5041)
 1. [Restoring volume from single replica](https://github.com/longhorn/longhorn/issues/469)
+1. [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
+1. [Replica Scheduling Strategy](https://github.com/longhorn/longhorn/issues/5149)
