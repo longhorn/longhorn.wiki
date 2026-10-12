@@ -14,7 +14,7 @@
 
 - V2 Data Engine
    - [Support IO Control and Throttle for V2 Volumes](https://github.com/longhorn/longhorn/issues/9265)
-- [`strict-local` Data Engine - Prview](https://github.com/longhorn/longhorn/issues/13481)
+- [`strict-local` Data Engine - Preview](https://github.com/longhorn/longhorn/issues/13481)
 - [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
 - [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
 - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
