@@ -6,10 +6,10 @@ Contributor is testing: Chris, Yang, Roger
 
 **Test plan is being done and tracked on QASE, below is the Link to access the live report**
 
-### [Test with v1.12.2-rc1](https://app.qase.io/run/LH/dashboard/4531)
+### [Test with v1.12.2-rc1](https://app.qase.io/public/report/eb450aae324e37e4ab8b155715860d1e623d4d3c)
 
-### [Test with v1.12.2-rc2](https://app.qase.io/run/LH/dashboard/4585)
+### [Test with v1.12.2-rc2](https://app.qase.io/public/report/ed03e9c2b22e9736ea021a56b643444250a78d64)
 
-### [Test with v1.12.2-rc3](https://app.qase.io/run/LH/dashboard/4605)
+### [Test with v1.12.2-rc3]()
 
-### [Test with v1.12.2-rc4](https://app.qase.io/run/LH/dashboard/4657)
+### [Test with v1.12.2-rc4](7)
