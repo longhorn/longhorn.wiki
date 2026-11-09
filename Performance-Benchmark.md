@@ -1,4 +1,5 @@
 - [Benchmarking Tools](#introduction)
+- [v1.13.0](#v1130)
 - [v1.12.0](#v1120)
 - [v1.11.0](#v1110)
 - [v1.10.0](#v1100)
@@ -14,6 +15,48 @@
 - **kbench enables `--idle-prof` which is harmful for the storage performance, so the `--idle-prof` needs to be removed before benchmarking.**
 
 # Result
+
+## v1.13.0
+
+### Environment
+|                |         |
+| -------------- | ------- |
+| Cloud Provider | Oracle Cloud Infrastructure (OCI) |
+| Machine | VM.DenseIO.E5.Flex |
+| CPU Model | AMD EPYC 9J14 96-Core Processor |
+| OS | Canonical-Ubuntu-24.04-2026.02.28-0 (6.17.0-1007-oracle) |
+| Number of Nodes | 3 |
+| Storage | SAMSUNG MZWLR7T6HBLA-00AU3 |
+
+### FIO Parameters
+
+| Metric    | Parameters |
+| --------- | ---------- |
+| IOPS      | bs=4K, iodepth=128, numjobs=8, norandommap=1 |
+| Bandwidth | bs=128K, iodepth=16, numjobs=4 |
+| Latency   | bs=4k, iodepth=1 |
+
+### Baseline
+
+The baseline performance is measured with local-path-provisioner.
+
+|       | IOPS (k) | Throughput (MiB/s) | Latency (us) |
+|-------|----------|--------------------|--------------|
+| Read  | 1468     | 7115               | 79           |
+| Write | 686      | 3895               | 24           |
+
+### V1 and V2 Volume Performance
+
+The complete benchmark data is available in the [report.pdf](https://github.com/user-attachments/files/34572065/report.pdf).
+
+
+
+
+## Sharding Storage (Experimental Feature) Performance
+
+The complete benchmark data is available in the [report.pdf](https://github.com/user-attachments/files/34572070/results.md).
+
+---
 
 ## v1.12.0
 
