@@ -1,3 +1,197 @@
+# Since Rancher v2.16
+
+## Overview
+
+For Rancher 2.16 and later, the Rancher charts `longhorn` and `longhorn-crd` are no longer copied into `rancher/charts` by hand. The Longhorn repository `longhorn/charts` makes them from a release commit and sends them to a staging registry. `rancher/charts` then ships them and adds them to its `staging` branch.
+
+The workflow is `.github/workflows/stage-charts.yaml` in `longhorn/charts` (name in the UI: **Stage the charts in the Rancher catalog**). It runs only when you start it by hand.
+
+```text
+Longhorn release is done and marked as stable.
+(tag longhorn-X.Y.Z on longhorn/charts, images mirrored to Rancher)
+        |
+        v
+You start the stage-charts workflow
+(command or UI)
+        |
+        v
+Check the release
+(commit is on a release branch, appVersion is the expected one)
+        |
+        v
+Prepare the charts
+(prepare-charts.sh makes longhorn and longhorn-crd for Rancher)
+        |
+        v
+Work out the version - 1XY.Z.W+upA.B.C
+(given by you, or worked out by cargueiro)
+        |
+        v
+dry-run = true  ---->  Skip `stamp, check, check images, package` (nothing is pushed)
+        |
+  dry-run = false
+        v
+Stamp, check, check images, package, push to stgregistry.suse.com/rancher/catalog
+        |
+        v
+rancher/charts: chart-staged workflow opens a pull request against `staging`
+        |
+        v
+Checks pass: the pull request is approved and merged by the automation
+        |
+        v
+The chart is in the `staging` branch of rancher/charts
+```
+
+The two charts `longhorn` and `longhorn-crd` are released together as one family `longhorn` with one version.
+
+## Before You Start
+
+1. **The Longhorn release exists** on `longhorn/charts`:
+   The release branch (for example, `v1.12.x`) has the commit `release: v1.12.2`, and the chart-releaser tag `longhorn-1.12.2` points to it.
+2. **The images are mirrored.**: 
+   Every image of the release must exist as `rancher/mirrored-longhornio-<image>:<tag>` in the Rancher images registry. The workflow checks this (`check-pushed-dependencies`) before it packages anything, and fails if one is missing.
+3. **The Rancher minor is 2.16 or later**:
+   The default is `2.16`. Cargueiro does not work out versions for Rancher 2.15 and earlier.
+
+## Dry Run
+
+Always do a dry run first. It does everything except the push and the dispatch to `rancher/charts`, so it shows the version, the checks, and the archives.
+
+### Using the command
+
+```
+gh workflow run stage-charts.yaml --repo longhorn/charts --ref master \
+  -f commit=f07a21e4aaa9a3364368f8e210a1637813eac213 \
+  -f app-version=v1.12.2 \
+  -f release-type=release \
+  -f version=111.1.0+up1.12.2 \
+  -f dry-run=true \
+  -f debug=true
+```
+
+`--ref` is the branch the workflow file and the script are taken from. Both `master` and the default branch (`v1.13.x`) have the workflow today. Use the one with the latest version, and the same one in the UI (**Use workflow from**).
+
+### Using the UI
+
+<img width="951" height="764" alt="staging-charts-workflow" src="https://github.com/user-attachments/assets/2f151f43-5618-4973-be2e-2d7062a31d05" />
+
+The screenshot shows the **Actions** page of the workflow with the **Run workflow** form open.
+
+1. Open <https://github.com/longhorn/charts/actions/workflows/stage-charts.yaml>. The page title is **Stage the charts in the Rancher catalog**, and the list below it shows the earlier runs.
+2. Click the green **Run workflow** button (on the right, above the run list). The form in the screenshot opens.
+3. **Use workflow from**:
+   Choose the branch that has the workflow. The screenshot uses `master`. The default branch (`v1.13.x`) has the same workflow.
+4. Fill in the fields from top to bottom (the next section explains each one):
+   - **commit**: the full 40-character SHA of the release commit.
+   - **app-version**: the appVersion of that commit, for example `v1.12.2`.
+   - **release-type**: `release` or `rc` (a drop-down list).
+   - **rc-number**: the number of the candidate, used only for `rc`.
+   - **rancher-version**: the Rancher minor, `2.16`.
+   - **kube-version**: the Kubernetes range, with both bounds.
+   - **version**: the chart version of the release, for example `111.1.0+up1.12.2`.
+   - **dry-run**: checked for a dry run. Uncheck it for the real run.
+   - **debug**: checked for more logs.
+5. Click the green **Run workflow** button at the bottom of the form, then open the new run from the list.
+
+In the screenshot, `dry-run` and `debug` are checked and `version` is empty. With `version` empty, cargueiro works the chart version out and only adds 1 to the last number, so it would give `111.0.x+up1.12.2-rc.1` and not `111.1.0+up1.12.2-rc.1`. Fill in `version` as in Step 2.
+
+### The inputs
+
+The table follows the order of the form.
+
+| Input | Required | Default | What to enter |
+|---|---|---|---|
+| `commit` | yes | | Full SHA of the release commit, for example `f07a21e4aaa9a3364368f8e210a1637813eac213` |
+| `app-version` | yes | | The `appVersion` of `charts/longhorn/Chart.yaml` at that commit, for example `v1.12.2` (or `v1.13.1-rc1`) |
+| `release-type` | yes | `release` | `release` stages the appVersion as it is. `rc` makes a release candidate of it (`v<A.B.C>-rc.<number>`) |
+| `rc-number` | no | `1` | Number of the candidate, used only for `rc`: 1 for the first, 2 or more for the ones made to test or fix |
+| `rancher-version` | no | `2.16` | The Rancher minor the charts are for |
+| `kube-version` | no | `>= 1.34.0-0 < 1.37.0-0` | The Kubernetes versions this release supports on that Rancher, with both bounds |
+| `version` | no | empty | Chart version of the release, **without** a suffix, for example `111.1.0+up1.12.2`. For `rc`, `-rc.<rc-number>` is added to it. Empty: cargueiro works it out |
+| `dry-run` | no | checked (`true`) | Checked: stamp, check and package only. Unchecked: the real run |
+| `debug` | no | unchecked (`false`) | Checked: more logs (tools, files, diffs, the commit and its branches). No log holds a secret |
+
+### What to check in the dry run
+
+- Step **Check the release**: the commit, its branches (`origin/v1.12.x`), and the `appVersion` match what you expected.
+- Step **Work out the chart version**:
+   The line `chart version: ...` is the version you want. If you gave `version`, the log also shows what the `cargueiro` tool would have picked.
+- Step **Stamp, check and package the charts (dry run)**: 
+   `check chart` passes, the `check-pushed-dependencies` group passes (all images exist), and both archives are listed, for example `longhorn-111.1.0+up1.12.2-rc.1.tgz` and `longhorn-crd-111.1.0+up1.12.2-rc.1.tgz`.
+- The real step **Stamp, check, package and push the charts, and start the shipping** is **skipped**.
+
+## Stage a Release Candidate
+
+To test the flow, or before a formal release, make a release candidate. Use the same inputs, with `release-type=rc`:
+
+```
+gh workflow run stage-charts.yaml --repo longhorn/charts --ref master \
+  -f commit=f07a21e4aaa9a3364368f8e210a1637813eac213 \
+  -f app-version=v1.12.2 \
+  -f release-type=rc \
+  -f rc-number=1 \
+  -f version=111.1.0+up1.12.2 \
+  -f dry-run=true
+```
+
+- The `appVersion` of the two charts becomes `v1.12.2-rc.1`, and the chart version becomes `111.1.0+up1.12.2-rc.1`.
+- For a second candidate, use `rc-number=2`. The image tags are not changed: the chart still points to the images named in `values.yaml`.
+- Longhorn writes a candidate as `v1.13.1-rc1` on the release branch, and cargueiro wants `-rc.1`. The script handles it: with `release-type=rc`, any `-rcN` or `-rc.N` suffix of the appVersion is replaced, and a release such as `v1.12.2` gets one.
+- A candidate and its final version share the counter, so after `111.1.0+up1.12.2-rc.1` the final is `111.1.0+up1.12.2`.
+- Candidates are staged, but they are not released to production **(unverified)**.
+
+## The Real Run
+
+When the dry run is green, start the same command with `dry-run=false`.
+
+### Using the command
+
+```
+gh workflow run stage-charts.yaml --repo longhorn/charts --ref master \
+  -f commit=f07a21e4aaa9a3364368f8e210a1637813eac213 \
+  -f app-version=v1.12.2 \
+  -f release-type=release \
+  -f version=111.1.0+up1.12.2 \
+  -f dry-run=false
+```
+
+### Using the UI
+
+Do the same as in the dry run, and **uncheck** `dry-run` (the first checkbox at the bottom of the form) before you click the final **Run workflow** button.
+
+This is **not reversible**: the charts are pushed to `stgregistry.suse.com/rancher/catalog`, and a version that is pushed stays there.
+
+## What Happens in rancher/charts
+
+After the push, the workflow starts the `chart-staged` workflow of `rancher/charts` for the family `longhorn` and the version. 
+
+1. It ships the two charts and builds the `index.yaml` entries.
+2. It opens a pull request against the `staging` branch of `rancher/charts` from a branch in the same repository.
+3. When its checks pass, the pull request is approved and squash-merged by the automation. Releases are merged one at a time.
+4. If a check fails, the pull request stays open, and the run fails.
+
+## Rules to Remember
+
+- **Images must be mirrored first**
+- **A pushed version is permanent**:
+   Please test the release with a Release Candidate version first. Do not run the real step to "try it".
+- **One run at a time**: 
+   for the whole Longhorn family. A second run waits. GitHub keeps only one waiting run, so start the next after the first finishes.
+- **Dry run first.**:
+   It is the default.
+- **The commit is a full SHA** on a release branch of `longhorn/charts`, and `app-version` must match its chart.
+- **Give `version`**:
+   When the version the `cargueiro` tool would pick is not the Longhorn convention (new Longhorn minor).
+
+## Reference
+
+- Cargueiro chart owner guide: <https://github.com/rancher/cargueiro/blob/main/docs/CHART_OWNER.md>
+- Workflow: `.github/workflows/stage-charts.yaml` and `.github/workflows/scripts/prepare-charts.sh` in `longhorn/charts`
+- Design and background: longhorn/longhorn#14487, rancher/ecm-distro-tools#1120
+
+# Before Rancher v2.16
+
 ## Overview
 
 This document describes the complete workflow for preparing and releasing a Longhorn chart into the Rancher Apps & Marketplace repository.
