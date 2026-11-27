@@ -10,6 +10,6 @@ Contributor is testing: Chris, Yang, Roger
 
 ### [Test with v1.13.1-rc2](https://app.qase.io/public/report/c18d16e463fd76cdb60254da1161e961912d1f4c)
 
-### [Test with v1.13.1-rc3](https://app.qase.io/public/report/)
+### [Test with v1.13.1-rc3](https://app.qase.io/public/report/237cf47adfdb5ff682a03d420a300e3738cc08b1)
 
 ### [Test with v1.13.1-rc4](https://app.qase.io/public/report/)
