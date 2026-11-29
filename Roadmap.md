@@ -13,7 +13,7 @@
 ## Longhorn v1.14 (Jan 2027)
 
 - V2 Data Engine
-   - [Support IO Control and Throttle for V2 Volumes](https://github.com/longhorn/longhorn/issues/9265)
+   - [RDMA Transport Support (Experimental)](https://github.com/longhorn/longhorn/issues/13402)
 - [`strict-local` Data Engine - Preview](https://github.com/longhorn/longhorn/issues/13481)
 - [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029)
 - [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
@@ -27,7 +27,7 @@
 
 ## Longhorn v1.15 (May 2027)
 - V2 Data Engine
-   - [RDMA Transport Support](https://github.com/longhorn/longhorn/issues/13402)
+   - [Support IO Control and Throttle for V2 Volumes](https://github.com/longhorn/longhorn/issues/9265)
 - `strict-local` Data Engine - GA
 - [Sharding Storage - Preview](https://github.com/longhorn/longhorn/issues/12822)
 - [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
