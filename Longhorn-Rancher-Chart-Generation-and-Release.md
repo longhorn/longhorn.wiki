@@ -141,6 +141,17 @@ gh workflow run stage-charts.yaml --repo longhorn/charts --ref master \
 - A candidate and its final version share the counter, so after `111.1.0+up1.12.2-rc.1` the final is `111.1.0+up1.12.2`.
 - Candidates are staged, but they are not released to production **(unverified)**.
 
+## QA Validation
+
+Before releasing the GA version, QA should validate the RCs.
+
+1. When the `chart-staged` pull request is merged, the RC is in the `staging` branch of `rancher/charts`. QA validates it.
+2. If QA finds a problem, fix it in `longhorn/charts` or the local forked `xxxx/charts`, and stage the next RC with the next number (`rc-number=2`). Never reuse an RC number.
+4. When QA is done, stage the GA chart with `release-type=release` and the same `version` (`111.1.0+up1.12.2`).
+3. Withdraw the RCs of that version (next section).
+
+RCs are not released to production: `cargueiro release` leaves out versions that end in `-rc.N`.
+
 ## The Real Run
 
 When the dry run is green, start the same command with `dry-run=false`.
@@ -161,6 +172,12 @@ gh workflow run stage-charts.yaml --repo longhorn/charts --ref master \
 Do the same as in the dry run, and **uncheck** `dry-run` (the first checkbox at the bottom of the form) before you click the final **Run workflow** button.
 
 This is **not reversible**: the charts are pushed to `stgregistry.suse.com/rancher/catalog`, and a version that is pushed stays there.
+
+## Withdraw the Release Candidates
+
+Once the GA chart is staged, the release captain should withdraw the RCs of the same version from the staging catalog with the [Chart withdraw](https://github.com/rancher/charts/actions/workflows/chart-withdraw.yaml) workflow of `rancher/charts`.
+
+Withdraw every RC of the version, one run each (`rc.1`, `rc.2`, ...). The workflow takes one exact version. It withdraws `longhorn` and `longhorn-crd` together, because they are one family.
 
 ## What Happens in rancher/charts
 
