@@ -88,7 +88,7 @@ The screenshot shows the **Actions** page of the workflow with the **Run workflo
    - **release-type**: `release` or `rc` (a drop-down list).
    - **rc-number**: the number of the candidate, used only for `rc`.
    - **rancher-version**: the Rancher minor, `2.16`.
-   - **kube-version**: the Kubernetes range, with both bounds.
+   - **kube-version**: the Kubernetes range, with both bounds. Please match the Rancher version, for example, Rancher v2.16: [v1.35 to v1.37](https://www.suse.com/suse-rancher/support-matrix/all-supported-versions/rancher-v2-15-4/)
    - **version**: the chart version of the release, for example `111.1.0+up1.12.2`.
    - **dry-run**: checked for a dry run. Uncheck it for the real run.
    - **debug**: checked for more logs.
@@ -206,6 +206,7 @@ After the push, the workflow starts the `chart-staged` workflow of `rancher/char
 - Cargueiro chart owner guide: <https://github.com/rancher/cargueiro/blob/main/docs/CHART_OWNER.md>
 - Workflow: `.github/workflows/stage-charts.yaml` and `.github/workflows/scripts/prepare-charts.sh` in `longhorn/charts`
 - Design and background: longhorn/longhorn#14487, rancher/ecm-distro-tools#1120
+- Rancher Support Matrix : https://www.suse.com/suse-rancher/support-matrix/all-supported-versions/rancher-v2-15-4/
 
 # Before Rancher v2.16
 
