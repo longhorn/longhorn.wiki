@@ -27,7 +27,7 @@
 ## Longhorn v1.15 (May 2027)
 - V2 Data Engine
    - [Support IO Control and Throttle for V2 Volumes](https://github.com/longhorn/longhorn/issues/9265)
-   - [RDMA Transport Support (Experimental)](https://github.com/longhorn/longhorn/issues/13402)
+   - [RDMA Transport Support (Experimental)](https://github.com/longhorn/longhorn/issues/13796)
 - `strict-local` Data Engine - GA
 - [Sharding Storage - Preview](https://github.com/longhorn/longhorn/issues/12822)
 - [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
