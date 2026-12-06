@@ -13,8 +13,9 @@
 ## Longhorn v1.14 (Jan 2027)
 
 - V2 Data Engine
-   - [Support SCSI-3/NVMe Persistent Reservation (Experimental)](https://github.com/longhorn/longhorn/issues/12055)
-- [`strict-local` Data Engine - Preview](https://github.com/longhorn/longhorn/issues/13481)
+   - [Support SCSI-3/NVMe Persistent Reservation - Experimental](https://github.com/longhorn/longhorn/issues/12055)
+- Local Data Engine
+   - [`strict-local` Data Engine - Preview](https://github.com/longhorn/longhorn/issues/13481)
 - [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029) 
 - [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
 - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
