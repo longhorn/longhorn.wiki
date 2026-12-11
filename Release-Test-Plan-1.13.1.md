@@ -12,4 +12,4 @@ Contributor is testing: Chris, Yang, Roger
 
 ### [Test with v1.13.1-rc3](https://app.qase.io/public/report/237cf47adfdb5ff682a03d420a300e3738cc08b1)
 
-### [Test with v1.13.1-rc4](https://app.qase.io/public/report/)
+### [Test with v1.13.1-rc4](https://app.qase.io/public/report/be9f2a596825a0b2c861edd65428edce9725f61b)
