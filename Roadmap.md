@@ -22,6 +22,7 @@
 - [Securely Erase Data when Deleting Volumes, Trim FS volume](https://github.com/longhorn/longhorn/issues/7699)
 - [Support Configuring IP Stack in Dual-Stack Setup](https://github.com/longhorn/longhorn/issues/13050)
 - [MCP Server](https://github.com/longhorn/longhorn/issues/14040)
+- [RWX Volume Performance Enhancement](https://github.com/longhorn/longhorn/issues/13330)
 
 # Planned Releases
 
@@ -38,7 +39,6 @@
 ## Longhorn v1.16 (Sep 2027)
 - Sharding Storage - GA
 - Object Storage - Experimental
-- [RWX Volume Performance Enhancement](https://github.com/longhorn/longhorn/issues/13330)
 - [Support Resource Constraints for Longhorn Components](https://github.com/longhorn/longhorn/issues/8332)
 - [Replica scheduling Enhancement](https://github.com/longhorn/longhorn/issues/5149)
-- [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)✅
+- [GitOps-Aware Volume Config Update](https://github.com/longhorn/longhorn/issues/5995)
