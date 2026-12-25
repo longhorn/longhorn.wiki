@@ -19,10 +19,10 @@
 - [In-Place IM Pod CPU Resource Resize Support](https://github.com/longhorn/longhorn/issues/11029) 
 - [Volume Group Backup](https://github.com/longhorn/longhorn/issues/2128)
 - [Encrypt Backup Without In-Cluster Volume Encryption](https://github.com/longhorn/longhorn/issues/5220) 
-- [Securely Erase Data when Deleting Volumes, Trim FS volume](https://github.com/longhorn/longhorn/issues/7699)
 - [Support Configuring IP Stack in Dual-Stack Setup](https://github.com/longhorn/longhorn/issues/13050)
-- [MCP Server](https://github.com/longhorn/longhorn/issues/14040)
 - [RWX Volume Performance Enhancement](https://github.com/longhorn/longhorn/issues/13330)
+- [MCP Server](https://github.com/longhorn/longhorn/issues/14040)
+
 
 # Planned Releases
 
@@ -35,6 +35,7 @@
 - [Instance Manager Resource Request Strategy](https://github.com/longhorn/longhorn/issues/6351)
 - [Storage Topology-Aware Scheduling of Replicas](https://github.com/longhorn/longhorn/issues/1790)
 - [Support ReadOnlyMany Access Mode](https://github.com/longhorn/longhorn/issues/5041)
+- [Securely Erase Data when Deleting Volumes, Trim FS volume](https://github.com/longhorn/longhorn/issues/7699)
 
 ## Longhorn v1.16 (Sep 2027)
 - Sharding Storage - GA
